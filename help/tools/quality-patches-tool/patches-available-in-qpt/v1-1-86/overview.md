@@ -4,9 +4,9 @@ description: Cette sous-section fournit une description détaillée des problèm
 feature: Tools and External Services
 role: Admin, Developer
 type: Troubleshooting
-source-git-commit: 41f455b05b7afecd8a476188c3b723a8e02235a4
+source-git-commit: b46bc52dc5a1c8ba561b06eec55ef9590fe8e486
 workflow-type: tm+mt
-source-wordcount: '648'
+source-wordcount: '685'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -35,6 +35,8 @@ QPT v1.1.86 comprend les correctifs suivants :
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)** : correction du problème en raison duquel un client nouvellement enregistré qui utilise la même adresse pour l’expédition et la facturation lors de sa première commande voit cette adresse répertoriée deux fois lors de sa prochaine commande.
 1. **ACP2E-5254** : correction du problème en raison duquel les produits ajoutés à une liste de demandes d&#39;approvisionnement n&#39;apparaissent pas lorsqu&#39;un client ouvre la liste tant que le cache n&#39;est pas effacé.
 1. **ACP2E-5268** : corrige le problème en raison duquel la création d’un produit configurable échoue lorsque **[!UICONTROL Enable Frontend Resize]** est défini sur **[!UICONTROL No]**.
+1. **ACP2E-3752** : correction du problème en raison duquel le traitement de l’importation de produit renvoie l’erreur `Undefined array key "apply_to"` lorsque de nombreuses opérations d’importation de produit sont créées.
+1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)** : correction d’un problème en raison duquel les clients rencontraient une erreur lors de la connexion alors que les autorisations de catégorie étaient activées.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)** : correction du problème en raison duquel le traitement de l’importation de produit renvoie l’erreur *Avertissement : clé de tableau non définie « apply_to »* lorsque de nombreuses opérations d’importation de produit sont créées.
 1. **ACP2E-5280** : correction d’un problème en raison duquel les clients rencontraient une erreur lors de la connexion lorsque **[!UICONTROL Category Permissions]** était activé.
 1. **ACP2E-5295** : correction d’un problème en raison duquel la réindexation parallèle des prix des produits échouait avec l’erreur `Fail in child process` lors de l’exécution après l’indexeur **[!UICONTROL Inventory]** dans le même processus.
