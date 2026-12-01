@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
+source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
 workflow-type: tm+mt
-source-wordcount: '11525'
+source-wordcount: '11555'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,8 @@ ht-degree: 0%
       - [ACP2E-4741 : l’enregistrement d’un produit lié masque un autre produit du storefront avec un stock personnalisé](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5088 : le panier persistant est effacé à l’expiration de la session client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
+      - [ACP2E-5124 : bouton Importer disponible dans les résultats de validation après échec de la validation lorsque la stratégie de validation est Arrêter en cas d’erreur](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456 : erreur HTTP 500 lors de l’édition de la portée globale sur la page de configuration de la conception en PHP 8.4 et 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
       - [ACP2E-5212 : Quick Order accepte les fichiers non-CSV renommés avec l’extension .csv](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
       - [ACP2E-5300 : la recherche par mot-clé dans la grille Commandes du panneau d’administration ne renvoie aucun résultat pour plusieurs numéros de commande](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
