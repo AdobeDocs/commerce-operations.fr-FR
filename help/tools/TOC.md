@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
 workflow-type: tm+mt
-source-wordcount: '11466'
+source-wordcount: '11525'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,10 @@ ht-degree: 0%
       - [ACP2E-4741 : l’enregistrement d’un produit lié masque un autre produit du storefront avec un stock personnalisé](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [AC-17456 : erreur HTTP 500 lors de l’édition de la portée globale sur la page de configuration de la conception en PHP 8.4 et 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
+      - [ACP2E-5212 : Quick Order accepte les fichiers non-CSV renommés avec l’extension .csv](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)
+      - [ACP2E-5300 : la recherche par mot-clé dans la grille Commandes du panneau d’administration ne renvoie aucun résultat pour plusieurs numéros de commande](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)
+      - [ACP2E-5092 : l’adresse de la société sans région entraîne une erreur après l’ajout d’une région](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)
       - [ACP2E-5075 : règle de prix de panier basée sur la catégorie sur-remises enfants de lot à prix dynamique](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)
       - [ACP2E-5077 : les requêtes GraphQL customerCart simultanées ou les requêtes REST POST /V1/carts/mine créent des paniers actifs en double](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)
       - [ACP2E-3991 : l&#39;adresse IP du client n&#39;est pas déterminée correctement](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)
