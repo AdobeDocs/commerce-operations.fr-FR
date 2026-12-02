@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11571'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741 : l’enregistrement d’un produit lié masque un autre produit du storefront avec un stock personnalisé](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208 : La section Liste des demandes d&#39;approvisionnement se recharge sur chaque navigation de page Storefront sans modification](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
       - [ACP2E-5354 : le client du compte d’entreprise apparaît plusieurs fois dans la grille Clients administrateurs après la mise à jour de l’API REST](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088 : le panier persistant est effacé à l’expiration de la session client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124 : bouton Importer disponible dans les résultats de validation après échec de la validation lorsque la stratégie de validation est Arrêter en cas d’erreur](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
@@ -1113,6 +1114,11 @@ ht-degree: 0%
       - [ACP2E-4929 : les libellés d’attribut de la page Comparer des produits affichent les traductions à partir d’une vue de magasin différente de la vue actuelle](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254 : Les produits ajoutés à la liste de demandes d&#39;approvisionnement n&#39;apparaissent pas lorsque le client ouvre la liste tant que le cache n&#39;est pas effacé](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094 : le chargement des pages est plus lent lorsque la variable d’environnement MAGENTO_DC_* est définie](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221 : l’indexeur des autorisations des produits du catalogue prend plus de temps lorsque l’ordre rapide est activé dans les installations comportant de nombreux magasins et groupes de clients](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
+      - [ACP2E-5185 : le déplacement d’une catégorie dans l’arborescence des catégories affiche une erreur ou prend plusieurs minutes lorsque le magasin comporte de nombreuses réécritures d’URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146 : les utilisateurs administrateurs limités à des sites web spécifiques ne peuvent pas supprimer les clients lorsque le client a le même ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280 : les clients rencontrent une erreur lors de la connexion lorsque les autorisations de catégorie sont activées](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248 : les utilisateurs administrateurs sans autorisation **[!UICONTROL Edit Product Status]** voient l’erreur d’obsolescence sur la page **[!UICONTROL Add Product]** de PHP 8.5.](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425 : les clients reçoivent des e-mails de confirmation de commande en double pour la même commande](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
