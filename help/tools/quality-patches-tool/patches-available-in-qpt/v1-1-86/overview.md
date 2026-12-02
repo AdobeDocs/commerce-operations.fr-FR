@@ -46,7 +46,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c5a467bfad3f5eb4e05cfbeb2a8f311e76675cca
+source-git-commit: 53e6296c0925048f8dbdd394e7ffd436de7a84a3
 workflow-type: tm+mt
 source-wordcount: '655'
 ht-degree: 0%
@@ -62,8 +62,8 @@ QPT v1.1.86 comprend les correctifs suivants :
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)** : correction d’un problème en raison duquel l’affichage ou la modification de **[!UICONTROL Category Permissions]** pour une catégorie dotée de nombreuses autorisations peut empêcher le navigateur de répondre.
 1. **[ACP2E-5050](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)** : correction d’un problème en raison duquel l’affichage ou l’enregistrement d’une autorisation de retour dans l’administration n’affichait pas le numéro d’autorisation de retour dans le rapport **[!UICONTROL Action Logs]**.
 1. **ACP2E-5057** : correction du problème en raison duquel les requêtes [!DNL GraphQL] pour les produits groupés renvoient des prix globaux d’option de bundle au lieu de prix spécifiques au site web lorsque **[!UICONTROL Catalog Price Scope]** est défini sur **[!UICONTROL Website]**.
+1. **[ACP2E-5094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)** : correction d’un problème en raison duquel le chargement des pages est considérablement plus lent lorsqu’une variable d’environnement `MAGENTO_DC_*` est définie.
 1. **[ACP2E-5071](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5071.md)** : correction d’un problème en raison duquel le message d’indisponibilité des stocks n’était pas toujours affiché sur la page des produits lorsque le panier de l’acheteur contenait déjà la quantité disponible complète.
-1. **ACP2E-5094** : correction d’un problème en raison duquel le chargement des pages est considérablement plus lent lorsqu’une variable d’environnement `MAGENTO_DC_*` est définie.
 1. **[ACP2E-5061](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5061.md)** : correction d’un problème en raison duquel une règle de marchandisage de catégorie ne peut pas combiner les conditions AND avec une condition correspondant à l’une des valeurs.
 1. **[ACP2E-5134](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5134.md)** : correction d’un problème en raison duquel la suppression d’un produit inclus dans une offre groupée dans le catalogue partagé d’une entreprise laisse le produit de l’offre groupée dans le panier et provoque une erreur dans le panier et lors du passage en caisse.
 1. **[ACP2E-5118](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5118.md)** : correction du problème en raison duquel l’aperçu [!DNL Page Builder] ne s’affiche pas lorsque le cache **[!UICONTROL Translations]** est désactivé.
