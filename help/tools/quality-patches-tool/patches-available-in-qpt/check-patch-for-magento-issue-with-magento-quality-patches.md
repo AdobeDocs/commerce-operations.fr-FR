@@ -20,9 +20,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # Vérifiez que le correctif ne présente aucun problème avec l’outil de correctifs de qualité d’Adobe Commerce.
@@ -56,7 +56,7 @@ L’outil a pour but de vous permettre d’utiliser des correctifs en libre-serv
 
 ## Correctifs disponibles dans l’outil de correctifs de la qualité
 
-Consultez [Outil de correctifs de qualité](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans notre documentation destinée aux développeurs pour obtenir la liste des correctifs disponibles.
+Consultez [Outil de correctifs de qualité](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans notre documentation destinée aux développeurs pour obtenir la liste des correctifs disponibles.
 
 ## Installation et utilisation de l’outil de correctifs de qualité
 
@@ -68,9 +68,11 @@ Veuillez consulter le [Guide de mise à jour logicielle > Correctifs](/help/tool
 
 ### Installation et utilisation de QPT pour Adobe Commerce sur une infrastructure cloud
 
-Consultez [Cloud for Adobe Commerce > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans notre documentation destinée aux développeurs pour plus d’informations sur l’installation et l’utilisation de QPT pour appliquer et rétablir des correctifs sur Adobe Commerce sur l’infrastructure cloud.
+Consultez [Cloud for Adobe Commerce > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans notre documentation destinée aux développeurs pour plus d’informations sur l’installation et l’utilisation de QPT pour appliquer et rétablir des correctifs sur Adobe Commerce sur l’infrastructure cloud.
 
 ## Lecture connexe
 
-* [Notes de mise à jour de l’outil de correctifs de qualité](/help/tools/quality-patches-tool/release-notes.md) dans notre documentation destinée aux développeurs.
-* [Comment appliquer les correctifs de compositeur fournis par Adobe](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento) dans le _Guide des outils et de l&#39;assistance d&#39;Adobe_.
+* Notes de mise à jour de l’outil de correctifs de qualité {#quality-patches-tool-release-notes}
+  * [Notes de mise à jour de l’outil de correctifs de qualité version 1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [Notes de mise à jour de l’outil de correctifs de qualité v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+* [Comment appliquer les correctifs de compositeur fournis par Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento) dans le _Guide des outils et de l&#39;assistance d&#39;Adobe_.
