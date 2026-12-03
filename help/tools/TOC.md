@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
+source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
 workflow-type: tm+mt
-source-wordcount: '11684'
+source-wordcount: '11756'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,10 @@ ht-degree: 0%
       - [ACP2E-4929 : les libellés d’attribut de la page Comparer des produits affichent les traductions à partir d’une vue de magasin différente de la vue actuelle](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5298 : les utilisateurs administrateurs ayant un accès en lecture seule aux règles de prix de panier génèrent ou suppriment des codes de coupon](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
+      - [ACP2E-5295 : la réindexation parallèle des prix des produits échoue avec une erreur de processus enfant lors de l’exécution après l’indexeur d’inventaire](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057 : GraphQL renvoie les prix des options groupées globales au lieu des prix du site web lorsque la portée du prix du catalogue est définie sur Site web](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333 : l’actualisation du segment client avec la condition Nombre total de commandes et n’est pas un opérateur échoue avec une erreur d’opérateur inconnu](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254 : Les produits ajoutés à la liste de demandes d&#39;approvisionnement n&#39;apparaissent pas lorsque le client ouvre la liste tant que le cache n&#39;est pas effacé](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094 : le chargement des pages est plus lent lorsque la variable d’environnement MAGENTO_DC_* est définie](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221 : l’indexeur des autorisations des produits du catalogue prend plus de temps lorsque l’ordre rapide est activé dans les installations comportant de nombreux magasins et groupes de clients](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
