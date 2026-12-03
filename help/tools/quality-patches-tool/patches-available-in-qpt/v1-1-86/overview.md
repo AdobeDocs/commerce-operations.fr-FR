@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -81,7 +79,7 @@ QPT v1.1.86 comprend les correctifs suivants :
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)** : correction du problème en raison duquel le traitement de l’importation de produit renvoie l’erreur *Avertissement : clé de tableau non définie « apply_to »* lorsque de nombreuses opérations d’importation de produit sont créées.
 1. **ACP2E-5295** : correction d’un problème en raison duquel la réindexation parallèle des prix des produits échouait avec l’erreur `Fail in child process` lors de l’exécution après l’indexeur **[!UICONTROL Inventory]** dans le même processus.
 1. **ACP2E-5298** : correction du problème en raison duquel les utilisateurs administrateurs ayant un accès en lecture seule aux règles de prix des paniers peuvent générer ou supprimer des codes de coupon.
-1. **ACP2E-5333** : correction d’un problème en raison duquel l’actualisation d’un segment client avec une condition **[!UICONTROL Total Number of Orders]** qui utilise l’opérateur **[!UICONTROL is not]** et une valeur d’un ou de plusieurs échoue avec l’erreur `Unknown operator specified`.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)** : correction d’un problème en raison duquel l’actualisation d’un segment client avec une condition **[!UICONTROL Total Number of Orders]** qui utilise l’opérateur **[!UICONTROL is not]** et une valeur d’un ou de plusieurs échoue avec l’erreur *Opérateur inconnu spécifié*.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)** : correction du problème en raison duquel les clients reçoivent des e-mails de confirmation de commande en double pour la même commande.
 
 Utilisez le menu à gauche pour accéder à une page de correctif spécifique.
