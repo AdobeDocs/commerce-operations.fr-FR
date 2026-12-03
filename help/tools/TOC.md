@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
 workflow-type: tm+mt
-source-wordcount: '11666'
+source-wordcount: '11684'
 ht-degree: 0%
 ---
 
@@ -55,7 +55,9 @@ ht-degree: 0%
   - [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md)
   - [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr){target="_blank"}
   - [Utilisation](quality-patches-tool/usage.md)
-  - [Notes de mise à jour](quality-patches-tool/release-notes.md)
+  - Notes de mise à jour de l’outil de correctifs de qualité {#quality-patches-tool-release-notes}
+    - [Notes de mise à jour de l’outil de correctifs de qualité v1.1.0-1.1.X](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+    - [Notes de mise à jour de l’outil de correctifs de qualité v1.0.3-1.0.26](quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   - Correctifs disponibles dans l’outil de correctifs de la qualité {#patches-available-in-qpt}
     - [Vue d’ensemble](quality-patches-tool/patches-available-in-qpt/patches-available-in-qpt-tool-overview.md)
     - v1.1.0 {#v1-1-0}
