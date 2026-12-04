@@ -44,7 +44,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
 source-wordcount: '660'
 ht-degree: 0%
@@ -54,7 +54,6 @@ ht-degree: 0%
 Cette sous-section fournit une description détaillée des problèmes résolus par les correctifs disponibles dans [!DNL Quality Patches Tool] (QPT) v1.1.86.
 
 QPT v1.1.86 comprend les correctifs suivants :
-
 
 1. **[ACP2E-5046](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5046.md)** : correction d’un problème en raison duquel l’actualisation de la page lors de la création d’une commande dans l’administrateur ajoute le même SKU plusieurs fois.
 1. **[ACP2E-3094](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3094.md)** : correction d’un problème en raison duquel l’affichage ou la modification de **[!UICONTROL Category Permissions]** pour une catégorie dotée de nombreuses autorisations peut empêcher le navigateur de répondre.
@@ -74,7 +73,7 @@ QPT v1.1.86 comprend les correctifs suivants :
 1. **[ACP2E-5221](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)** : correction d’un problème en raison duquel l’indexeur **[!UICONTROL Catalog Product Permissions]** prend beaucoup plus de temps lorsque **[!UICONTROL Quick Order]** est activé dans des installations comportant de nombreux magasins et groupes de clients.
 1. **[ACP2E-5248](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)** : correction du problème en raison duquel les utilisateurs administrateurs sans autorisation **[!UICONTROL Edit Product Status]** voient la valeur *null comme erreur d’obsolescence de décalage de tableau* lors de l’ouverture de la page **[!UICONTROL Add Product]** sur PHP 8.5.
 1. **[ACP2E-5245](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5245.md)** : correction du problème en raison duquel un client nouvellement enregistré qui utilise la même adresse pour l’expédition et la facturation lors de sa première commande voit cette adresse répertoriée deux fois lors de sa prochaine commande.
-1. **ACP2E-5268** : corrige le problème en raison duquel la création d’un produit configurable échoue lorsque **[!UICONTROL Enable Frontend Resize]** est défini sur **[!UICONTROL No]**.
+1. **[ACP2E-5268](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)** : corrige le problème en raison duquel la création d’un produit configurable échoue lorsque **[!UICONTROL Enable Frontend Resize]** est défini sur **[!UICONTROL No]**.
 1. **[ACP2E-5280](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)** : correction d’un problème en raison duquel les clients rencontraient une erreur lors de la connexion alors que les autorisations de catégorie étaient activées.
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)** : correction du problème en raison duquel le traitement de l’importation de produit renvoie l’erreur *Avertissement : clé de tableau non définie « apply_to »* lorsque de nombreuses opérations d’importation de produit sont créées.
 1. **[ACP2E-5295](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)** : correction d’un problème en raison duquel la réindexation parallèle des prix des produits échouait avec l’erreur `Fail in child process` lors de l’exécution après l’indexeur **[!UICONTROL Inventory]** dans le même processus.
