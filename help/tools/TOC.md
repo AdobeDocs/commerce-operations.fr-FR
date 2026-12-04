@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
+source-git-commit: a412d5ee22acbe0333d5f65c3dacac8c2ddb4a62
 workflow-type: tm+mt
-source-wordcount: '11756'
+source-wordcount: '11770'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,7 @@ ht-degree: 0%
       - [ACP2E-4929 : les libellés d’attribut de la page Comparer des produits affichent les traductions à partir d’une vue de magasin différente de la vue actuelle](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5268 : La création d’un produit configurable échoue lorsque l’option Activer le redimensionnement front-end est définie sur Non](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5268.md)
       - [ACP2E-5298 : les utilisateurs administrateurs ayant un accès en lecture seule aux règles de prix de panier génèrent ou suppriment des codes de coupon](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
       - [ACP2E-5295 : la réindexation parallèle des prix des produits échoue avec une erreur de processus enfant lors de l’exécution après l’indexeur d’inventaire](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
       - [ACP2E-5057 : GraphQL renvoie les prix des options groupées globales au lieu des prix du site web lorsque la portée du prix du catalogue est définie sur Site web](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
