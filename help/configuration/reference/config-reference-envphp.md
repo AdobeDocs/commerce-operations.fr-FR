@@ -1,6 +1,6 @@
 ---
 title: env.php référence
-description: Découvrez les valeurs et les sections de configuration du fichier env.php dans Adobe Commerce. Découvrez les paramètres d’environnement et les options de configuration.
+description: Découvrez les valeurs et sections de configuration de fichier env.php dans Adobe Commerce. Découvrez les paramètres d’environnement et les options de configuration.
 exl-id: cf02da8f-e0de-4f0e-bab6-67ae02e9166f
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -36,12 +36,12 @@ Le fichier `env.php` contient les sections suivantes :
 | `downloadable_domains` | Liste des domaines téléchargeables |
 | `install` | La date d&#39;installation |
 | `lock` | Verrouiller les paramètres du fournisseur |
-| `MAGE_MODE` | Le [&#x200B; mode d’application &#x200B;](../bootstrap/application-modes.md) |
-| `queue` | [Files d’attente des messages](../queues/manage-message-queues.md) paramètres |
+| `MAGE_MODE` | Le [mode d&#39;application](../bootstrap/application-modes.md) |
+| `queue` | Paramètres des [files d&#39;attente des messages](../queues/manage-message-queues.md) |
 | `resource` | Mappage du nom d’une ressource sur une connexion |
 | `session` | Données de stockage de la session |
 | `system` | Désactive le champ à modifier dans l’administrateur |
-| `x-frame-options` | Définition de [x-frame-options](../security/xframe-options.md) |
+| `x-frame-options` | Paramètre pour [x-frame-options](../security/xframe-options.md) |
 
 ## serveur principal
 
@@ -55,7 +55,7 @@ Configurez le **frontName** pour l’URL d’administration Commerce à l’aide
 
 ## cache
 
-Configurez la page redis et la mise en cache par défaut en utilisant `cache` nœud dans le fichier `env.php`.
+Configurez la page redis et la mise en cache par défaut en utilisant le nœud `cache` dans le fichier `env.php`.
 
 ```conf
 'cache' => [
@@ -81,7 +81,7 @@ Configurez la page redis et la mise en cache par défaut en utilisant `cache` n�
 ]
 ```
 
-En savoir plus dans [Configuration Redis](../cache/redis-pg-cache.md).
+En savoir plus sur la configuration [Redis](../cache/redis-pg-cache.md).
 
 ## cache_types
 
@@ -107,7 +107,7 @@ Toutes les configurations de types de cache sont disponibles à partir de ce nœ
 ]
 ```
 
-En savoir plus sur les différents [&#x200B; types de cache &#x200B;](../cli/manage-cache.md).
+En savoir plus sur les différents [types de cache](../cli/manage-cache.md).
 
 ## consumer_wait_for_messages
 
@@ -125,7 +125,7 @@ Les options suivantes sont disponibles :
 
   Nous recommandons ce paramètre pour les grands commerçants, car un flux de messages constant est attendu et les retards de traitement ne sont pas souhaitables.
 
-- `0` : les consommateurs et consommatrices traitent les messages disponibles dans la file d&#39;attente, ferment la connexion TCP et s&#39;arrêtent. Les consommateurs et consommatrices n’attendent pas que des messages supplémentaires entrent dans la file d’attente, même si le nombre de messages traités est inférieur à la valeur `max_messages` spécifiée dans le fichier `env.php`. Cela peut permettre d’éviter les problèmes liés aux tâches cron en raison des longs délais de traitement des files d’attente des messages.
+- `0` : les consommateurs et consommatrices traitent les messages disponibles dans la file d’attente, ferment la connexion TCP et s’arrêtent. Les consommateurs et consommatrices n’attendent pas que des messages supplémentaires entrent dans la file d’attente, même si le nombre de messages traités est inférieur à la valeur `max_messages` spécifiée dans le fichier `env.php`. Cela peut permettre d’éviter les problèmes liés aux tâches cron en raison des longs délais de traitement des files d’attente des messages.
 
   Nous recommandons ce paramètre pour les petits commerçants qui ne s&#39;attendent pas à un flux de messages constant et qui préfèrent conserver les ressources informatiques en échange de retards de traitement mineurs alors qu&#39;il pourrait n&#39;y avoir aucun message pendant des jours.
 
@@ -155,7 +155,7 @@ Commerce utilise une clé de chiffrement pour protéger les mots de passe et d�
 ]
 ```
 
-Apprenez-en davantage sur la [clé de chiffrement](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/encryption-key) dans le guide d’utilisation de _Commerce_.
+Apprenez-en davantage sur la [clé de chiffrement](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/encryption-key) dans le _guide d’utilisation de Commerce_.
 
 ## db
 
@@ -181,7 +181,7 @@ Toutes les configurations de base de données sont disponibles dans ce nœud.
 
 ## default_connection
 
-Définit la connexion par défaut pour les files d’attente de messages. La valeur peut être `db`, `amqp`, `stomp` ou un système de file d’attente personnalisé comme `redismq`. Si vous spécifiez une valeur autre que `db`, le logiciel de file d’attente de messages doit d’abord être installé et configuré. Sinon, les messages ne seront pas traités correctement.
+Définit la connexion par défaut pour les files d’attente de messages. La valeur peut être `db`, `amqp`, `stomp` ou un système de file d’attente personnalisé tel que `redismq`. Si vous spécifiez une valeur autre que `db`, le logiciel de file d&#39;attente de messages doit d&#39;abord être installé et configuré. Sinon, les messages ne seront pas traités correctement.
 
 ```conf
 'queue' => [
@@ -197,12 +197,12 @@ Pour STOMP (ActiveMQ Artemis) :
 ]
 ```
 
-Si `queue/default_connection` est spécifié dans le fichier de `env.php` système, cette connexion est utilisée pour toutes les files d&#39;attente de messages du système, sauf si une connexion spécifique est définie dans un fichier `queue_topology.xml`, `queue_publisher.xml` ou `queue_consumer.xml`.
-Par exemple, si `queue/default_connection` est `amqp` dans `env.php` mais qu’une connexion `db` est spécifiée dans les fichiers XML de configuration de file d’attente d’un module, le module utilisera MySQL comme courtier de messages.
+Si `queue/default_connection` est spécifié dans le fichier `env.php` système, cette connexion est utilisée pour toutes les files d&#39;attente de messages du système, sauf si une connexion spécifique est définie dans un fichier `queue_topology.xml`, `queue_publisher.xml` ou `queue_consumer.xml`.
+Par exemple, si `queue/default_connection` est `amqp` dans `env.php`, mais qu’une connexion `db` est spécifiée dans les fichiers XML de configuration de file d’attente d’un module, le module utilisera MySQL comme courtier en messages.
 
 ## répertoires
 
-Options de mappage de répertoire facultatives devant être définies lorsque le serveur web est configuré pour servir l’application Commerce à partir du répertoire `/pub` pour une [sécurité renforcée](../../installation/tutorials/docroot.md).
+Options de mappage de répertoire facultatives qui doivent être définies lorsque le serveur web est configuré pour servir l’application Commerce à partir du répertoire `/pub` pour une [sécurité améliorée](../../installation/tutorials/docroot.md).
 
 ```conf
 'directories' => [
@@ -234,7 +234,7 @@ Date d’installation de l’application Commerce.
 
 ## serrure
 
-Les paramètres du fournisseur de verrous sont configurés à l’aide du nœud `lock` .
+Les paramètres du fournisseur de verrous sont configurés à l’aide du nœud `lock`.
 
 En savoir plus sur la [configuration du fournisseur de verrouillage](../../installation/tutorials/lock-provider.md).
 
@@ -246,7 +246,7 @@ Le mode de déploiement peut être configuré dans ce nœud.
 'MAGE_MODE' => 'developer'
 ```
 
-En savoir plus sur les [modes d’application](../cli/set-mode.md).
+En savoir plus sur les [modes d&#39;application](../cli/set-mode.md).
 
 ## file d&#39;attente
 
@@ -261,7 +261,7 @@ Les configurations de file d’attente de messages sont disponibles dans ce nœu
 ]
 ```
 
-En savoir plus sur [File d’attente des messages](https://developer.adobe.com/commerce/php/development/components/message-queues/).
+En savoir plus sur [File d&#39;attente des messages](https://developer.adobe.com/commerce/php/development/components/message-queues/).
 
 ## ressource
 
@@ -285,7 +285,7 @@ Les configurations de session sont stockées dans le nœud `session`.
 ],
 ```
 
-En savoir plus sur [Session](../storage/sessions.md).
+En savoir plus sur la [session](../storage/sessions.md).
 
 ## x-frame-options
 
@@ -320,9 +320,9 @@ En savoir plus dans [env-php-config-set](../cli/set-configuration-values.md).
 
 Vous pouvez définir ou remplacer chaque option de configuration (variable avec valeur) par des variables d’environnement au niveau du système d’exploitation (SE).
 
-La configuration `env.php` est stockée dans un tableau avec des niveaux imbriqués. Pour convertir un chemin de tableau imbriqué en chaîne pour les variables d’environnement du système d’exploitation, concaténez chaque clé du chemin avec deux caractères de soulignement `__`, mis en majuscules et précédés du préfixe `MAGENTO_DC_`.
+La configuration `env.php` est stockée dans un tableau avec des niveaux imbriqués. Pour convertir un chemin de tableau imbriqué en chaîne pour les variables d’environnement du système d’exploitation, concaténez chaque clé du chemin avec deux caractères de soulignement `__`, des majuscules et le préfixe `MAGENTO_DC_`.
 
-Par exemple, convertissons le gestionnaire d’enregistrement de session de `env.php` configuration en une variable d’environnement de système d’exploitation.
+Par exemple, convertissons le gestionnaire d’enregistrement de session de la configuration `env.php` en une variable d’environnement de système d’exploitation.
 
 ```conf
 'session' => [
@@ -330,15 +330,15 @@ Par exemple, convertissons le gestionnaire d’enregistrement de session de `env
 ],
 ```
 
-Concaténées avec des clés `__` et mises en majuscules deviendront `SESSION__SAVE`.
+Les clés concaténées avec `__` et mises en majuscules deviendront `SESSION__SAVE`.
 
-Ensuite, nous lui ajoutons le préfixe `MAGENTO_DC_` pour obtenir le `MAGENTO_DC_SESSION__SAVE` de nom de la variable d’environnement du système d’exploitation obtenu.
+Ensuite, nous lui ajoutons le préfixe `MAGENTO_DC_` pour obtenir le nom de variable d’environnement du système d’exploitation `MAGENTO_DC_SESSION__SAVE` obtenu.
 
 ```shell
 export MAGENTO_DC_SESSION__SAVE=files
 ```
 
-Autre exemple : convertissons un chemin d’accès d’option de configuration de `env.php` scalaire.
+Autre exemple : convertissons un chemin d’option de configuration scalaire `env.php`.
 
 ```conf
 'x-frame-options' => 'SAMEORIGIN'
@@ -348,7 +348,7 @@ Autre exemple : convertissons un chemin d’accès d’option de configuration d
 >
 >Bien que le nom de la variable doive être mis en majuscule, la valeur respecte la casse et doit être conservée tel que documenté.
 
-Nous le mettons simplement en majuscules et le précédons de `MAGENTO_DC_` pour recevoir le `MAGENTO_DC_X-FRAME-OPTIONS` final du nom de variable d&#39;environnement du système d&#39;exploitation.
+Nous le mettons simplement en majuscules et le précédons de `MAGENTO_DC_` pour recevoir le nom final de la variable d&#39;environnement du système d&#39;exploitation `MAGENTO_DC_X-FRAME-OPTIONS`.
 
 ```shell
 export MAGENTO_DC_X-FRAME-OPTIONS=SAMEORIGIN
@@ -360,13 +360,13 @@ export MAGENTO_DC_X-FRAME-OPTIONS=SAMEORIGIN
 
 ## Remplacer la configuration du fichier par des variables
 
-Pour remplacer les options de configuration de `env.php` existantes par une variable d’environnement de système d’exploitation, l’élément de tableau de la configuration doit être codé JSON et défini comme une valeur de la variable de système d’exploitation `MAGENTO_DC__OVERRIDE`.
+Pour remplacer les options de configuration `env.php` existantes par une variable d’environnement de système d’exploitation, l’élément de tableau de la configuration doit être codé JSON et défini comme une valeur de la variable de système d’exploitation `MAGENTO_DC__OVERRIDE`.
 
 Lorsque `MAGENTO_DC__OVERRIDE` est défini, le framework Commerce contourne les valeurs correspondantes dans le fichier `env.php` et lit la configuration directement à partir de la variable d’environnement. Les valeurs du fichier `env.php` restent inchangées, mais sont ignorées pour les sections de configuration remplacées.
 
 >[!IMPORTANT]
 >
->La variable `MAGENTO_DC__OVERRIDE` contourne complètement les sections de configuration spécifiées dans le fichier `env.php`. Ce comportement est différent de celui des variables de `MAGENTO_DC_` individuelles, qui ont une priorité inférieure aux valeurs du fichier `env.php`.
+>La variable `MAGENTO_DC__OVERRIDE` contourne complètement les sections de configuration spécifiées dans le fichier `env.php`. Ce comportement est différent de celui des variables `MAGENTO_DC_` individuelles, qui ont une priorité inférieure aux valeurs du fichier `env.php`.
 
 Si vous devez remplacer plusieurs options de configuration, assemblez-les toutes dans un seul tableau avant l’encodage JSON.
 

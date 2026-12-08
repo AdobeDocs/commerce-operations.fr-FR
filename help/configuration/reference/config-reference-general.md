@@ -30,24 +30,24 @@ ht-degree: 0%
 ---
 # Référence des chemins de configuration généraux et avancés
 
-Cette rubrique répertorie les chemins de configuration généraux et avancés ainsi que les valeurs _non_ [&#x200B; sensibles et spécifiques au système](config-reference-sens.md). La commande [`magento app:config:dump` écrit &#x200B;](../cli/export-configuration.md) ces valeurs dans le fichier de configuration partagé, `app/etc/config.php`, qui doit se trouver dans le contrôle de code source.
+Cette rubrique répertorie les chemins de configuration généraux et avancés, ainsi que les _valeurs non_ [sensibles et spécifiques au système](config-reference-sens.md). La commande [`magento app:config:dump`](../cli/export-configuration.md) écrit ces valeurs dans le fichier de configuration partagé, `app/etc/config.php`, qui doit se trouver dans le contrôle de code source.
 
-Pour remplacer éventuellement des paramètres de configuration ou définir des paramètres sensibles, voir [Utiliser des variables d’environnement pour remplacer des paramètres de configuration](override-config-settings.md#environment-variables).
+Pour remplacer éventuellement des paramètres de configuration ou définir des paramètres sensibles, voir [Utiliser des variables d&#39;environnement pour remplacer des paramètres de configuration](override-config-settings.md#environment-variables).
 
 ## Catégorie générale
 
-Cette section répertorie les noms de variables et les chemins de configuration disponibles pour les options dans Admin sous **Magasins** > Paramètres > **Configuration** > **Général**.
+Cette section répertorie les noms de variables et les chemins de configuration disponibles pour les options dans l’administration sous **Magasins** > Paramètres > **Configuration** > **Général**.
 
 ### Chemins généraux
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > Général > **Général**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > Général > **Général**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? | Sensible ? |
 |--------------|--------------|--------------|--------------|
-| Pays par défaut | `general/country/default` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![&#x200B; Sensible &#x200B;](/help/assets/configuration/cloud-sens.png) |
-| Autoriser les pays | `general/country/allow` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![&#x200B; Sensible &#x200B;](/help/assets/configuration/cloud-sens.png) |
-| Le code postal est facultatif pour | `general/country/optional_zip_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![&#x200B; Sensible &#x200B;](/help/assets/configuration/cloud-sens.png) |
-| Pays de l&#39;Union européenne | `general/country/eu_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![&#x200B; Sensible &#x200B;](/help/assets/configuration/cloud-sens.png) |
+| Pays par défaut | `general/country/default` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensible](/help/assets/configuration/cloud-sens.png) |
+| Autoriser les pays | `general/country/allow` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensible](/help/assets/configuration/cloud-sens.png) |
+| Le code postal est facultatif pour | `general/country/optional_zip_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensible](/help/assets/configuration/cloud-sens.png) |
+| Pays de l&#39;Union européenne | `general/country/eu_countries` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | ![Sensible](/help/assets/configuration/cloud-sens.png) |
 | Destinations principales | `general/country/destinations` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | L’état est requis pour | `general/region/state_required` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Autoriser à choisir l’état s’il est facultatif pour le pays | `general/region/display_all` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
@@ -56,11 +56,11 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 | Unité De Poids | `general/locale/weight_unit` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Premier jour de la semaine | `general/locale/firstday` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Jours de week-end | `general/locale/weekend` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
-| Restriction d’accès | `general/restriction/is_active` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) | |
-| Mode de restriction | `general/restriction/mode` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) | |
-| Page de démarrage | `general/restriction/http_redirect` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) | |
-| Page de destination | `general/restriction/cms_page` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) | |
-| Réponse HTTP | `general/restriction/http_status` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) | |
+| Restriction d’accès | `general/restriction/is_active` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) | |
+| Mode de restriction | `general/restriction/mode` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) | |
+| Page de démarrage | `general/restriction/http_redirect` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) | |
+| Page de destination | `general/restriction/cms_page` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) | |
+| Réponse HTTP | `general/restriction/http_status` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) | |
 | Nom de la boutique | `general/store_information/name` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Numéro de téléphone de la boutique | `general/store_information/phone` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
 | Stocker les heures d&#39;ouverture | `general/store_information/hours` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> | |
@@ -77,7 +77,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins web
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Web**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Général** > **Web**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -109,7 +109,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins de configuration des devises
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Configuration de la devise**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Général** > **Configuration de la devise**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -134,7 +134,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins des contacts
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Contacts**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Général** > **Contacts**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -147,7 +147,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins d’accès aux rapports
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Rapports**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Général** > **Rapports**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -158,7 +158,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins de gestion de contenu
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Gestion de contenu**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Général** > **Gestion de contenu**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -172,7 +172,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins de création de rapports New Relic
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Général** > **Rapports New Relic**.
+Ces valeurs de configuration sont disponibles dans l’administration dans les **magasins** > Paramètres > **Configuration** > **Général** > **Rapports New Relic**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -184,11 +184,11 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ## Catégorie avancée
 
-Cette section répertorie les noms de variables et les chemins de configuration disponibles pour les options dans Admin sous **Magasins** > Paramètres > **Configuration** > **Avancé**.
+Cette section répertorie les noms de variables et les chemins de configuration disponibles pour les options dans l’administration sous **Magasins** > Paramètres > **Configuration** > **Avancé**.
 
 ### Chemins d’accès admin
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Avancé** > **Admin**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Avancé** > **Admin**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -226,7 +226,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins système
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Avancé** > **Système**.
+Ces valeurs de configuration sont disponibles dans l’administration dans **Magasins** > Paramètres > **Configuration** > **Avancé** > **Système**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
@@ -247,20 +247,20 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 | Nettoyage de l’historique tous les | `system/cron/default/history_cleanup_every` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Durée de vie de l’historique de succès | `system/cron/default/history_success_lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Durée de vie de l’historique des échecs | `system/cron/default/history_failure_lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Générer des planifications toutes les | `system/cron/staging/schedule_generate_every` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Planifier en avance pour | `system/cron/staging/schedule_ahead_for` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Ignoré si non exécuté dans | `system/cron/staging/schedule_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Nettoyage de l’historique tous les | `system/cron/staging/history_cleanup_every` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Durée de vie de l’historique de succès | `system/cron/staging/history_success_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Durée de vie de l’historique des échecs | `system/cron/staging/history_failure_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Utiliser un processus distinct | `system/cron/staging/use_separate_process` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Générer des planifications toutes les | `system/cron/catalog/event/schedule_generate_every` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Planifier en avance pour | `system/cron/catalog/event/schedule_ahead_for` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Ignoré si non exécuté dans | `system/cron/catalog/event/schedule_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Nettoyage de l’historique tous les | `system/cron/catalog/event/history_cleanup_every` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Durée de vie de l’historique de succès | `system/cron/catalog/event/history_success_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Durée de vie de l’historique des échecs | `system/cron/catalog/event/history_failure_lifetime` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
-| Utiliser un processus distinct | `system/cron/catalog/event/use_separate_process` | ![Commerce uniquement](/help/assets/configuration/cloud-ee.png) |
+| Générer des planifications toutes les | `system/cron/staging/schedule_generate_every` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Planifier en avance pour | `system/cron/staging/schedule_ahead_for` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Ignoré si non exécuté dans | `system/cron/staging/schedule_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Nettoyage de l’historique tous les | `system/cron/staging/history_cleanup_every` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Durée de vie de l’historique de succès | `system/cron/staging/history_success_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Durée de vie de l’historique des échecs | `system/cron/staging/history_failure_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Utiliser un processus distinct | `system/cron/staging/use_separate_process` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Générer des planifications toutes les | `system/cron/catalog/event/schedule_generate_every` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Planifier en avance pour | `system/cron/catalog/event/schedule_ahead_for` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Ignoré si non exécuté dans | `system/cron/catalog/event/schedule_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Nettoyage de l’historique tous les | `system/cron/catalog/event/history_cleanup_every` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Durée de vie de l’historique de succès | `system/cron/catalog/event/history_success_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Durée de vie de l’historique des échecs | `system/cron/catalog/event/history_failure_lifetime` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
+| Utiliser un processus distinct | `system/cron/catalog/event/use_separate_process` | ![Commerce-uniquement](/help/assets/configuration/cloud-ee.png) |
 | Utiliser un processus distinct | `system/cron/default/use_separate_process` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Désactiver les communications par e-mail | `system/smtp/disable` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Définir le chemin de retour | `system/smtp/set_return_path` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
@@ -282,7 +282,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 | Exporter la configuration | `system/full_page_cache/varnish/export_button_version4` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Jours enregistrés dans le journal | `system/bulk/lifetime` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Stockage multimédia | `system/media_storage_configuration/media_storage` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
-| Sélectionner la base de données des médias | `system/media_storage_configuration/media_database` (obsolète dans Commerce 2.4.3) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
+| Base de données Select Media | `system/media_storage_configuration/media_database` (obsolète dans Commerce 2.4.3) | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Heure de mise à jour de l’environnement | `system/media_storage_configuration/configuration_update_time` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Enregistrer les fichiers, jours | `system/magento_scheduled_import_export_log/save_days` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
 | Activer le nettoyage planifié de l’historique des fichiers | `system/magento_scheduled_import_export_log/enabled` | <!-- ![Not Commerce-only](/help/assets/configuration/red-x.png) --> |
@@ -294,7 +294,7 @@ Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Par
 
 ### Chemins du développeur
 
-Ces valeurs de configuration sont disponibles dans Admin dans **Magasins** > Paramètres > **Configuration** > **Avancé** > **Développeur**.
+Ces valeurs de configuration sont disponibles dans l’administration dans les **magasins** > Paramètres > **Configuration** > **Avancés** > **Développeur**.
 
 | Nom | Chemin de configuration | Commerce uniquement ? |
 |--------------|--------------|--------------|
