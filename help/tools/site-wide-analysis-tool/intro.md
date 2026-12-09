@@ -34,7 +34,7 @@ Ce guide fournit une vue d’ensemble holistique de [!DNL Site-Wide Analysis Too
 >
 >Après l’application d’une recommandation, sa mise à jour dans le tableau de bord de l’outil d’analyse à l’échelle du site ou dans le rapport généré peut prendre quelques jours.
 >
->Les rapports [!DNL Site-Wide Analysis Tool] portent sur les données au niveau du système. Pour obtenir des rapports sur les données d’application du produit, des ventes, du marketing et d’autres données commerciales Adobe Commerce, consultez [Rapports Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/start/reporting/reports-menu).
+>Les rapports [!DNL Site-Wide Analysis Tool] portent sur les données au niveau du système. Pour obtenir des rapports sur les données d’application du produit, des ventes, du marketing et d’autres données commerciales Adobe Commerce, consultez [Rapports Adobe Commerce](https://experienceleague.adobe.com/fr/docs/commerce-admin/start/reporting/reports-menu).
 
 ![Tableau de bord de l’outil d’analyse à l’échelle du site](../../assets/tools/swat-dashboard.png){width="700" zoomable="yes"}
 
@@ -48,7 +48,7 @@ Voir cette [vidéo d&#39;introduction](https://www.youtube.com/watch?v=KW2R8ki_R
   - Affiche le **[!UICONTROL Security Center Widget]** qui fournit des liens vers les ressources suivantes :
     - [Conformité de la version  [!DNL Stack]  de Tech avec [!DNL end of life (EOL)]](/help/installation/system-requirements.md)
     - [Bulletin de sécurité d’Adobe](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
-    - [Recommandations de  [!DNL Security Scan Tool]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/security-scan)
+    - [Recommandations de  [!DNL Security Scan Tool]](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool] Recommandations De Bonnes Pratiques En Matière De Sécurité](/help/tools/site-wide-analysis-tool/recommendations.md)
 
 - **Informations** - Fournit des coordonnées du client et un résumé des tickets actuels, avec des informations détaillées sur chaque produit Adobe Commerce installé.
@@ -56,7 +56,7 @@ Voir cette [vidéo d&#39;introduction](https://www.youtube.com/watch?v=KW2R8ki_R
 - **Recommandations** - Fournit un [score d’index d’intégrité SWAT](swat-health-index.md) pour effectuer le suivi de l’intégrité du site et répertorie les recommandations en fonction des bonnes pratiques pour résoudre les problèmes détectés sur votre site :
   - Pour les modifications nécessitant une mise à jour de l’infrastructure, envoyez une demande d’assistance.
   - Pour les modifications nécessitant une mise à jour de l’application, effectuez les modifications vous-même.
-  - Pour les modifications nécessitant une intervention manuelle, comme un [déploiement du code](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/architecture/pro-develop-deploy-workflow#deployment-workflow), demandez de l’aide à votre administrateur système ou à vos développeurs.
+  - Pour les modifications nécessitant une intervention manuelle, comme un [déploiement du code](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/architecture/pro-develop-deploy-workflow#deployment-workflow), demandez de l’aide à votre administrateur système ou à vos développeurs.
 
 - **Exceptions** - Répertorie les erreurs générées par l’application en raison de conditions anormales sans gestionnaire d’erreurs.
 
@@ -69,9 +69,9 @@ Voir cette [vidéo d&#39;introduction](https://www.youtube.com/watch?v=KW2R8ki_R
 Affichez des informations importantes sur votre site en un seul endroit. [!DNL Site-Wide Analysis Tool] vous permet d’obtenir un accès direct aux informations et depuis les [!UICONTROL Security Center Widget], [!DNL Upgrade Compatibility Tool] et [!DNL Managed Alerts].
 
 - **[!UICONTROL Security Center Widget]** - Affiche des informations sur la sécurité de votre site.<br>
-Les informations de sécurité incluent la conformité de la version [Tech [!DNL Stack] avec [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] les recommandations de sécurité relatives aux bonnes pratiques](/help/tools/site-wide-analysis-tool/recommendations.md).
+Les informations de sécurité incluent la conformité de la version [Tech [!DNL Stack] avec [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] les recommandations de sécurité relatives aux bonnes pratiques](/help/tools/site-wide-analysis-tool/recommendations.md).
 
-  Le [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/security/security-scan) fournit aux clients Adobe Commerce et Magento Open-Source des informations en temps réel sur la position de sécurité de leur boutique en détectant de manière proactive les programmes malveillants et en les avertissant si leur boutique est compromise.
+  Le [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/fr/docs/commerce-admin/systems/security/security-scan) fournit aux clients Adobe Commerce et Magento Open-Source des informations en temps réel sur la position de sécurité de leur boutique en détectant de manière proactive les programmes malveillants et en les avertissant si leur boutique est compromise.
 
 - **[[!DNL Upgrade Compatibility Tool]](../../upgrade/upgrade-compatibility-tool/overview.md)** - Vérifie votre instance Adobe Commerce par rapport à la version mise à niveau et signale les problèmes critiques, les erreurs et les avertissements à corriger avant la mise à niveau. La résolution de ces problèmes simplifie le processus de mise à niveau. »
 
