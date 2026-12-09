@@ -4,10 +4,10 @@ user-guide-description: Accédez à toutes les informations de mise à jour rela
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 32%
+source-wordcount: '112'
+ht-degree: 33%
 ---
 
 # Informations sur la version {#release}
@@ -55,7 +55,7 @@ ht-degree: 32%
 - Planification et politiques {#planning}
   - [Politique relative au cycle de vie](lifecycle-policy.md)
   - [Actions et délais requis pour sécuriser les environnements Commerce](security-enforcement-policy.md)
-  - [Politique de correctifs de sécurité isolés mensuels](monthly-isolated-security-patches.md)
+  - [Politique de correctifs de sécurité](security-patching-policy.md)
   - [Politique de version](versioning-policy.md)
   - [Calendrier des versions](schedule.md)
 - [Fonctionnalités par version](features.md)
@@ -64,4 +64,4 @@ ht-degree: 32%
   - [Adobe Commerce](packages/adobe-commerce.md)
   - [Magento Open Source](packages/magento-open-source.md)
 - [Mises à jour de la documentation](documentation-updates.md)
-- [Retour aux guides opérationnels](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=fr)
+- [Retour aux guides opérationnels](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)
