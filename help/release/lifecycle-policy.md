@@ -3,7 +3,7 @@ title: Politique relative au cycle de vie des logiciels
 description: Découvrez la prise en charge standard d’Adobe Commerce, la prise en charge étendue et la période de transition de sécurité uniquement, avec des dates de fin de prise en charge pour chaque ligne de version.
 exl-id: 9ee4ecc8-d893-412a-a605-5a8606a1b9a9
 nudge: true
-last-update: 2026-09-18
+last-update: 2026-12-09
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -15,7 +15,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 5c11323fedae3b7343996f93cd250398476c16a3
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 0%
@@ -31,7 +31,7 @@ Adobe ne fournit pas de correctifs de sécurité et de qualité pour les service
 
 Période d’assistance standard de trois ans à compter de la date de disponibilité générale (GA). La prise en charge standard inclut des correctifs de qualité, des correctifs de sécurité et une prise en charge complète d’Adobe Commerce sur appel.
 
-- **Correctifs de qualité** - Les clients peuvent accéder aux correctifs de qualité en contactant [l’assistance Adobe Commerce](https://experienceleague.adobe.com/fr/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) ou par le biais du libre-service [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr).
+- **Correctifs de qualité** - Les clients peuvent accéder aux correctifs de qualité en contactant [l’assistance Adobe Commerce](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-help-center-user-guide) ou par le biais du libre-service [[!DNL Quality Patches Tool]](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).
 
 - **Correctifs de sécurité** - Adobe fournit des correctifs de sécurité par le biais de [correctifs de sécurité](versioning-policy.md#security-patch-release) cumulés pour la période de prise en charge de trois ans. Pour les vulnérabilités dont le score CVSS (Common Vulnerability Scoring System) est égal ou supérieur à 9,0, Adobe propose également des [correctifs de sécurité critiques isolés](versioning-policy.md#isolated-critical-security-fix) facultatifs.
 
@@ -43,7 +43,7 @@ Période d’assistance standard de trois ans à compter de la date de disponibi
 
 >[!NOTE]
 >
->Adobe introduit une politique de mise à niveau de version forcée pour Adobe Commerce on Cloud afin d’aider chaque client à rester sur une plateforme sécurisée et prise en charge. À compter du **1er juin 2027**, Adobe ne gérera plus les environnements cloud exécutant des versions de Commerce non prises en charge et sera forcé de prendre les mesures appropriées pour garantir la sécurité de la plateforme Adobe Commerce et de ses clients. Cela comprend la suspension du trafic vers les infrastructures touchées. Par conséquent, votre storefront d’e-commerce se déconnectera. Si vous exécutez sur Cloud, vous devez passer à une version d’Adobe Commerce prise en charge ou migrer vers [!DNL Adobe Commerce as a Cloud Service] avant la date [&#x200B; publiée de fin de prise en charge étendue](lifecycle-policy.md#end-of-support-dates) pour votre ligne de version. Si vous utilisez les versions 2.4.4 à 2.4.9, consultez l’[Avis de sécurité et de conformité](security-enforcement-policy.md) pour connaître les actions et les délais spécifiques qui s’appliquent à votre environnement.
+>Adobe introduit une politique de mise à niveau de version forcée pour Adobe Commerce on Cloud afin d’aider chaque client à rester sur une plateforme sécurisée et prise en charge. À compter du **1er juin 2027**, Adobe ne gérera plus les environnements cloud exécutant des versions de Commerce non prises en charge et sera forcé de prendre les mesures appropriées pour garantir la sécurité de la plateforme Adobe Commerce et de ses clients. Cela comprend la suspension du trafic vers les infrastructures touchées. Par conséquent, votre storefront d’e-commerce se déconnectera. Si vous exécutez sur Cloud, vous devez passer à une version d’Adobe Commerce prise en charge ou migrer vers [!DNL Adobe Commerce as a Cloud Service] avant la date [ publiée de fin de prise en charge étendue](lifecycle-policy.md#end-of-support-dates) pour votre ligne de version. Si vous utilisez les versions 2.4.4 à 2.4.9, consultez l’[Avis de sécurité et de conformité](security-enforcement-policy.md) pour connaître les actions et les délais spécifiques qui s’appliquent à votre environnement.
 
 ## Période transitoire réservée à la sécurité
 
@@ -221,7 +221,7 @@ Si vous utilisez une version dont les dates de fin de prise en charge sont appro
 - Vous avez accès aux dernières fonctionnalités d’Adobe : marchandisage optimisé par l’IA, architecture de storefront composable et intégrations natives d’Adobe Experience Cloud.
 - Vous éliminez les cycles de mise à niveau récurrents.
 
-Contactez l’équipe de votre compte Adobe pour commencer une évaluation de la migration. Voir [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/fr/docs/commerce/cloud-service/overview) pour la présentation du produit.
+Contactez l’équipe de votre compte Adobe pour commencer une évaluation de la migration. Voir [Adobe Commerce as a Cloud Service](https://experienceleague.adobe.com/en/docs/commerce/cloud-service/overview) pour la présentation du produit.
 
 ### Chemin alternatif : effectuer une mise à niveau vers une version prise en charge d’Adobe Commerce on cloud ou on-premise
 
