@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # Vue d’ensemble
 
 Ce projet utilise des tâches Rake pour automatiser des parties du workflow de documentation. La plupart des tâches sont partagées entre les référentiels de documents ExL Commerce et proviennent de la gemme [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks). Certaines tâches ci-dessous sont spécifiques à ce référentiel.
@@ -57,13 +45,13 @@ whatsnew_consolidated:
   projects:
     - repo: commerce-operations.en
       title: Adobe Commerce operational guides
-      website: https://experienceleague.adobe.com/fr/docs/commerce-operations/operational-guides/home
+      website: https://experienceleague.adobe.com/en/docs/commerce-operations/operational-guides/home
     - repo: commerce-webapi
       title: Adobe Commerce web APIs
       website: https://developer.adobe.com/commerce/webapi/
     - repo: commerce.en
       title: Adobe Commerce
-      website: https://experienceleague.adobe.com/fr/docs/commerce
+      website: https://experienceleague.adobe.com/en/docs/commerce
 ```
 
 Déplacez les entrées pour modifier l’ordre des sections. Vous pouvez librement entrelacer des projets depuis les deux plateformes. Les noms de référentiel se terminant par `.en` utilisent le chemin d’accès source ExL, `help/_includes/templated/whats-new.md`. Tous les autres référentiels utilisent le chemin d’accès source DevSite, `src/pages/_includes/templated/whats-new.md`.
@@ -101,6 +89,34 @@ Les lignes, doublons, en-têtes de projet en texte brut, les phrases sources si 
 L’entrée doit déjà exister. Exécutez `bundle exec rake whatsnew_consolidated` séparément lorsque vous souhaitez l&#39;actualiser. La tâche de retour d’informations ne récupère pas le contenu distant, ne lit pas la configuration du projet ou ne régénère pas ses entrées.
 
 Une entrée manquante ou incorrecte échoue sans remplacer une inclusion filtrée existante. Le fichier d’entrée n’est jamais modifié et la sortie filtrée est publiée automatiquement.
+
+### `check_product_availability_versions`
+
+Vérifie les versions d’extension et de service dans [`_data/product-availability.yml`](_data/product-availability.yml) par rapport à leurs notes de mise à jour liées. La procédure décrite ci-dessous permet d&#39;actualiser les données de disponibilité des produits et d&#39;identifier les entrées nécessitant une révision manuelle.
+
+Seule la version de la ligne d&#39;assistance de chaque produit marquée `(latest)` est mise à jour. Les versions de toutes les autres lignes de prise en charge restent inchangées.
+
+**Utilisation :**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+La tâche ne prend aucun argument et nécessite un accès réseau aux notes de mise à jour liées. Il vérifie chaque entrée sous `extensions` et `services` à l’aide de son URL `docs.Release Notes` et de la ligne d’assistance dont la valeur `core` contient `latest`.
+
+La version actuelle ne doit contenir qu&#39;un numéro de version en deux ou trois parties, par exemple `1.2` ou `1.2.3`. La tâche demande l&#39;URL des notes de mise à jour avec un suffixe `.md`, sans fragment. Après avoir ignoré le premier en-tête, il utilise le premier numéro de version dans un en-tête qui ne contient pas de marqueur alpha ou bêta.
+
+> **Remarque :** lorsque vous ajoutez une nouvelle extension ou un nouveau service, définissez `docs.Release Notes` sur une page qui inclut le dernier numéro de version dans un en-tête après le titre de la page. Exemples d’en-tête pris en charge : `## Version 1.2.3`, `## Live Search 4.7.2` et `### 2.15.0`. La tâche attend les en-têtes de version dans l’ordre le plus récent en premier. Impossible de détecter un numéro de version uniquement dans le corps de texte ou dans une table. Pour obtenir des exemples, vérifiez les entrées d&#39;extension et de service existantes dans [`_data/product-availability.yml`](_data/product-availability.yml) et leurs notes de mise à jour associées.
+
+**Sortie :**
+
+- Met à jour le `version` immédiatement après la ligne de prise en charge `(latest)` de chaque produit lorsque la version détectée diffère. Il s’agit d’une vérification des différences, et non d’une comparaison de versions plus récentes.
+- Conserve les autres lignes, commentaires et mises en forme de support dans le fichier de données.
+- Écrit `tmp/product-availability-report.md` et imprime le rapport sur la console, y compris les modifications de version et les entrées qui nécessitent une révision manuelle.
+
+Les URL de notes de mise à jour manquantes, les versions actuelles inutilisables, les échecs de récupération et les notes de mise à jour sans version détectable laissent l’entrée affectée inchangée et apparaissent dans le rapport. Ces entrées n’entraînent pas l’échec de la tâche. Par conséquent, passez en revue le rapport même si la commande réussit.
+
+La tâche met à jour uniquement les données et le rapport YAML. Il ne régénère pas les inclusions de disponibilité du produit.
 
 ### `get_released_versions`
 
