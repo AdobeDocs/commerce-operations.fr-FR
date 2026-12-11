@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 74491ec5d49be7a774bb3af0246e4e36d2e2391f
+source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -72,7 +72,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **ACP2E-5257** : correction du problème en raison duquel l’ajout d’un produit au panier est lent pour les clients utilisant des catalogues partagés, en particulier dans les magasins avec des catalogues de produits volumineux ou de nombreuses affectations de catalogue partagé.
 1. **ACP2E-5278** : correction d’un problème en raison duquel l’exportation de jeux de données volumineux pour [!DNL Advanced Reporting] échouait.
 1. **ACP2E-5305** : corrige le problème d’affichage d’une erreur d’obsolescence de PHP 8.5 lors de la création ou de la modification d’un taux de taxe.
-1. **ACP2E-5320** : correction du problème en raison duquel une mise à jour partielle du compte client par le biais de l’API réinitialise les attributs du client avec les valeurs par défaut, même si ces attributs ne sont pas inclus dans la requête.
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)** : correction du problème en raison duquel une mise à jour partielle du compte client par le biais de l’API réinitialise les attributs du client avec les valeurs par défaut, même si ces attributs ne sont pas inclus dans la requête.
 1. **ACP2E-5346** : corrige le problème en raison duquel la mutation GraphQL `updateCustomerV2` prend plus de temps à répondre lorsque le nombre d’adresses enregistrées d’un client augmente, même si la mise à jour ne modifie qu’un champ de compte.
 1. **ACP2E-5367** : correction d’un problème en raison duquel les visiteurs invités correspondant à un segment client provoquaient une fragmentation **[!UICONTROL Full Page Cache]** inutile.
 1. **ACP2E-5375** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur *déclencheur*.
