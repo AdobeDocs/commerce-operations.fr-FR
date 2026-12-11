@@ -1,6 +1,6 @@
 ---
 title: '[!DNL Commerce Version Tool]'
-description: Découvrez les [!DNL Commerce Version Tool] d’Adobe Commerce et utilisez le fournisseur/bin/patch-status pour vérifier mensuellement l’état des correctifs de sécurité.
+description: Découvrez [!DNL Commerce Version Tool] pour Adobe Commerce et utilisez le fournisseur/bin/patch-status pour vérifier mensuellement l’état des correctifs de sécurité.
 TQID: 'https://experienceleague.adobe.com/9lDQtCrcCSIFjt3jUJkqCo-rMlIhhy3tPTtPyT4wt1Q'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -36,17 +36,17 @@ ht-degree: 0%
 ---
 # [!DNL Commerce Version Tool]
 
-Les correctifs de sécurité mensuels pour Adobe Commerce ne sont pas cumulatifs et doivent être appliqués en séquence. Le [!DNL Commerce Version Tool] ([!DNL CVT]) permet aux commerçants de vérifier la couverture des correctifs en signalant les correctifs de sécurité mensuels installés, les correctifs manquants et les fichiers CVE contre lesquels l’installation est protégée.
+Les correctifs de sécurité mensuels pour Adobe Commerce ne sont pas cumulatifs et doivent être appliqués en séquence. [!DNL Commerce Version Tool] ([!DNL CVT]) aide les commerçants à vérifier la couverture des correctifs en signalant les correctifs de sécurité mensuels installés, les correctifs manquants et les fichiers CVE contre lesquels l’installation est protégée.
 
 >[!IMPORTANT]
 >
->L’outil [!DNL CVT] n’est fourni qu’à titre d’information. Il n’applique pas de correctifs, n’annule pas les correctifs et ne modifie pas les fichiers sources Adobe Commerce. Il peut écrire des fichiers cache, des fichiers temporaires d’exécution d’essai et des entrées de journal d’audit pour prendre en charge les rapports d’état de correctif.
+>L&#39;outil [!DNL CVT] est fourni uniquement à titre d&#39;information. Il n’applique pas de correctifs, n’annule pas les correctifs et ne modifie pas les fichiers sources Adobe Commerce. Il peut écrire des fichiers cache, des fichiers temporaires d’exécution d’essai et des entrées de journal d’audit pour prendre en charge les rapports d’état de correctif.
 
 ## Présentation de l’outil
 
-L’outil [!DNL CVT] est un exécutable autonome inclus dans chaque correctif de sécurité Adobe Commerce mensuel. Lorsque le correctif est appliqué à une installation Adobe Commerce, l’outil est installé à l’adresse `vendor/bin/patch-status`. Il nécessite PHP 8.1 ou une version ultérieure et le système `patch` binaire. Il ne nécessite pas de packages Composer, d’extensions PHP non standard, de bootstrap Adobe Commerce ou d’étape d’installation distincte.
+L’outil [!DNL CVT] est un exécutable autonome inclus dans chaque correctif de sécurité Adobe Commerce mensuel. Lorsque le correctif est appliqué à une installation Adobe Commerce, l’outil est installé à l’emplacement `vendor/bin/patch-status`. Il nécessite PHP 8.1 ou une version ultérieure et le système `patch` binaire. Il ne nécessite pas de packages Composer, d’extensions PHP non standard, de bootstrap Adobe Commerce ou d’étape d’installation distincte.
 
-L’outil [!DNL CVT] peut vous aider à :
+L&#39;outil [!DNL CVT] peut vous aider à :
 
 - Détecter les correctifs de sécurité appliqués pour une installation Adobe Commerce prise en charge.
 - Identifiez les correctifs manquants dans une séquence mensuelle de correctifs de sécurité isolés.
@@ -56,7 +56,7 @@ L’outil [!DNL CVT] peut vous aider à :
 
 ## Disponibilité
 
-L’outil [!DNL CVT] prend en charge la création de rapports d’état de correctif pour les plateformes et composants ci-après lorsqu’Adobe fournit des métadonnées de correctif pour la version installée dans le fichier de registre des correctifs.
+L’outil [!DNL CVT] prend en charge les rapports d’état de correctif pour les plateformes et composants suivants lorsqu’Adobe fournit des métadonnées de correctif pour la version installée dans le fichier de registre des correctifs.
 
 | Plateforme ou composant | Disponibilité |
 | --- | --- |
@@ -71,7 +71,7 @@ L’outil [!DNL CVT] prend en charge la création de rapports d’état de corre
 
 ## Cas d’utilisation courants
 
-Utilisez l’outil [!DNL CVT] lorsque vous devez :
+Utiliser l&#39;outil [!DNL CVT] lorsque vous devez :
 
 - Vérifiez si l’installation d’Adobe Commerce comprend les correctifs de sécurité isolés requis.
 - Vérifiez si les ensembles de correctifs ignorés ou incomplets laissent la couverture CVE incomplète.
@@ -80,11 +80,11 @@ Utilisez l’outil [!DNL CVT] lorsque vous devez :
 
 ## Recommandations relatives à l’utilisation des résultats
 
-Traitez la sortie de l’outil [!DNL CVT] comme des données de détection qui prennent en charge la planification des correctifs et la révision de la sécurité.
+Traiter la sortie de l&#39;outil [!DNL CVT] comme des données de détection qui prennent en charge la planification des correctifs et la révision de la sécurité.
 
 Suivez ces instructions :
 
-- Exécutez l’outil [!DNL CVT] pour une installation d’Adobe Commerce stable et prise en charge.
+- Exécutez l’outil [!DNL CVT] sur une installation Adobe Commerce stable et prise en charge.
 - Examinez les correctifs manquants et inconnus avant de revendiquer le statut de sécurité.
 - Conservez la sortie JSON ou CSV pour faciliter l’audit et l’automatisation.
 - Traiter la sortie d&#39;analyse comme des données opérationnelles pertinentes pour la sécurité.
@@ -92,11 +92,11 @@ Suivez ces instructions :
 
 ## Détection des correctifs
 
-L’outil [!DNL CVT] exécute la détection en deux étapes fixes. Les deux étapes s’exécutent toujours lorsque vous générez un rapport d’état des correctifs.
+L&#39;outil [!DNL CVT] exécute la détection en deux étapes fixes. Les deux étapes s’exécutent toujours lorsque vous générez un rapport d’état des correctifs.
 
-- **Détection du compositeur :** l’outil lit le fichier `composer.lock` pour déterminer la version de base [!DNL Adobe Commerce] et les zones de composants installées. Si l’outil ne peut pas détecter une version de base, il se ferme avec le code `1`.
+- **Détection du compositeur :** L’outil lit le fichier `composer.lock` pour déterminer la version de base de [!DNL Adobe Commerce] et les zones de composants installées. Si l’outil ne peut pas détecter une version de base, il se ferme avec le code `1`.
 
-- **Détection d’exécution d’essai :** pour chaque correctif applicable, l’outil applique une vérification d’exécution d’essai par rapport aux modifications apportées au correctif afin de déterminer si le correctif est déjà appliqué, s’il n’est pas appliqué ou si l’état du correctif est inconnu. L’outil gère les dépendances de correctif pendant cette vérification afin que les résultats reflètent la version du composant installé.
+- **Détection d&#39;essai :** Pour chaque correctif applicable, l&#39;outil utilise une vérification d&#39;essai par rapport aux modifications apportées au correctif afin de déterminer si le correctif est déjà appliqué, s&#39;il n&#39;est pas appliqué ou si l&#39;état du correctif est inconnu. L’outil gère les dépendances de correctif pendant cette vérification afin que les résultats reflètent la version du composant installé.
 
 Le rapport inclut uniquement les correctifs qui s’appliquent à l’installation détectée et aux composants installés. Si l’outil ne peut pas confirmer la présence d’un correctif applicable, il le classe comme inconnu.
 
@@ -104,6 +104,6 @@ Le rapport inclut uniquement les correctifs qui s’appliquent à l’installati
 
 Utilisez ces rubriques pour générer, dépanner et suivre les rapports d’état des correctifs :
 
-- [Générez un rapport d’état des correctifs](generate-report.md) pour exécuter l’outil de [!DNL CVT], passer en revue les options de commande et interpréter les résultats du rapport.
+- [Générez un rapport d&#39;état de correctif](generate-report.md) pour exécuter l&#39;outil [!DNL CVT], passer en revue les options de commande et interpréter les résultats du rapport.
 - [[!DNL Commerce Version Tool] dépannage](troubleshooting.md) pour résoudre des résultats inattendus ou des erreurs de commande.
 - [[!DNL Commerce Version Tool] notes de mise à jour](release-notes.md) pour consulter les mises à jour de versions.

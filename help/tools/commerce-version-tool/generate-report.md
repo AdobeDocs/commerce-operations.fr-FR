@@ -1,6 +1,6 @@
 ---
 title: Génération d’un rapport d’état des correctifs
-description: Découvrez comment utiliser le [!DNL Commerce Version Tool] pour générer des rapports d’état des correctifs Adobe Commerce au format JSON ou CSV.
+description: Découvrez comment utiliser [!DNL Commerce Version Tool] pour générer des rapports d’état des correctifs Adobe Commerce au format JSON ou CSV.
 TQID: 'https://experienceleague.adobe.com/-lC-20YMpbTM3tTZjbBO5zD5gb9n7cRah5Ycy8wQoyw'
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -32,20 +32,20 @@ ht-degree: 2%
 ---
 # Génération d’un rapport d’état des correctifs
 
-Utilisez [!DNL Commerce Version Tool] ([!DNL CVT]) pour générer un rapport d’état des correctifs pour une installation d’Adobe Commerce. Le rapport identifie les correctifs de sécurité mensuels appliqués, manquants et inconnus et renvoie la sortie JSON par défaut.
+Utilisez [!DNL Commerce Version Tool] ([!DNL CVT]) pour générer un rapport d’état des correctifs pour une installation Adobe Commerce. Le rapport identifie les correctifs de sécurité mensuels appliqués, manquants et inconnus et renvoie la sortie JSON par défaut.
 
 ## Conditions préalables
 
-Avant d’exécuter [!DNL CVT], vérifiez les points suivants :
+Avant d’exécuter [!DNL CVT], vérifiez que :
 
 - L’installation cible utilise une version et une édition d’Adobe Commerce prises en charge.
 - `composer.lock` est présent et correspond à l’environnement que vous souhaitez inspecter.
-- PHP et le système `patch` binaire sont disponibles.
+- PHP et le binaire système `patch` sont disponibles.
 - Vous pouvez lire les fichiers du projet à partir de l’environnement dans lequel vous exécutez la commande .
 - L’outil peut écrire dans `var/patch_metadata/` et `var/log/` si vous souhaitez des fichiers cache et des entrées de journal d’audit.
 - Les informations d’identification sont disponibles via `COMPOSER_AUTH` ou `auth.json` si des correctifs avec droits d’accès s’appliquent à l’installation.
 
-L’outil [!DNL CVT] vérifie les informations d’identification de correctif `COMPOSER_AUTH`, le `auth.json` de projet Adobe Commerce et le `auth.json` du compositeur global.
+L’outil [!DNL CVT] vérifie les informations d’identification de correctif dépendantes du droit `COMPOSER_AUTH`, du projet Adobe Commerce `auth.json` et du compositeur global `auth.json`.
 
 ## Générer le rapport
 
@@ -55,7 +55,7 @@ L’outil [!DNL CVT] vérifie les informations d’identification de correctif `
 php vendor/bin/patch-status
 ```
 
-Pour vérifier une autre installation d’Adobe Commerce, utilisez l’option `--root` :
+Pour vérifier une autre installation d&#39;Adobe Commerce, utilisez l&#39;option `--root` :
 
 ```bash
 php vendor/bin/patch-status --root=/path/to/commerce
@@ -127,7 +127,7 @@ Le rapport patch-status regroupe les résultats des patches selon les valeurs su
 
 | Statut du correctif | Signification |
 | --- | --- |
-| Appliqué | L’outil [!DNL CVT] détecte le correctif de sécurité mensuel dans la base de code d’Adobe Commerce. |
+| Appliqué | L’outil [!DNL CVT] détecte le correctif de sécurité mensuel dans la base de code Adobe Commerce. |
 | Manquant | Le correctif s’applique à la version ou au composant Adobe Commerce installé, mais l’outil [!DNL CVT] ne le détecte pas. |
 | Inconnu | L’outil ne peut pas confirmer l’état du correctif à partir du registre disponible, de la comparaison des correctifs ou du résultat de la détection. |
 
@@ -141,7 +141,7 @@ La sortie JSON signale les valeurs de statut CVE en majuscules.
 | --- | --- |
 | `PROTECTED` | Le correctif applicable est détecté pour le CVE ou le composant. |
 | `VULNERABLE` | Il manque un correctif applicable pour le CVE ou le composant. |
-| `UNKNOWN` | L’outil [!DNL CVT] ne peut pas déterminer l’état du fichier CVE à partir des données de registre et de détection disponibles. |
+| `UNKNOWN` | L&#39;outil [!DNL CVT] ne peut pas déterminer le statut du CVE à partir des données de registre et de détection disponibles. |
 | `NOT_APPLICABLE` | Le CVE s’applique à un composant qui n’est pas installé, comme Adobe Commerce business-to-business (B2B), Adobe Commerce Page Builder ou Adobe Commerce Inventory. |
 
 {style="table-layout:auto"}
@@ -150,18 +150,18 @@ La sortie JSON signale les valeurs de statut CVE en majuscules.
 
 Le rapport peut inclure les informations suivantes :
 
-- **Version de base d’Adobe Commerce** - Version de base installée détectée depuis `composer.lock`.
-- **Source du registre** - Indique si les métadonnées de correctif proviennent de `remote`, `cache` ou `stale_cache`.
-- **Composants installés** - zones de package Adobe Commerce détectées depuis `composer.lock`.
+- **Version de base d’Adobe Commerce** - Version de base installée détectée à partir de `composer.lock`.
+- **Source du registre** - Si les métadonnées de correctif proviennent de `remote`, `cache` ou `stale_cache`.
+- **Composants installés** - Zones de package Adobe Commerce détectées depuis `composer.lock`.
 - **Correctifs appliqués** - Correctifs de sécurité mensuels détectés dans la base de code Adobe Commerce.
 - **Correctifs manquants** - Correctifs de sécurité mensuels qui s’appliquent, mais ne sont pas détectés.
 - **Correctifs inconnus** - Correctifs que l’outil [!DNL CVT] ne peut pas classer.
 - **État de vulnérabilité par CVE** - Couverture CVE mappée à un état protégé, vulnérable, sans objet ou inconnu.
-- **Avertissements** - Conditions susceptibles d&#39;affecter la fiabilité ou l&#39;exhaustivité du rapport.
+- **Avertissements** - Conditions pouvant affecter la fiabilité ou l&#39;exhaustivité du rapport.
 
 ## Registre et cache des correctifs
 
-Le fichier de registre des correctifs contient les métadonnées de correctif utilisées par l&#39;outil [!DNL CVT] pour déterminer les correctifs qui s&#39;appliquent à une version installée. L’outil utilise un nouveau cache de registre lorsqu’il est disponible, récupère le registre distant si nécessaire et peut utiliser un cache obsolète avec un avertissement si le réseau n’est pas disponible. N’utilisez `--no-cache` que lorsque vous avez besoin d’effectuer de nouvelles récupérations à distance.
+Le fichier de registre des correctifs contient les métadonnées de correctif que l&#39;outil [!DNL CVT] utilise pour déterminer les correctifs qui s&#39;appliquent à une version installée. L’outil utilise un nouveau cache de registre lorsqu’il est disponible, récupère le registre distant si nécessaire et peut utiliser un cache obsolète avec un avertissement si le réseau n’est pas disponible. Utilisez `--no-cache` uniquement lorsque vous avez besoin de nouvelles récupérations à distance.
 
 ## Rubriques connexes
 
