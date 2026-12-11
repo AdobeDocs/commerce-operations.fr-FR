@@ -35,12 +35,12 @@ Le QPT est destiné à la résolution ciblée de problèmes, et non à la mainte
 
 QPT ne remplace pas les mises à niveau d’Adobe Commerce, les procédures de mise à jour de sécurité ou le développement personnalisé.
 
-Regardez la [vidéo technique](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) pour savoir comment utiliser l’outil de correctifs de qualité.
+Regardez la [vidéo technique](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=fr) pour savoir comment utiliser l’outil de correctifs de qualité.
 
 >[!INFO]
 >
 >Voir [Application de correctifs individuels](#apply-individual-patches) pour obtenir des instructions sur l’application de correctifs à vos projets Adobe Commerce.
->Voir [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) pour afficher les correctifs publiés et leurs versions Adobe Commerce prises en charge.
+>Voir [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) pour afficher les correctifs publiés et leurs versions Adobe Commerce prises en charge.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Les correctifs disponibles sont déterminés par :
 
 | Type | Description |
 |--- |--- |
-| Facultatif | Tous les correctifs du package [!DNL Quality Patches Tool] et [Guide de Commerce sur les infrastructures cloud > Appliquer des correctifs](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) sont facultatifs pour les installations Adobe Commerce. |
+| Facultatif | Tous les correctifs du package [!DNL Quality Patches Tool] et [Guide de Commerce sur les infrastructures cloud > Appliquer des correctifs](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=fr) sont facultatifs pour les installations Adobe Commerce. |
 | Obsolète | Un patch qui n’est plus recommandé et qui a généralement été remplacé par un autre patch. Si vous avez appliqué le correctif, nous vous recommandons de le rétablir. Une fois le correctif rétabli, il est supprimé du tableau d’état. |
 
 ### Statut du correctif
@@ -112,7 +112,7 @@ Les correctifs disponibles sont déterminés par :
 
 >[!WARNING]
 >
->Testez les correctifs dans un environnement de développement ou d’évaluation avant de les déployer en production. Créez une sauvegarde avant d’appliquer les correctifs. Voir [Sauvegarder et restaurer le système de fichiers, le média et la base de données](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Testez les correctifs dans un environnement de développement ou d’évaluation avant de les déployer en production. Créez une sauvegarde avant d’appliquer les correctifs. Voir [Sauvegarder et restaurer le système de fichiers, le média et la base de données](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=fr).
 
 Avant d’appliquer un correctif, consultez la description du correctif pour déterminer si le problème affecte votre environnement.
 
@@ -142,7 +142,7 @@ Après avoir appliqué un correctif, nettoyez le cache avant de valider les modi
 
 >[!WARNING]
 >
->Testez la réversion des correctifs dans un environnement de développement ou d’évaluation avant le déploiement en production. Créez une sauvegarde avant de rétablir les correctifs. Voir [Sauvegarder et restaurer le système de fichiers, le média et la base de données](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Testez la réversion des correctifs dans un environnement de développement ou d’évaluation avant le déploiement en production. Créez une sauvegarde avant de rétablir les correctifs. Voir [Sauvegarder et restaurer le système de fichiers, le média et la base de données](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=fr).
 
 Pour rétablir un seul correctif, exécutez la commande suivante où `ACP2E-XXXX` est l’identifiant de correctif spécifié dans le tableau d’état :
 

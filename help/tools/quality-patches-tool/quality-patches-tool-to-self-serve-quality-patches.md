@@ -52,4 +52,4 @@ Après avoir installé l’outil, vous pouvez vérifier les correctifs disponibl
 * Notes de mise à jour de l’outil de correctifs de qualité {#quality-patches-tool-release-notes}
   * [Notes de mise à jour de l’outil de correctifs de qualité version 1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Notes de mise à jour de l’outil de correctifs de qualité v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr)
