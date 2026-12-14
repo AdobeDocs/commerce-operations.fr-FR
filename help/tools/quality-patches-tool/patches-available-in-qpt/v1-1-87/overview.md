@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -74,7 +74,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)** : corrige le problème en raison duquel la mutation du GraphQL updateCustomerV2 prend plus de temps à répondre lorsque le nombre d’adresses enregistrées d’un client augmente, même si la mise à jour ne modifie qu’un champ de compte.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)** : corrige le problème d’affichage d’une erreur d’obsolescence de PHP 8.5 lors de la création ou de la modification d’un taux de taxe.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)** : correction du problème en raison duquel une mise à jour partielle du compte client par le biais de l’API réinitialise les attributs du client avec les valeurs par défaut, même si ces attributs ne sont pas inclus dans la requête.
-1. **ACP2E-5367** : correction d’un problème en raison duquel les visiteurs invités correspondant à un segment client provoquaient une fragmentation **[!UICONTROL Full Page Cache]** inutile.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)** : correction d’un problème en raison duquel les visiteurs invités correspondant à un segment client provoquaient une fragmentation inutile du cache de page complète.
 1. **ACP2E-5375** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur *déclencheur*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)** : correction d’un problème en raison duquel la prévisualisation d’un modèle d’e-mail avec des variables génère une erreur.
 1. **ACP2E-5390** : correction de problèmes liés à la gestion des URL de catégorie, notamment les chemins d’URL de vue de magasin obsolètes après les changements de clé d’URL, les mises à jour de chemin d’URL incorrectes lors de la réinitialisation des clés d’URL à **[!UICONTROL Use Default Value]**, les échecs lors du déplacement de catégories dans des magasins avec un grand nombre de réécritures d’URL et les recalculs de chemin d’URL manquants pour les catégories déplacées et leurs sous-catégories.
