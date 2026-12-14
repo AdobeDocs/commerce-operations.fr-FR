@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '11814'
+source-wordcount: '11876'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,11 @@ ht-degree: 0%
       - [ACP2E-5050 : L&#39;affichage ou l&#39;enregistrement de la RMA dans Admin n&#39;affiche pas le numéro de RMA dans le rapport Journaux d&#39;actions](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5367 : fragmentation du cache de page complète pour les visiteurs invités correspondant à un segment client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
+      - [ACP2E-5346 : le temps de réponse de la mutation UpdateCustomerV2 augmente avec le nombre d’adresses du client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
+      - [ACP2E-5457 : échec de l’extraction lorsque la fonction Gérer les stocks est désactivée lors du traitement simultané des commandes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)
+      - [ACP2E-5379 : erreur lors de la prévisualisation d’un modèle d’e-mail avec des variables](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)
+      - [ACP2E-5510 : l’indexeur ne parvient pas à passer à la mise à jour par planification avec l’erreur de table des journaux des modifications manquante](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)
       - [ACP2E-5305 : erreur d&#39;obsolescence de PHP 8.5 lors de la création ou de la modification d&#39;un taux de taxe](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)
       - [ACP2E-5257 : ajout lent au panier avec des catalogues partagés dans les magasins avec des catalogues de produits volumineux](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)
       - [ACP2E-5320 : mise à jour partielle du client par le biais de l’API réinitialise les attributs aux valeurs par défaut](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)

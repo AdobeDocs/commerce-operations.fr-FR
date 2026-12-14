@@ -1,6 +1,6 @@
 ---
 title: Calendrier de publication des correctifs
-description: Découvrez quand Adobe prévoit de publier des correctifs de sécurité mensuels, des correctifs de sécurité isolés et d’autres correctifs pour chaque ligne de version d’Adobe Commerce prise en charge.
+description: Découvrez quand Adobe prévoit de publier des correctifs de sécurité mensuels, des correctifs de sécurité critiques isolés et d’autres correctifs pour chaque ligne de version d’Adobe Commerce prise en charge.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: c5e6aef5f744a04cbdfc0e7373150e1161875c45
+source-git-commit: 9fc4df3f46ed65affd2994085f784a795bd3b35d
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1027'
 ht-degree: 4%
 ---
 
@@ -85,22 +85,22 @@ Voir les calendriers suivants pour plus de détails. Les versions au titre de la
 
 +++Afficher le calendrier 2027 sous forme de tableau
 
-Des correctifs de sécurité critiques isolés peuvent être publiés chaque mois de janvier à octobre pour les lignes de publication dans la prise en charge standard ou étendue.
+Des correctifs de sécurité critiques isolés peuvent être publiés le cas échéant pour les lignes de version dans la prise en charge standard ou étendue.
 
-| Date de publication | Libération | Correctifs de sécurité | Correctifs de sécurité isolés |
-| --- | --- | --- | --- |
-| 12 janvier | Aucune | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| 8 février | Aucune | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| 9 mars | Aucune | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| 13 avril | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| 11 mai | Aucune | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
-| 8 juin | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Aucune |
-| 13 juillet | Aucune | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Aucune |
-| 10 août | Aucune | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Aucune |
-| 14 septembre | Aucune | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Aucune |
-| 12 octobre | Aucune | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Aucune |
-| 9 novembre | | Aucune | Aucune |
-| 14 décembre | | Aucune | Aucune |
+| Date de publication | Libération | Correctifs de sécurité | Correctifs de sécurité isolés | Correctifs de sécurité critiques isolés |
+| --- | --- | --- | --- | --- |
+| 12 janvier | Aucune | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | Le cas échéant |
+| 8 février | Aucune | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | Le cas échéant |
+| 9 mars | Aucune | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | Le cas échéant |
+| 13 avril | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | Le cas échéant |
+| 11 mai | Aucune | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 | Le cas échéant |
+| 8 juin | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Aucune | Le cas échéant |
+| 13 juillet | Aucune | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Aucune | Le cas échéant |
+| 10 août | Aucune | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Aucune | Le cas échéant |
+| 14 septembre | Aucune | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Aucune | Le cas échéant |
+| 12 octobre | Aucune | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Aucune | Le cas échéant |
+| 9 novembre | Aucune | Aucune | Aucune | Le cas échéant |
+| 14 décembre | Aucune | Aucune | Aucune | Le cas échéant |
 
 +++
 
