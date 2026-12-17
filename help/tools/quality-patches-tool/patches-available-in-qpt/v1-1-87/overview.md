@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3fde5388343e3a693a6ec807b11f7522e04ebd33
+source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -92,7 +92,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **ACP2E-3493** : correction du problème en raison duquel les guillemets persistants expirés ne sont pas effacés lors de l’exécution de la tâche cron `persistent_clear_expired`.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)** : correction du problème où une règle de prix de catalogue réduit le prix d’un produit à zéro lorsqu’un attribut de produit est explicitement vide pour une vue de magasin.
 1. **ACP2E-5550** : correction du problème en raison duquel les variantes de produits configurables ne reçoivent pas toutes les remises de règle de prix de catalogue correspondantes lorsque les règles ont des priorités égales.
-1. **ACP2E-5240** : corrige le problème en raison duquel certaines réservations de stock ne sont pas effacées lorsqu’une erreur se produit lors du placement de la commande.
+1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)** : corrige le problème en raison duquel certaines réservations de stock ne sont pas effacées lorsqu’une erreur se produit lors du placement de la commande.
 1. **[AC-15054](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)** : corrige le problème en raison duquel des produits non affectés au site web actuel peuvent toujours être ajoutés au panier et achetés.
 
 Utilisez le menu à gauche pour accéder à une page de correctif spécifique.
