@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
+source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -88,7 +88,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)** : correction d’un problème en raison duquel le changement d’indexeur de **[!UICONTROL Update on Save]** à **[!UICONTROL Update by Schedule]** échoue avec une erreur indiquant qu’une table de journaux des modifications requise est manquante.
 1. **ACP2E-5522** : correction d’un problème en raison duquel la mutation GraphQL `updateCustomerV2` n’enregistre pas les valeurs d’attribut personnalisé des clients sur les sites web autres que ceux par défaut lorsque l’en-tête `X-Adobe-Company` est inclus dans la requête.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)** : corrige le problème en raison duquel les opérations de panier GraphQL réagissent lentement dans les magasins comportant de nombreux segments de clients et des remises sur les règles de prix de panier basées sur les segments de clients, et ne se mettent pas à jour lorsque des produits qualifiés sont ajoutés ou supprimés du panier.
-1. **ACP2E-3493** : correction du problème en raison duquel les guillemets persistants expirés ne sont pas effacés lors de l’exécution de la tâche cron `persistent_clear_expired`.
+1. **[ACP2E-3493](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)** : correction du problème en raison duquel les guillemets persistants expirés ne sont pas effacés lors de l’exécution de la tâche cron `persistent_clear_expired`.
 1. **[ACP2E-5547](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)** : correction du problème où une règle de prix de catalogue réduit le prix d’un produit à zéro lorsqu’un attribut de produit est explicitement vide pour une vue de magasin.
 1. **ACP2E-5550** : correction du problème en raison duquel les variantes de produits configurables ne reçoivent pas toutes les remises de règle de prix de catalogue correspondantes lorsque les règles ont des priorités égales.
 1. **[ACP2E-5240](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)** : corrige le problème en raison duquel certaines réservations de stock ne sont pas effacées lorsqu’une erreur se produit lors du placement de la commande.
