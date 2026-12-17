@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
+source-git-commit: 099816a68cab159514024ae305a15aabe9b7878b
 workflow-type: tm+mt
-source-wordcount: '777'
+source-wordcount: '757'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -68,7 +68,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 
 1. **AC-17867** : corrige le problème en raison duquel les configurations de cache héritées [!DNL Redis], [!DNL Valkey], de fichier et L1/L2 ne fonctionnent plus après la mise à niveau vers Adobe Commerce 2.4.9.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)** : correction d’un problème en raison duquel l’indexeur [!DNL Customer Grid] est invalidé lors du déploiement même si sa configuration n’a pas été modifiée, ce qui déclenche une réindexation complète inutile.
-1. **ACP2E-5252** : correction d’un problème en raison duquel l’enregistrement d’un produit pour une vue de magasin spécifique en tant qu’utilisateur administrateur avec des autorisations limitées peut désactiver le produit, même si son statut est configuré au niveau de la portée globale et n’a pas été modifié.
+1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)** : correction d’un problème en raison duquel l’enregistrement d’un produit pour une vue de magasin spécifique en tant qu’utilisateur administrateur avec des autorisations limitées peut désactiver le produit, même si son statut est configuré au niveau de l’étendue **[!UICONTROL Global]** et n’a pas été modifié.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)** : correction du problème en raison duquel l’ajout d’un produit au panier est lent pour les clients qui utilisent des catalogues partagés, en particulier dans les magasins avec des catalogues de produits volumineux ou de nombreuses affectations de catalogues partagés.
 1. **ACP2E-5278** : correction d’un problème en raison duquel l’exportation de jeux de données volumineux pour [!DNL Advanced Reporting] échouait.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur « un déclencheur existe déjà ».
@@ -81,7 +81,6 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **ACP2E-5326** : correction d’un problème en raison duquel la restauration de la clé URL d’une catégorie parente à sa valeur par défaut pour une vue de magasin laissait les chemins URL de sous-catégorie remplacés, même s’ils correspondent aux valeurs utilisées pour toutes les vues de magasin, sauf si une sous-catégorie a sa propre clé URL remplacée.
 1. **ACP2E-5411** : correction d’un problème en raison duquel les jetons d’accès actifs d’un utilisateur d’entreprise étaient révoqués de manière inattendue lors de l’enregistrement des informations de son compte.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)** : correction du problème en raison duquel les prix des produits GraphQL sont renvoyés sans taxe lorsque **[!UICONTROL Display Product Prices in Catalog]** et **[!UICONTROL Display Shipping Amount]** sont tous deux définis sur `Including Tax`.
-1. **ACP2E-5457** : correction d’un problème en raison duquel les clients ne pouvaient pas terminer la commande de produits lorsque **[!UICONTROL Manage Stock]** était désactivé lors du traitement simultané des commandes.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)** : correction d’un problème en raison duquel la mise à jour d’un catalogue partagé peut entraîner un délai d’attente de verrouillage pendant le traitement simultané des autorisations de catégorie.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)** : correction d’un problème en raison duquel les clients ne pouvaient pas terminer la commande de produits lorsque **[!UICONTROL Manage Stock]** était désactivé lors du traitement simultané des commandes.
 1. **ACP2E-5496** : correction du problème en raison duquel le passage en caisse affiche le taux d’expédition d’origine au lieu du montant d’expédition négocié de 0,00 $ dans la synthèse de la commande pour un devis négociable.
