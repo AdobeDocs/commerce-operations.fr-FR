@@ -109,4 +109,4 @@ Pour les installations conservées et le nettoyage interrompu de l’héritage, 
 
 Signalez les problèmes de boîte à outils non sensibles et reproductibles dans le [référentiel de boîte à outils](https://github.com/adobe/commerce-upgrade-toolkit/issues). Incluez la version du kit d’outils, l’agent de codage, le système d’exploitation dans le shell de développement, les versions d’exécution et une description assainie de l’étape en échec.
 
-Ne joignez pas de source client, de captures brutes, de secrets ou de configuration confidentielle. Utilisez [le canal de création de rapports de sécurité d’Adobe](https://helpx.adobe.com/security/alertus.html) pour détecter les vulnérabilités suspectées.
+Ne joignez pas de source client, de captures brutes, de secrets ou de configuration confidentielle. Utilisez [le canal de création de rapports de sécurité d’Adobe](https://helpx.adobe.com/fr/security/alertus.html) pour détecter les vulnérabilités suspectées.

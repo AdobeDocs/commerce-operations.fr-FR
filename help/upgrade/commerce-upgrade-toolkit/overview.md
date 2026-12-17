@@ -97,4 +97,4 @@ Si la découverte en direct n’est pas encore approuvée ou disponible, `/upgra
 - [Guide de configuration du kit d’outils](https://github.com/adobe/commerce-upgrade-toolkit/blob/main/docs/setup-guide.md)
 - [Signaler un problème de boîte à outils](https://github.com/adobe/commerce-upgrade-toolkit/issues)
 
-N’incluez pas de code client, d’informations d’identification, de données personnelles ou de documents confidentiels dans des événements publics. Signalez les vulnérabilités suspectées via [le canal de création de rapports de sécurité Adobe](https://helpx.adobe.com/security/alertus.html).
+N’incluez pas de code client, d’informations d’identification, de données personnelles ou de documents confidentiels dans des événements publics. Signalez les vulnérabilités suspectées via [le canal de création de rapports de sécurité Adobe](https://helpx.adobe.com/fr/security/alertus.html).
