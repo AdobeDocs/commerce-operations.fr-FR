@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 9036782395d776f6dcb60155b34b736c2376f62b
+source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
 workflow-type: tm+mt
 source-wordcount: '757'
 ht-degree: 0%
@@ -77,7 +77,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)** : correction du problème en raison duquel une mise à jour partielle du compte client par le biais de l’API réinitialise les attributs du client avec les valeurs par défaut, même si ces attributs ne sont pas inclus dans la requête.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)** : correction d’un problème en raison duquel les visiteurs invités correspondant à un segment client provoquaient une fragmentation inutile du cache de page complète.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)** : correction d’un problème en raison duquel la prévisualisation d’un modèle d’e-mail avec des variables génère une erreur.
-1. **ACP2E-5390** : correction de problèmes liés à la gestion des URL de catégorie, notamment les chemins d’URL de vue de magasin obsolètes après les changements de clé d’URL, les mises à jour de chemin d’URL incorrectes lors de la réinitialisation des clés d’URL à **[!UICONTROL Use Default Value]**, les échecs lors du déplacement de catégories dans des magasins avec un grand nombre de réécritures d’URL et les recalculs de chemin d’URL manquants pour les catégories déplacées et leurs sous-catégories.
+1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)** : correction de problèmes liés à la gestion des URL de catégorie, notamment les chemins d’URL de vue de magasin obsolètes après les changements de clé d’URL, les mises à jour de chemin d’URL incorrectes lors de la réinitialisation des clés d’URL à **[!UICONTROL Use Default Value]**, les échecs lors du déplacement de catégories dans des magasins avec un grand nombre de réécritures d’URL et les recalculs de chemin d’URL manquants pour les catégories déplacées et leurs sous-catégories.
 1. **ACP2E-5326** : correction d’un problème en raison duquel la restauration de la clé URL d’une catégorie parente à sa valeur par défaut pour une vue de magasin laissait les chemins URL de sous-catégorie remplacés, même s’ils correspondent aux valeurs utilisées pour toutes les vues de magasin, sauf si une sous-catégorie a sa propre clé URL remplacée.
 1. **ACP2E-5411** : correction d’un problème en raison duquel les jetons d’accès actifs d’un utilisateur d’entreprise étaient révoqués de manière inattendue lors de l’enregistrement des informations de son compte.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)** : correction du problème en raison duquel les prix des produits GraphQL sont renvoyés sans taxe lorsque **[!UICONTROL Display Product Prices in Catalog]** et **[!UICONTROL Display Shipping Amount]** sont tous deux définis sur `Including Tax`.
