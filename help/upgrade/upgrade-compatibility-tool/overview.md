@@ -32,7 +32,7 @@ Ce guide est destiné aux administrateurs et aux ingénieurs logiciel d’Adobe 
 
 Vous pouvez utiliser le [!DNL Upgrade Compatibility Tool] via :
 
-- En tant qu&#39;outil autonome d&#39;interface de ligne de commande [1. ](../upgrade-compatibility-tool/run.md)Pour obtenir la liste complète des commandes disponibles, consultez la référence [`bin/uct`](../../tools/reference/uct.md).
+- En tant qu&#39;outil autonome d&#39;interface de ligne de commande [1. &#x200B;](../upgrade-compatibility-tool/run.md)Pour obtenir la liste complète des commandes disponibles, consultez la référence [`bin/uct`](../../tools/reference/uct.md).
 - Intégration de [!DNL Upgrade Compatibility Tool] à [[!DNL Site-Wide Analysis Tool]](../upgrade-compatibility-tool/integrate-analysis-tool.md).
 - Une configuration d’exécution dans le plug-in [Magento PHPStorm](../upgrade-compatibility-tool/run-configuration-phpstorm-plugin.md).
 
