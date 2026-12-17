@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 80c04df5239b9635370f37ac3d130bf3917754e6
+source-git-commit: 0c3ad960ed181c21589429b2b3949a0ad9fa76d6
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 0%
@@ -71,11 +71,11 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **ACP2E-5252** : correction d’un problème en raison duquel l’enregistrement d’un produit pour une vue de magasin spécifique en tant qu’utilisateur administrateur avec des autorisations limitées peut désactiver le produit, même si son statut est configuré au niveau de la portée globale et n’a pas été modifié.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)** : correction du problème en raison duquel l’ajout d’un produit au panier est lent pour les clients qui utilisent des catalogues partagés, en particulier dans les magasins avec des catalogues de produits volumineux ou de nombreuses affectations de catalogues partagés.
 1. **ACP2E-5278** : correction d’un problème en raison duquel l’exportation de jeux de données volumineux pour [!DNL Advanced Reporting] échouait.
+1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur « un déclencheur existe déjà ».
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)** : corrige le problème en raison duquel la mutation du GraphQL updateCustomerV2 prend plus de temps à répondre lorsque le nombre d’adresses enregistrées d’un client augmente, même si la mise à jour ne modifie qu’un champ de compte.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)** : corrige le problème d’affichage d’une erreur d’obsolescence de PHP 8.5 lors de la création ou de la modification d’un taux de taxe.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)** : correction du problème en raison duquel une mise à jour partielle du compte client par le biais de l’API réinitialise les attributs du client avec les valeurs par défaut, même si ces attributs ne sont pas inclus dans la requête.
 1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)** : correction d’un problème en raison duquel les visiteurs invités correspondant à un segment client provoquaient une fragmentation inutile du cache de page complète.
-1. **ACP2E-5375** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur *déclencheur*.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)** : correction d’un problème en raison duquel la prévisualisation d’un modèle d’e-mail avec des variables génère une erreur.
 1. **ACP2E-5390** : correction de problèmes liés à la gestion des URL de catégorie, notamment les chemins d’URL de vue de magasin obsolètes après les changements de clé d’URL, les mises à jour de chemin d’URL incorrectes lors de la réinitialisation des clés d’URL à **[!UICONTROL Use Default Value]**, les échecs lors du déplacement de catégories dans des magasins avec un grand nombre de réécritures d’URL et les recalculs de chemin d’URL manquants pour les catégories déplacées et leurs sous-catégories.
 1. **ACP2E-5326** : correction d’un problème en raison duquel la restauration de la clé URL d’une catégorie parente à sa valeur par défaut pour une vue de magasin laissait les chemins URL de sous-catégorie remplacés, même s’ils correspondent aux valeurs utilisées pour toutes les vues de magasin, sauf si une sous-catégorie a sa propre clé URL remplacée.
