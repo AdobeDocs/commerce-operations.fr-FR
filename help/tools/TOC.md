@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '11876'
+source-wordcount: '12053'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,18 @@ ht-degree: 0%
       - [ACP2E-5050 : L&#39;affichage ou l&#39;enregistrement de la RMA dans Admin n&#39;affiche pas le numéro de RMA dans le rapport Journaux d&#39;actions](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5498 : les demandes d’adresse GraphQL sont rejetées sans numéro de téléphone lorsque l’option Afficher le téléphone est facultative](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
+      - [ACP2E-5390 : problèmes de gestion des URL de catégorie avec les modifications de clés d’URL et le déplacement de catégories dans les magasins avec de nombreuses réécritures d’URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
+      - [ACP2E-3493 : guillemets persistants expirés non effacés par la tâche cron persistent_clear_expired](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
+      - [ACP2E-5252 : le statut du produit change de manière inattendue lorsque l’utilisateur administrateur restreint enregistre les modifications d’affichage du magasin](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)
+      - [ACP2E-5375 : erreur de blocage de la base de données ou « déclencheur déjà présent » sur les mises à jour d’abonnement simultanées](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)
+      - [ACP2E-5240 : Les réservations de stock ne sont pas effacées après une erreur lors du placement de la commande](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5240.md)
+      - [ACP2E-5441 : les prix des produits GraphQL sont renvoyés sans taxe lorsque les prix de catalogue et d&#39;expédition s&#39;affichent TTC](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)
+      - [ACP2E-5532 : opérations de panier GraphQL lentes avec de nombreux segments de clients et des règles de prix de panier basées sur les segments](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)
+      - [ACP2E-5477 : verrouillage du délai d’attente lors de la mise à jour d’un catalogue partagé lorsque les autorisations de catégorie sont traitées simultanément](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)
+      - [ACP2E-5547 : la règle de prix de catalogue réduit le prix du produit à zéro lorsque l’attribut est vide pour l’affichage de la boutique](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5547.md)
+      - [ACP2E-5167 : l’indexeur de grille client déclenche la réindexation complète lors du déploiement lorsque la configuration reste inchangée](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)
+      - [AC-15054 : Les produits non affectés au site Web actuel peuvent être ajoutés au panier et achetés](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-15054.md)
       - [ACP2E-5367 : fragmentation du cache de page complète pour les visiteurs invités correspondant à un segment client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)
       - [ACP2E-5346 : le temps de réponse de la mutation UpdateCustomerV2 augmente avec le nombre d’adresses du client](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)
       - [ACP2E-5457 : échec de l’extraction lorsque la fonction Gérer les stocks est désactivée lors du traitement simultané des commandes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)

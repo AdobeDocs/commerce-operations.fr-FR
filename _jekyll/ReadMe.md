@@ -1,7 +1,7 @@
 ---
-source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
+source-git-commit: 8c2adee2e55901fbdd48a972d9df42b0939c3612
 workflow-type: tm+mt
-source-wordcount: '1014'
+source-wordcount: '1032'
 ht-degree: 0%
 ---
 # Vue d’ensemble
@@ -86,7 +86,7 @@ La tâche correspond à `Feedback` en tant que valeur Type complète séparée p
 
 Les lignes, doublons, en-têtes de projet en texte brut, les phrases sources si présentes et l’ordre du projet et des lignes correspondants restent inchangés. Les projets sans entrées correspondantes sont omis. Si rien ne correspond, la sortie contient un message global de non-retour.
 
-L’entrée doit déjà exister. Exécutez `bundle exec rake whatsnew_consolidated` séparément lorsque vous souhaitez l&#39;actualiser. La tâche de retour d’informations ne récupère pas le contenu distant, ne lit pas la configuration du projet ou ne régénère pas ses entrées.
+L’entrée doit déjà exister et utiliser le codage UTF-8. La tâche la lit explicitement au format UTF-8, quel que soit le codage par défaut de Ruby. Exécutez `bundle exec rake whatsnew_consolidated` séparément lorsque vous souhaitez l&#39;actualiser. La tâche de retour d’informations ne récupère pas le contenu distant, ne lit pas la configuration du projet ou ne régénère pas ses entrées.
 
 Une entrée manquante ou incorrecte échoue sans remplacer une inclusion filtrée existante. Le fichier d’entrée n’est jamais modifié et la sortie filtrée est publiée automatiquement.
 

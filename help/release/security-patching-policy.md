@@ -33,9 +33,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
+source-git-commit: 714d4402be559dc59bb40662f1c014c6be2dea71
 workflow-type: tm+mt
-source-wordcount: '1173'
+source-wordcount: '1151'
 ht-degree: 0%
 ---
 # Politique de correctifs de sécurité
@@ -57,7 +57,7 @@ Adobe Commerce 2.4.6 continue de recevoir des versions `-pN` de sécurité uniqu
 
 ## Correctifs de sécurité critiques isolés
 
-À compter de janvier 2027, Adobe publiera [des correctifs de sécurité critiques isolés](versioning-policy.md#isolated-critical-security-fix) tous les mois pour les lignes de publication dans la prise en charge standard ou étendue lorsqu’une vulnérabilité a un score CVSS de 9.0 ou supérieur. Leur application est facultative et la version `-pN` correspondante inclut chaque correctif. Ils ne remplacent pas la mise à niveau vers la dernière version `-pN`. Pendant la période de transition réservée à la sécurité, Adobe Commerce 2.4.4 et 2.4.5 reçoivent des correctifs de sécurité isolés à la place, tandis que la version 2.4.6 reçoit des versions `-pN` uniquement dédiées à la sécurité.
+À compter de janvier 2027, Adobe publiera [des correctifs de sécurité critiques isolés](versioning-policy.md#isolated-critical-security-fix) tous les mois pour les lignes de publication dans la prise en charge standard ou étendue lorsqu’une vulnérabilité critique a un score CVSS élevé. Leur application est facultative et la version `-pN` correspondante inclut chaque correctif. Ils ne remplacent pas la mise à niveau vers la dernière version `-pN`. Pendant la période de transition de sécurité uniquement, Adobe Commerce 2.4.4 et 2.4.5 reçoivent des correctifs de sécurité isolés à la place.
 
 ## Correctifs de sécurité isolés pendant la période de transition de sécurité uniquement
 
@@ -113,7 +113,7 @@ Non. À compter de janvier 2027, les lignes de mise à jour de la prise en charg
 
 ### En quoi les correctifs de sécurité critiques isolés diffèrent-ils des correctifs de sécurité isolés ?
 
-À compter de janvier 2027, des correctifs de sécurité critiques isolés fourniront des correctifs facultatifs à mise à jour unique pour les lignes de version dans la prise en charge standard ou étendue, et la version `-pN` correspondante les inclura. Elles ne sont publiées que pour les vulnérabilités ayant un score CVSS de 9.0 ou supérieur. En vertu de cette politique, les correctifs de sécurité isolés ne sont disponibles que pour Adobe Commerce 2.4.4 et 2.4.5 pendant leurs périodes de transition de sécurité uniquement. Ces deux lignes de version ne reçoivent aucune nouvelle version de `-pN`. Adobe Commerce 2.4.6 reçoit les versions `-pN` uniquement pour des raisons de sécurité au cours de sa période de transition.
+À compter de janvier 2027, des correctifs de sécurité critiques isolés fourniront des correctifs facultatifs à mise à jour unique pour les lignes de version dans la prise en charge standard ou étendue, et la version `-pN` correspondante les inclura. Elles ne sont publiées que pour les vulnérabilités critiques présentant un score CVSS élevé. En vertu de cette politique, les correctifs de sécurité isolés ne sont disponibles que pour Adobe Commerce 2.4.4 et 2.4.5 pendant leurs périodes de transition de sécurité uniquement. Ces deux lignes de version ne reçoivent aucune nouvelle version de `-pN`.
 
 ### Chaque ligne de version plus ancienne reçoit-elle des correctifs de sécurité isolés ?
 
