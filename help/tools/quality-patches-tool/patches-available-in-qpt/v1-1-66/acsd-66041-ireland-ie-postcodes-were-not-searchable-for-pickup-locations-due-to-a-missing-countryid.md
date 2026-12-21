@@ -21,14 +21,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '319'
+source-wordcount: '260'
 ht-degree: 0%
 ---
-# ACSD-66041 : code postal de l&#39;Irlande (IE) impossible à rechercher pour les emplacements de retrait en raison de `CountryID` manquants
+# ACSD-66041 : code postal de l&#39;Irlande (IE) impossible à rechercher pour les emplacements de retrait en raison de l&#39;absence de `CountryID`
 
-Le correctif ACSD-66041 corrige le problème en raison duquel les codes postaux Irlande (IE) ne peuvent pas être recherchés pour les emplacements de retrait en raison d’un `CountryID` manquant. Ce correctif est disponible lorsque la version 1.1.66 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-66041. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-66041 corrige le problème en raison duquel les codes postaux Irlande (IE) ne peuvent pas être recherchés pour les emplacements de retrait en raison d&#39;un `CountryID` manquant. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66 est installée. L’ID du correctif est ACSD-66041. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -40,15 +41,13 @@ Le correctif ACSD-66041 corrige le problème en raison duquel les codes postaux 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.8
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les codes postaux Irlande (IE) ne peuvent pas être recherchés dans les lieux de retrait en raison d&#39;un `CountryID` manquant.
+Les codes postaux Irlande (IE) ne peuvent pas être recherchés pour les emplacements de retrait en raison d&#39;un `CountryID` manquant.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Exécutez la requête GraphQL suivante :
 
@@ -101,11 +100,11 @@ Les codes postaux de l&#39;Irlande sont disponibles pour rechercher les lieux de
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.
