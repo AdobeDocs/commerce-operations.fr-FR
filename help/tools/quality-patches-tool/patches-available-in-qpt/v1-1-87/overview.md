@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2d67f866dc43ad4f7f76f804869c38b5a95c9f65
+source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
 workflow-type: tm+mt
-source-wordcount: '757'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -84,7 +84,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)** : correction d’un problème en raison duquel la mise à jour d’un catalogue partagé peut entraîner un délai d’attente de verrouillage pendant le traitement simultané des autorisations de catégorie.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)** : correction d’un problème en raison duquel les clients ne pouvaient pas terminer la commande de produits lorsque **[!UICONTROL Manage Stock]** était désactivé lors du traitement simultané des commandes.
 1. **ACP2E-5496** : correction du problème en raison duquel le passage en caisse affiche le taux d’expédition d’origine au lieu du montant d’expédition négocié de 0,00 $ dans la synthèse de la commande pour un devis négociable.
-1. **ACP2E-5498** : correction du problème en raison duquel les demandes GraphQL de définition d’adresses de facturation ou d’expédition sur un panier sont rejetées lorsque le numéro de téléphone est omis, même lorsque **[!UICONTROL Show Telephone]** est défini sur `Optional`.
+1. **[ACP2E-5498](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)** : correction du problème en raison duquel les demandes GraphQL de définition d’adresses de facturation ou d’expédition sur un panier sont rejetées lorsque le numéro de téléphone est omis, même lorsque **[!UICONTROL Show Telephone]** est défini sur *Facultatif*.
 1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)** : correction d’un problème en raison duquel le changement d’indexeur de **[!UICONTROL Update on Save]** à **[!UICONTROL Update by Schedule]** échoue avec une erreur indiquant qu’une table de journaux des modifications requise est manquante.
 1. **ACP2E-5522** : correction d’un problème en raison duquel la mutation GraphQL `updateCustomerV2` n’enregistre pas les valeurs d’attribut personnalisé des clients sur les sites web autres que ceux par défaut lorsque l’en-tête `X-Adobe-Company` est inclus dans la requête.
 1. **[ACP2E-5532](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5532.md)** : corrige le problème en raison duquel les opérations de panier GraphQL réagissent lentement dans les magasins comportant de nombreux segments de clients et des remises sur les règles de prix de panier basées sur les segments de clients, et ne se mettent pas à jour lorsque des produits qualifiés sont ajoutés ou supprimés du panier.
