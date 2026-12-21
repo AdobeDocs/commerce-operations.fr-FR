@@ -6,4 +6,4 @@ ht-degree: 0%
 ---
 >[!NOTE]
 >
->L’applicabilité des correctifs peut changer avec les nouvelles versions de [!DNL Quality Patches Tool]. Avant d’appliquer ce correctif, mettez à jour le package `magento/quality-patches` vers la dernière version disponible et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html). Utilisez l’ID de correctif comme mot-clé de recherche pour confirmer les dernières versions applicables et si ce correctif a été remplacé.
+>L’applicabilité des correctifs peut changer avec les nouvelles versions de [!DNL Quality Patches Tool]. Avant d’appliquer ce correctif, mettez à jour le package `magento/quality-patches` vers la dernière version disponible et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID de correctif comme mot-clé de recherche pour confirmer les dernières versions applicables et si ce correctif a été remplacé.
