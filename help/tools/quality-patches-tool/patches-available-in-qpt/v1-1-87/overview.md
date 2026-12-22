@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4581d847111c1453ea0b7cb6c0611e07e4f2030c
+source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
 workflow-type: tm+mt
-source-wordcount: '756'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -67,10 +67,10 @@ Cette sous-section fournit une description détaillée des problèmes résolus p
 QPT v1.1.87 comprend les correctifs suivants :
 
 1. **AC-17867** : corrige le problème en raison duquel les configurations de cache héritées [!DNL Redis], [!DNL Valkey], de fichier et L1/L2 ne fonctionnent plus après la mise à niveau vers Adobe Commerce 2.4.9.
+1. **[ACP2E-5278](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)** : correction d’un problème en raison duquel l’exportation de jeux de données volumineux pour les rapports avancés échouait.
 1. **[ACP2E-5167](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5167.md)** : correction d’un problème en raison duquel l’indexeur [!DNL Customer Grid] est invalidé lors du déploiement même si sa configuration n’a pas été modifiée, ce qui déclenche une réindexation complète inutile.
 1. **[ACP2E-5252](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5252.md)** : correction d’un problème en raison duquel l’enregistrement d’un produit pour une vue de magasin spécifique en tant qu’utilisateur administrateur avec des autorisations limitées peut désactiver le produit, même si son statut est configuré au niveau de l’étendue **[!UICONTROL Global]** et n’a pas été modifié.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)** : correction du problème en raison duquel l’ajout d’un produit au panier est lent pour les clients qui utilisent des catalogues partagés, en particulier dans les magasins avec des catalogues de produits volumineux ou de nombreuses affectations de catalogues partagés.
-1. **ACP2E-5278** : correction d’un problème en raison duquel l’exportation de jeux de données volumineux pour [!DNL Advanced Reporting] échouait.
 1. **[ACP2E-5375](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5375.md)** : correction d’un problème en raison duquel des mises à jour simultanées d’abonnements pour la même table de base de données peuvent échouer en cas d’interblocage de la base de données ou d’erreur « un déclencheur existe déjà ».
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)** : corrige le problème en raison duquel la mutation du GraphQL updateCustomerV2 prend plus de temps à répondre lorsque le nombre d’adresses enregistrées d’un client augmente, même si la mise à jour ne modifie qu’un champ de compte.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)** : corrige le problème d’affichage d’une erreur d’obsolescence de PHP 8.5 lors de la création ou de la modification d’un taux de taxe.
