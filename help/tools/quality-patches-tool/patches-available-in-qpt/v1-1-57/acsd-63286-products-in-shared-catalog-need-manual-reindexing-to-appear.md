@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-18
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
-source-wordcount: '424'
+source-wordcount: '365'
 ht-degree: 0%
 ---
 # ACSD-63286 : les produits affectés au catalogue partagé nécessitent une réindexation manuelle pour apparaître
 
-Le correctif ACSD-63286 corrige le problème où les produits affectés à un catalogue partagé via l’API n’apparaissent pas sur le storefront tant qu’une réindexation manuelle n’est pas exécutée. Ce correctif est disponible lorsque la version 1.1.57 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-63286. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-63286 corrige le problème où les produits affectés à un catalogue partagé via l’API n’apparaissent pas sur le storefront tant qu’une réindexation manuelle n’est pas exécutée. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57 est installée. L’ID du correctif est ACSD-63286. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -43,17 +44,15 @@ Le correctif ACSD-63286 corrige le problème où les produits affectés à un ca
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6 - 2.4.6-p8
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Lorsque les produits sont affectés à un catalogue partagé via l’API, ils n’apparaissent pas sur le serveur frontal après l’exécution des tâches cron d’indexation partielle et de consommateur. Cependant, elles apparaissent après une réindexation complète manuelle.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Configurez [!DNL RabbitMQ] comme service de file d’attente.
+1. Configurez [!DNL RabbitMQ] comme service de file d&#39;attente.
 1. Créez un catalogue partagé et affectez-le à une entreprise.
 1. Créez un produit simple et affectez-le à une catégorie.
 1. Exécutez la réindexation partielle.
@@ -62,7 +61,7 @@ Lorsque les produits sont affectés à un catalogue partagé via l’API, ils n�
    bin/magento cron:run --group=index --bootstrap=standaloneProcessStarted=1
    ```
 
-1. Utilisez la requête d’API suivante pour affecter le produit créé au `pub/rest/all/V1/sharedCatalog/<id>/assignProducts` de catalogue partagé :
+1. Utilisez la requête d’API suivante pour affecter le produit créé au catalogue partagé `pub/rest/all/V1/sharedCatalog/<id>/assignProducts` :
 
    ```json
    {
@@ -103,12 +102,12 @@ Le produit s’affiche sur le serveur frontal uniquement après une réindexatio
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

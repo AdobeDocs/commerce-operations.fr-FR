@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: afa2e0fb9caca6f59dd3b335d1e5dfdd78a42bee
+source-git-commit: e749bb7365f933b3c1495ed0e3f2c0dca8ca3b86
 workflow-type: tm+mt
-source-wordcount: '12053'
+source-wordcount: '12067'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050 : L&#39;affichage ou l&#39;enregistrement de la RMA dans Admin n&#39;affiche pas le numéro de RMA dans le rapport Journaux d&#39;actions](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5496 : La commande indique le taux d&#39;expédition d&#39;origine au lieu de 0,00 $ négocié pour le devis négociable](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498 : les demandes d’adresse GraphQL sont rejetées sans numéro de téléphone lorsque l’option Afficher le téléphone est facultative](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
       - [ACP2E-5390 : problèmes de gestion des URL de catégorie avec les modifications de clés d’URL et le déplacement de catégories dans les magasins avec de nombreuses réécritures d’URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)
       - [ACP2E-3493 : guillemets persistants expirés non effacés par la tâche cron persistent_clear_expired](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-3493.md)
