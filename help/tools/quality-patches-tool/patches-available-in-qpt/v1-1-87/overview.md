@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '758'
+source-wordcount: '768'
 ht-degree: 0%
 ---
 # Présentation : [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -79,7 +79,7 @@ QPT v1.1.87 comprend les correctifs suivants :
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)** : correction d’un problème en raison duquel la prévisualisation d’un modèle d’e-mail avec des variables génère une erreur.
 1. **[ACP2E-5390](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5390.md)** : correction de problèmes liés à la gestion des URL de catégorie, notamment les chemins d’URL de vue de magasin obsolètes après les changements de clé d’URL, les mises à jour de chemin d’URL incorrectes lors de la réinitialisation des clés d’URL à **[!UICONTROL Use Default Value]**, les échecs lors du déplacement de catégories dans des magasins avec un grand nombre de réécritures d’URL et les recalculs de chemin d’URL manquants pour les catégories déplacées et leurs sous-catégories.
 1. **ACP2E-5326** : correction d’un problème en raison duquel la restauration de la clé URL d’une catégorie parente à sa valeur par défaut pour une vue de magasin laissait les chemins URL de sous-catégorie remplacés, même s’ils correspondent aux valeurs utilisées pour toutes les vues de magasin, sauf si une sous-catégorie a sa propre clé URL remplacée.
-1. **ACP2E-5411** : correction d’un problème en raison duquel les jetons d’accès actifs d’un utilisateur d’entreprise étaient révoqués de manière inattendue lors de l’enregistrement des informations de son compte.
+1. **[ACP2E-5411](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)** : correction d’un problème en raison duquel l’enregistrement des informations de compte d’un client qui n’est pas affecté à une entreprise révoque de manière inattendue les jetons d’accès actifs du client sur un site web B2B.
 1. **[ACP2E-5441](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5441.md)** : correction du problème en raison duquel les prix des produits GraphQL sont renvoyés sans taxe lorsque **[!UICONTROL Display Product Prices in Catalog]** et **[!UICONTROL Display Shipping Amount]** sont tous deux définis sur `Including Tax`.
 1. **[ACP2E-5477](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5477.md)** : correction d’un problème en raison duquel la mise à jour d’un catalogue partagé peut entraîner un délai d’attente de verrouillage pendant le traitement simultané des autorisations de catégorie.
 1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)** : correction d’un problème en raison duquel les clients ne pouvaient pas terminer la commande de produits lorsque **[!UICONTROL Manage Stock]** était désactivé lors du traitement simultané des commandes.

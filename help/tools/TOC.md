@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 3523bdf621da1cf49e0754fe8ecaa71faef5f29d
+source-git-commit: c6dcb7684c4f5b297372dd00c77de314893f2c84
 workflow-type: tm+mt
-source-wordcount: '12077'
+source-wordcount: '12091'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050 : L&#39;affichage ou l&#39;enregistrement de la RMA dans Admin n&#39;affiche pas le numéro de RMA dans le rapport Journaux d&#39;actions](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5411 : jetons d’accès client révoqués lors de l’enregistrement des informations de compte lorsque la société est activée](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5411.md)
       - [ACP2E-5278 : impossible d’exporter des jeux de données volumineux à partir des rapports avancés](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5278.md)
       - [ACP2E-5496 : La commande indique le taux d&#39;expédition d&#39;origine au lieu de 0,00 $ négocié pour le devis négociable](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5496.md)
       - [ACP2E-5498 : les demandes d’adresse GraphQL sont rejetées sans numéro de téléphone lorsque l’option Afficher le téléphone est facultative](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5498.md)
