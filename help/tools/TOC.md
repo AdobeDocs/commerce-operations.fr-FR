@@ -4,9 +4,9 @@ user-guide-description: Découvrez les différents outils que vous pouvez utilis
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 454e2b0535f57e49bc93f769ad9775078dc291b9
+source-git-commit: 3cb863f133cbdccd30a7db873c9aa2d159e6ffcb
 workflow-type: tm+mt
-source-wordcount: '12129'
+source-wordcount: '12147'
 ht-degree: 0%
 ---
 
@@ -1143,6 +1143,7 @@ ht-degree: 0%
       - [ACP2E-5050 : L&#39;affichage ou l&#39;enregistrement de la RMA dans Admin n&#39;affiche pas le numéro de RMA dans le rapport Journaux d&#39;actions](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5050.md)
     - v1.1.87 {#v1-1-87}
       - [Présentation :  [!DNL Quality Patches Tool] (QPT) v1.1.87](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/overview.md)
+      - [ACP2E-5522 : la mutation GraphQL updateCustomerV2 n’enregistre pas les attributs personnalisés sur les sites web non par défaut avec l’en-tête X-Adobe-Company](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5522.md)
       - [ACP2E-5550 : les variantes de produit configurables ne bénéficient pas des remises de règle de prix de catalogue correspondantes lorsque les règles ont des priorités égales](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5550.md)
       - [ACP2E-5326 : les chemins d’URL de sous-catégorie restent remplacés après la réinitialisation de la catégorie parente [!UICONTROL URL Key] à [!UICONTROL Use Default Value]](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5326.md)
       - [AC-17867 : rétrocompatibilité de l&#39;ancien cache avec le cache Symfony L2](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/ac-17867.md)
