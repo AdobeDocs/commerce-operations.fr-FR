@@ -29,7 +29,7 @@ ht-degree: 0%
 ---
 # ACSD-61667 : améliore les performances de l&#39;inventaire pour créer l&#39;expédition
 
-Le correctif ACSD-61667 corrige le problème en raison duquel le commerçant ne peut pas expédier la commande lorsque la boutique [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/en/docs/commerce-admin/inventory/introduction) (anciennement MSI) est activée avec plusieurs sources. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53 est installée. L’ID du correctif est ACSD-61667. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-61667 corrige le problème en raison duquel le commerçant ne peut pas expédier la commande lorsque la boutique [[!DNL Inventory Management for Commerce]](https://experienceleague.adobe.com/fr/docs/commerce-admin/inventory/introduction) (anciennement MSI) est activée avec plusieurs sources. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.53 est installée. L’ID du correctif est ACSD-61667. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -73,7 +73,7 @@ Vous obtenez une erreur de *503 Délai d&#39;exécution maximum*.
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 

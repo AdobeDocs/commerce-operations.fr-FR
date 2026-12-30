@@ -60,7 +60,7 @@ L’annulation de l’affectation de catégories dans un catalogue partagé [!DN
 
 1. Activer **[!UICONTROL B2B]**, **[!UICONTROL Company]** et **[!UICONTROL Shared Catalog]**.
 1. générer 30 000 produits actifs en stock ;
-1. Créez un [catalogue partagé personnalisé](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) et affectez-y tous les produits.
+1. Créez un [catalogue partagé personnalisé](https://experienceleague.adobe.com/fr/docs/commerce-admin/b2b/shared-catalogs/catalog-shared#actions-controls) et affectez-y tous les produits.
 1. Créez une catégorie sous la catégorie racine par défaut et attribuez-lui quelques produits.
 1. Utilisez le jeton d’administration pour appeler le point d’entrée de l’API REST `rest/all/V1/sharedCatalog/<shared_catalog_id>/assignCategories` avec le nouvel ID de catégorie.
 
@@ -97,7 +97,7 @@ L’exécution prend environ 30 minutes ou génère une erreur de temporisation.
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 

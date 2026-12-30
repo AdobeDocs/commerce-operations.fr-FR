@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-44147 : la requête [!DNL GraphQL] ne renvoie pas [!UICONTROL Requisition Lists]'
-description: Le correctif MDVA-44147 corrige le problème où la requête [!DNL GraphQL] ne renvoie pas [!UICONTROL Requisition Lists]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.14 est installée. L’ID du correctif est MDVA-44147. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.5.
+description: Le correctif MDVA-44147 corrige le problème où la requête [!DNL GraphQL] ne renvoie pas [!UICONTROL Requisition Lists]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/fr/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.14 est installée. L’ID du correctif est MDVA-44147. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.5.
 feature: B2B, GraphQL
 role: Admin
 exl-id: 534c4e45-6521-45c0-ae4e-c60b754f432f
@@ -53,7 +53,7 @@ La requête [!DNL GraphQL] ne renvoie pas [!UICONTROL Requisition Lists].
 <u>Procédure à suivre</u> :
 
 1. Accédez à **Store** > **Settings** > **Configuration** > **General** > **B2B Features** et activez **[!UICONTROL Requisition List]**.
-1. Connectez-vous en tant que client et ajoutez un produit à [[!UICONTROL Requisition List]](https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/requisition-lists/requisition-lists).
+1. Connectez-vous en tant que client et ajoutez un produit à [[!UICONTROL Requisition List]](https://experienceleague.adobe.com/fr/docs/commerce-admin/b2b/requisition-lists/requisition-lists).
 1. Créer un [[!UICONTROL Customer Token]](https://developer.adobe.com/commerce/webapi/graphql/schema/customer/mutations/generate-token/).
 
    <pre>
@@ -195,7 +195,7 @@ Aucun résultat n’est renvoyé.
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
@@ -204,4 +204,4 @@ Pour en savoir plus sur le [!DNL Quality Patches Tool], reportez-vous à :
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
 * [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant le  [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!DNL Quality Patches Tool].
 
-Pour plus d’informations sur les autres correctifs disponibles dans le [!DNL QPT], reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans le [!DNL QPT], reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

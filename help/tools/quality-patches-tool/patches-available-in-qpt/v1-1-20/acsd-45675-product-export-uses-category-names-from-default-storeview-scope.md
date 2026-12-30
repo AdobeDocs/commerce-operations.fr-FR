@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-45675 : l’exportation de produits utilise des noms de catégories provenant de la portée d’affichage du magasin par défaut'
-description: Le correctif ACSD-45675 corrige le problème en raison duquel l’exportation du produit utilise des noms de catégorie de la portée d’affichage du magasin par défaut. Ce correctif est disponible lorsque l’[Outil de correctifs de la qualité (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.20 est installé. L’ID du correctif est ACSD-45675. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+description: Le correctif ACSD-45675 corrige le problème en raison duquel l’exportation du produit utilise des noms de catégorie de la portée d’affichage du magasin par défaut. Ce correctif est disponible lorsque l’[Outil de correctifs de la qualité (QPT)](https://experienceleague.adobe.com/fr/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.20 est installé. L’ID du correctif est ACSD-45675. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 feature: Categories, Data Import/Export, Products
 role: Admin
 exl-id: ebe72038-511d-43e1-bd65-e5b468342f05
@@ -78,7 +78,7 @@ Le chemin d&#39;accès à la catégorie comprend plusieurs langues : *[!UICONTRO
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tools] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide de l’outil de correctifs de qualité.
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 

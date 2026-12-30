@@ -30,7 +30,7 @@ ht-degree: 0%
 ---
 # ACSD-62671 : [!DNL GraphQL] ne renvoie pas d&#39;adresse mise à jour lors de la première tentative
 
-Le correctif ACSD-62671 corrige le problème où une requête [!DNL GraphQL] ne renvoie pas d’informations d’adresse à jour lors de la première tentative. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.57 est installée. L’ID du correctif est ACSD-62671. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-62671 corrige le problème où une requête [!DNL GraphQL] ne renvoie pas d’informations d’adresse à jour lors de la première tentative. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=fr) 1.1.57 est installée. L’ID du correctif est ACSD-62671. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -75,7 +75,7 @@ Parfois, un nombre incorrect d’adresses est renvoyé dans la réponse [!DNL Gr
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 

@@ -34,7 +34,7 @@ ht-degree: 0%
 ---
 # ACSD-62670 : l’exportation de *[!UICONTROL Ordered Products Report]* au format CSV et XML renvoie une erreur
 
-Le correctif ACSD-62670 corrige le problème en raison duquel l’exportation de *[!UICONTROL Ordered Products Report]* au format CSV et XML renvoie une erreur. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html) 1.1.56 est installée. L’ID du correctif est ACSD-62670. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-62670 corrige le problème en raison duquel l’exportation de *[!UICONTROL Ordered Products Report]* au format CSV et XML renvoie une erreur. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=fr) 1.1.56 est installée. L’ID du correctif est ACSD-62670. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -70,7 +70,7 @@ L&#39;exportation de *[!UICONTROL Ordered Products Report]* entraîne l&#39;erre
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
 * Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
