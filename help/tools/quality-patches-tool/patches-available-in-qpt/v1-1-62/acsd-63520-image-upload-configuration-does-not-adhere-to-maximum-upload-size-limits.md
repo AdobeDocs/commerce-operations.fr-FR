@@ -21,14 +21,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '382'
+source-wordcount: '325'
 ht-degree: 0%
 ---
 # ACSD-63520 : les images téléchargées via [!UICONTROL Image Upload Configuration] dépassent les limites de taille configurées
 
-Le correctif ACSD-63520 résout un problème en raison duquel les images chargées par le biais de l’[!UICONTROL Images Upload Configuration] ne respectent pas les limites de taille de chargement maximales configurées. Pour résoudre ce problème, configurez les paramètres de [!UICONTROL Images Upload Configuration] dans le panneau [!UICONTROL Admin]. Ce correctif est disponible lorsque la version 1.1.62 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-63520. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-63520 résout un problème où les images chargées via [!UICONTROL Images Upload Configuration] ne respectent pas les limites de taille de chargement maximales configurées. Pour résoudre ce problème, configurez les paramètres [!UICONTROL Images Upload Configuration] dans le panneau [!UICONTROL Admin]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.62 est installée. L’ID du correctif est ACSD-63520. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -38,32 +39,30 @@ Le correctif ACSD-63520 résout un problème en raison duquel les images chargé
 **Compatible avec les versions d’Adobe Commerce :**
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version [!DNL Adobe Commerce], mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs &#x200B;](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les images chargées par le biais du [!UICONTROL Images Upload Configuration] dans le panneau [!UICONTROL Admin] ne respectent pas la taille maximale de chargement.
+Les images chargées par l’intermédiaire de [!UICONTROL Images Upload Configuration] dans le panneau [!UICONTROL Admin] ne respectent pas la taille maximale de chargement.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Connectez-vous au panneau **[!UICONTROL Admin]**.
-1. Accédez à **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL System]** > **[!UICONTROL Images Upload Configuration]** et définissez les éléments suivants :
+1. Se connecter au panneau **[!UICONTROL Admin]**.
+1. Accédez à **[!UICONTROL Stores]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL System]** > **[!UICONTROL Images Upload Configuration]** et définissez :
    * Qualité : 100
    * Activer le redimensionnement front-end : oui
    * Largeur Maximale : 800
    * Hauteur Maximale : 600
-1. Développez le **[!UICONTROL Media Gallery Image Optimization]** et définissez :
+1. Développer **[!UICONTROL Media Gallery Image Optimization]** et définir :
    * Activer l&#39;optimisation d&#39;image : Oui
    * Largeur Maximale : 1 000
    * Hauteur maximale : 1 000
 1. Accédez à **[!UICONTROL Catalog]** > **[!UICONTROL Products]** > **[!UICONTROL Add Configurable Product]**.
-   1. Ajoutez **[!UICONTROL Product Name]**, **[!UICONTROL SKU]** et **[!UICONTROL Price]**.
+   1. Ajouter **[!UICONTROL Product Name]**, **[!UICONTROL SKU]** et **[!UICONTROL Price]**.
    1. Cliquez sur **[!UICONTROL Create Configurations]**, sélectionnez **[!UICONTROL Attributes]**, puis cliquez sur **[!UICONTROL Next]**.
    1. Choisissez les tailles (S, M, L, XL), cliquez sur **[!UICONTROL Next]**.
    1. Sous **[!UICONTROL Images]**, sélectionnez **[!UICONTROL Apply single set of images to all SKUs]**.
-   1. Chargez une image (minimum 1 024 x 1 024), puis cliquez sur **[!UICONTROL Next]**.
+   1. Chargez une image (minimum 1 024 x 1 024), cliquez sur **[!UICONTROL Next]**.
    1. Cliquez sur **[!UICONTROL Generate Product]**.
 1. Cliquez sur **[!UICONTROL Save]**.
 
@@ -79,9 +78,9 @@ Les images ne sont pas redimensionnées et dépassent les limites de taille de c
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

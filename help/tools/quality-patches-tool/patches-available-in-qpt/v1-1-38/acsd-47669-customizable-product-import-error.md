@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '437'
+source-wordcount: '378'
 ht-degree: 0%
 ---
 # ACSD-47669 : erreur de serveur interne lors de l’importation de produits avec des options personnalisables
 
-Le correctif ACSD-47669 corrige le problème d’erreur de serveur interne lors des importations de produits avec des options personnalisables. Ce correctif est disponible lorsque la version 1.1.38 de [!DNL Quality Patches Tool (QPT)] est installée. L’ID du correctif est ACSD-47669. Notez que le problème est déjà résolu dans Adobe Commerce 2.4.6.
+Le correctif ACSD-47669 corrige le problème d’erreur de serveur interne lors des importations de produits avec des options personnalisables. Ce correctif est disponible lorsque la version [!DNL Quality Patches Tool (QPT)] 1.1.38 est installée. L’ID du correctif est ACSD-47669. Notez que le problème est déjà résolu dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -38,20 +39,18 @@ Le correctif ACSD-47669 corrige le problème d’erreur de serveur interne lors 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.2 - 2.4.5-p4
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Une erreur de serveur interne se produit lors de l’importation de produits avec des options personnalisables.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez une vue de magasin supplémentaire. Assurez-vous d’avoir 2 vues de magasin, par exemple, en, UK.
 1. Créez deux produits simples, par exemple prod1 et prod2.
-1. Préparez un fichier CSV qui ajoute des options personnalisées pour les deux produits dans chaque vue de magasin et pour la portée **Toutes les vues de magasin**. Importez ce fichier CSV.
-1. Préparez un autre fichier CSV contenant deux enregistrements. Le premier enregistrement doit servir à mettre à jour les options personnalisées de &#39;prod1&#39; spécifiquement pour la portée d&#39;affichage du magasin au Royaume-Uni et le second enregistrement doit servir à mettre à jour les options personnalisées de &#39;prod2&#39; pour la portée **All Store View**. Importez ce deuxième fichier CSV.
+1. Préparez un fichier csv qui ajoute des options personnalisées pour les deux produits dans chaque vue de magasin et pour la portée **Toutes les vues de magasin**. Importez ce fichier CSV.
+1. Préparez un autre fichier CSV contenant deux enregistrements. Le premier enregistrement doit servir à mettre à jour les options personnalisées de &#39;prod1&#39; spécifiquement pour la portée d&#39;affichage du magasin au Royaume-Uni et le second enregistrement doit servir à mettre à jour les options personnalisées de &#39;prod2&#39; pour la portée **Tous les affichages du magasin**. Importez ce deuxième fichier CSV.
 
 <u>Résultats attendus</u> :
 
@@ -65,15 +64,15 @@ Une erreur de violation de contrainte d’intégrité se produit.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

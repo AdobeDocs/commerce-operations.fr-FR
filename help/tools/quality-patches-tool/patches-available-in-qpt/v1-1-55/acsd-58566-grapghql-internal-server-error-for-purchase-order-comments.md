@@ -30,14 +30,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '354'
+source-wordcount: '295'
 ht-degree: 0%
 ---
 # ACSD-58566 : erreur de serveur interne GraphQL pour les commentaires de bon de commande
 
-Le correctif ACSD-58566 corrige le problème où l’interrogation du champ `created_at` dans la mutation `addPurchaseOrderComment` renvoie une valeur nulle au lieu de la date et de l’heure attendues. Ce correctif est disponible lorsque la version 1.1.55 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-58566. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-58566 corrige le problème où l’interrogation du champ `created_at` dans la mutation `addPurchaseOrderComment` renvoie une valeur nulle au lieu de la date/heure attendue. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.55 est installée. L’ID du correctif est ACSD-58566. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -49,19 +50,17 @@ Le correctif ACSD-58566 corrige le problème où l’interrogation du champ `cre
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 GraphQL renvoie une erreur de serveur interne lors de l’interrogation du champ `created_at` dans la mutation `addPurchaseOrderComment`.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
 Les modules B2B sont installés et les commandes d’entreprise et d’achat sont activés.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Générez un jeton client pour un utilisateur d’entreprise.
 1. Exécutez la séquence de requêtes GraphQL suivante :
@@ -91,11 +90,11 @@ Les modules B2B sont installés et les commandes d’entreprise et d’achat son
 
 <u>Résultats attendus</u> :
 
-Le champ `created_at` renvoie la date et l’heure du commentaire de la commande fournisseur.
+Le champ `created_at` renvoie la date et l’heure du commentaire de bon de commande.
 
 <u>Résultats réels</u> :
 
-Affiche « null » au lieu de la date de `created_at`.
+Affiche la valeur null au lieu de la date `created_at`.
 
 ```json
 {
@@ -125,11 +124,11 @@ Affiche « null » au lieu de la date de `created_at`.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-[[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+[[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

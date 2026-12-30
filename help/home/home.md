@@ -2,7 +2,7 @@
 title: Page de départ Guides opérationnels
 description: Découvrez l’administration du système Adobe Commerce et les concepts opérationnels. Parcourez des guides complets pour planifier, configurer et gérer votre déploiement de Commerce.
 exl-id: 45ec4948-338f-4276-8a70-d0db720322d9
-last-update: 2026-12-16
+last-update: 2026-12-18
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
@@ -14,7 +14,7 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: d2e17624bb27479414dd6c61ed0b34968d64351f
+source-git-commit: ac422b32b3f7ae6980aef7a4f9f136ef23018701
 workflow-type: tm+mt
 source-wordcount: '173'
 ht-degree: 6%

@@ -24,9 +24,10 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '378'
+source-wordcount: '319'
 ht-degree: 0%
 ---
 # ACP2E-3689 : plusieurs problèmes avec l’arborescence des catégories s’affichent à des niveaux plus profonds et reflètent les relations ancre/non-ancre
@@ -35,7 +36,7 @@ ht-degree: 0%
 >
 >Ce correctif remplace le [ACSD-62689](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-57/acsd-62689-customer-add-categories-issue-related-product-rules-and-widgets.md) pour les versions 2.4.7 et ultérieures.
 
-Le correctif ACP2E-3689 corrige plusieurs problèmes d’affichage de l’arborescence des catégories sur une imbrication de plus de profondeur quatre et reflète les relations ancre/non-ancre. Ce correctif est disponible lorsque la version 1.1.61 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACP2E-3689. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACP2E-3689 corrige plusieurs problèmes d’affichage de l’arborescence des catégories sur une imbrication de plus de profondeur quatre et reflète les relations ancre/non-ancre. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.61 est installée. L’ID du correctif est ACP2E-3689. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -47,20 +48,18 @@ Le correctif ACP2E-3689 corrige plusieurs problèmes d’affichage de l’arbore
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.7 - 2.4.7-p4
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 L’arborescence de catégories à des niveaux plus profonds (4+) ne s’affiche pas correctement et reflète les relations ancre/non-ancre.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Configurez une arborescence de catégories avec des catégories imbriquées de plus de 4 niveaux.
 1. Développez l’arborescence de catégories dans Admin qui s’affiche à différents emplacements :
-   1. Configurez une [!UICONTROL Related Products Rule] et définissez une condition basée sur des catégories.
-   1. Créez un widget et, dans [!UICONTROL Layout Updates], sélectionnez [!UICONTROL Anchor categories].
+   1. Configurez un [!UICONTROL Related Products Rule] et définissez une condition basée sur les catégories.
+   1. Créez un widget et dans [!UICONTROL Layout Updates], sélectionnez [!UICONTROL Anchor categories].
 
 <u>Résultats attendus</u> :
 
@@ -74,11 +73,11 @@ Seuls les premiers niveaux (&lt;4) de l&#39;arborescence des catégories sont di
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

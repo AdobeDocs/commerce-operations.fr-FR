@@ -1,5 +1,5 @@
 ---
-title: 'ACSD-60788 : scripts personnalisés pour [!DNL Google Tag Manager] non exécutés en raison d’erreurs CSP'
+title: 'ACSD-60788 : les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs CSP'
 description: Appliquez le correctif ACSD-60788 pour résoudre le problème d’Adobe Commerce où les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs de politique de sécurité du contenu (CSP).
 feature: Security
 role: Admin, Developer
@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '386'
+source-wordcount: '327'
 ht-degree: 0%
 ---
 # ACSD-60788 : les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs de politique de sécurité du contenu
 
-Le correctif ACSD-60788 corrige le problème où les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs de politique de sécurité du contenu. Ce correctif est disponible lorsque la version 1.1.52 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-60788. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.8.
+Le correctif ACSD-60788 corrige le problème où les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs de politique de sécurité du contenu. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.52 est installée. L’ID du correctif est ACSD-60788. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -38,18 +39,16 @@ Adobe Commerce (toutes les méthodes de déploiement) 2.4.7-p1
 
 Adobe Commerce (toutes les méthodes de déploiement) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés en raison d’erreurs de politique de sécurité du contenu (CSP).
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Configurez la variable *[!DNL Google Tag Manager]* .
-1. Configurez la *[!DNL Google Tag Manager]* balise HTML personnalisée .
+1. Configurez la variable *[!DNL Google Tag Manager]*.
+1. Configurez la balise HTML personnalisée *[!DNL Google Tag Manager]*.
 1. Placez le code JavaScript suivant dans la première balise :
 
    ```xml
@@ -64,25 +63,25 @@ Les scripts personnalisés pour [!DNL Google Tag Manager] ne sont pas exécutés
 
 <u>Résultats attendus</u> :
 
-La console de développement du navigateur affiche *à usage unique à partir d’un JS simple (caractères aléatoires)*.
+La console de développement du navigateur affiche *Nonce à partir de JS simple (caractères aléatoires)*.
 
 <u>Résultats réels</u> :
 
-La console de développement du navigateur affiche *Nonce à partir du JS simple non défini*.
+La console de développement du navigateur affiche *Nonce à partir de JS simple non défini*.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

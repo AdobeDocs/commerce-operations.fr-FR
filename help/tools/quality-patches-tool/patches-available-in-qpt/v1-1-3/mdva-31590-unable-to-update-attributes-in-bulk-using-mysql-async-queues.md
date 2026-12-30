@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '593'
+source-wordcount: '538'
 ht-degree: 0%
 ---
 # MDVA-31590 : impossible de mettre à jour les attributs en bloc à l’aide des files d’attente asynchrones MySQL
 
-Le correctif MDVA-31590 résout le problème où les utilisateurs ne peuvent pas mettre à jour les attributs en bloc à l’aide des files d’attente asynchrones MySQL. Ce correctif est disponible lorsque l’[outil de correctifs de qualité (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.3 est installé. L’ID du correctif est MDVA-31590. Notez que le problème a été résolu dans Adobe Commerce 2.4.2.
+Le correctif MDVA-31590 résout le problème où les utilisateurs ne peuvent pas mettre à jour les attributs en bloc à l’aide des files d’attente asynchrones MySQL. Ce correctif est disponible lorsque l&#39;outil [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.3 est installé. L’ID du correctif est MDVA-31590. Notez que le problème a été résolu dans Adobe Commerce 2.4.2.
 
 ## Produits et versions concernés
 
@@ -38,18 +39,16 @@ Le correctif MDVA-31590 résout le problème où les utilisateurs ne peuvent pas
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.0-2.4.1-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de l’outil de correctifs de qualité. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les utilisateurs ne peuvent pas mettre à jour les attributs en bloc à l’aide de MySQL async.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Sur la grille de produits en arrière-plan, effectuez une action en masse pour mettre à jour les valeurs d’attribut de quelques produits.
-   * Vérifiez les produits et sélectionnez **Mettre à jour les attributs** dans le menu déroulant Actions.
+   * Vérifiez les produits et sélectionnez **Mettre à jour les attributs** dans la liste déroulante Actions.
 1. Définissez des valeurs pour les attributs requis, affectez des produits à des sites web et enregistrez.
 1. Une fois la page rechargée, un message du type suivant s’affiche :
    *Tâche « Mettre à jour les attributs pour N produits sélectionnés » : 1 élément(s) ont été planifiés pour une mise à jour.*
@@ -57,22 +56,22 @@ Les utilisateurs ne peuvent pas mettre à jour les attributs en bloc à l’aide
 
 <u>Résultats attendus</u> :
 
-1. La page affiche un message de mise à jour réussie tel que : *1 élément(s) ont été mis à jour avec succès.*
+1. La page affiche un message de mise à jour réussie comme : *1 élément(s) ont été mis à jour.*
 1. Les valeurs d’attribut des produits associés sont mises à jour.
-1. Dans la base de données, les nouveaux enregistrements sont créés dans `magento_bulk` table et dans `magento_operation` table (opérations liées à l’ensemble).
-1. De nouveaux enregistrements sont créés dans la table `queue_message` (liée aux files d’attente `product_action_attribute.update` et/ou `product_action_attribute.website.update`).
-1. `queue_message_status` table contient des enregistrements avec le statut « 4 ».
-1. Il n’y a AUCUNE erreur dans `system.log`.
+1. Dans la base de données, les nouveaux enregistrements sont créés dans le tableau `magento_bulk` et le tableau `magento_operation` (opérations liées à l’ensemble).
+1. De nouveaux enregistrements sont créés dans la table `queue_message` (liés aux files d&#39;attente `product_action_attribute.update` et/ou `product_action_attribute.website.update`).
+1. La table `queue_message_status` contient des enregistrements avec le statut « 4 ».
+1. Il n&#39;y a AUCUNE erreur dans `system.log`.
 
 <u>Résultats réels</u> :
 
 1. La page affiche toujours un message du type :
    *Tâche « Mettre à jour les attributs pour N produits sélectionnés » : 1 élément(s) ont été planifiés pour une mise à jour.*
 1. Les valeurs d’attribut des produits sont mises à jour.
-1. Un nouvel enregistrement est créé dans `message_bulk` table, mais il n&#39;y a aucun enregistrement associé dans `magento_operation` table.
+1. Un nouvel enregistrement est créé dans la table `message_bulk`, mais il n&#39;y a aucun enregistrement associé dans la table `magento_operation`.
 1. De nouveaux enregistrements sont créés dans les tables `queue_message` et `queue_message_status`.
-1. `queue_message_status` table contient un enregistrement avec le statut d&#39;erreur (valeur de statut « 6 »).
-1. `system.log` contient une erreur similaire à ce qui suit :
+1. La table `queue_message_status` contient un enregistrement avec le statut d&#39;erreur (valeur de statut « 6 »).
+1. `system.log` contient une erreur similaire à celle-ci :
 
    ```sql
    *main.CRITICAL: Message has been rejected: SQLSTATE[23000]: Integrity constraint violation: 1048 Column 'operation_key' cannot be null, query was: INSERT INTO {{magento_operation}} ({{id}}, {{bulk_uuid}}, {{topic_name}}, {{serialized_data}}, {{result_serialized_data}}, {{status}}, {{error_code}}, {{result_message}}, {{operation_key}}) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?) [] []*
@@ -82,14 +81,14 @@ Les utilisateurs ne peuvent pas mettre à jour les attributs en bloc à l’aide
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 Pour en savoir plus sur l’outil de correctifs de la qualité, voir :
 
-* Publication de l’outil [Correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) un nouvel outil permettant d’appliquer des correctifs de qualité en libre-service dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce à l’aide de l’outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!DNL Quality Patches Tool].
+* Publication de l’outil de correctifs de qualité [Un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant l&#39;outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!DNL Quality Patches Tool].
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à la section [Correctifs disponibles dans QPT](https://support.magento.com/hc/en-us/sections/360010506631-Patches-available-in-MQP-tool-).
+Pour plus d&#39;informations sur les autres correctifs disponibles dans QPT, reportez-vous à la section [Correctifs disponibles dans QPT](https://support.magento.com/hc/en-us/sections/360010506631-Patches-available-in-MQP-tool-).

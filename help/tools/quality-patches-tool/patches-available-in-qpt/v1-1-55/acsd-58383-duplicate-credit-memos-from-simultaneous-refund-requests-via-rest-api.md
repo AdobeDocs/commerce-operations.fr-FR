@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-58383 : dupliquer des avoirs à partir de demandes de remboursement simultanées via [!DNL REST API]'
-description: Appliquez le correctif ACSD-58383 pour résoudre le problème d’Adobe Commerce où l’émission d’un remboursement via le [!DNL REST API] avec deux demandes identiques exécutées simultanément crée des avoirs en double.
+description: Appliquez le correctif ACSD-58383 pour résoudre le problème d'Adobe Commerce où l'émission d'un remboursement via le [!DNL REST API] avec deux demandes identiques exécutées simultanément, crée des avoirs en double.
 feature: REST, Payments, Returns
 role: Admin, Developer
 exl-id: 962970d5-22e7-4bdc-afa0-70e1fa21ecec
@@ -26,16 +26,17 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '357'
+source-wordcount: '298'
 ht-degree: 0%
 ---
 # ACSD-58383 : dupliquer des avoirs à partir de demandes de remboursement simultanées via [!DNL REST API]
 
 Le correctif ACSD-58383 corrige le problème en raison duquel l’émission d’un remboursement via le [!DNL REST API] avec deux demandes identiques exécutées simultanément entraîne des avoirs en double.
 
-Ce correctif est disponible lorsque la version 1.1.55 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-58383. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.55 est installée. L’ID du correctif est ACSD-58383. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -48,21 +49,19 @@ Adobe Commerce (toutes les méthodes de déploiement) 2.4.6
 Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.7-p3
 
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les avoirs en double résultent de deux remboursements créés simultanément.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Configurez [!DNL Paypal Express] dans le [!UICONTROL Admin] Commerce.
-1. Définissez l&#39;action de paiement sur *Vente*.
-1. Configurez l’[!DNL PayPal] IPN (Instant Payment Notification) sur le site web [!DNL PayPal] Sandbox.
-1. Émettez un remboursement sur le site Web [!DNL PayPal] Sandbox.
-1. Émulez un message IPN à partir de [!DNL PayPal] à l’aide d’outils de développement. IPN doit créer un avoir.
+1. Configurez [!DNL Paypal Express] dans le Commerce [!UICONTROL Admin].
+1. Définir l&#39;action de paiement sur *Vente*.
+1. Configurez l’IPN [!DNL PayPal] (notification de paiement instantané) sur le site web de la sandbox [!DNL PayPal].
+1. Émettre un remboursement sur le site Web [!DNL PayPal] Sandbox.
+1. Émuler un message IPN de [!DNL PayPal] à l&#39;aide d&#39;outils de développement. IPN doit créer un avoir.
 1. Créez un deuxième avoir à l&#39;aide d&#39;un appel [!DNL API].
 
 <u>Résultats attendus</u> :
@@ -78,12 +77,12 @@ Deux avoirs sont créés pour le même article.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

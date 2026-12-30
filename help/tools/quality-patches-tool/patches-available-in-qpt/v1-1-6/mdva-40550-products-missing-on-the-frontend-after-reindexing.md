@@ -26,14 +26,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '459'
+source-wordcount: '404'
 ht-degree: 0%
 ---
 # MDVA-40550 : produits manquants sur le serveur frontal après la réindexation
 
-Le correctif MDVA-40550 résout le problème où la réindexation entraîne la perte de certains produits ou de tous les produits des catégories de storefront. Ce correctif est disponible lorsque l’[outil de correctifs de qualité (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.6 est installé. L’ID du correctif est MDVA-40550. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
+Le correctif MDVA-40550 résout le problème où la réindexation entraîne la perte de certains produits ou de tous les produits des catégories de storefront. Ce correctif est disponible lorsque l&#39;outil [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.6 est installé. L’ID du correctif est MDVA-40550. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
 
 ## Produits et versions concernés
 
@@ -45,25 +46,23 @@ Le correctif MDVA-40550 résout le problème où la réindexation entraîne la p
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.3.5 - 2.4.3-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de l’outil de correctifs de qualité. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez un produit.
 1. Basculez les indexeurs sur **Mettre à jour selon le planning**.
    * Affectez le produit à une catégorie.
-1. Activez xdebug et faites de xdebug un point d’arrêt dans `\Magento\Indexer\Model\Indexer::reindexAll` et `\Magento\Indexer\Model\IndexMutex::execute`.
-1. Exécutez une **réindexation complète** de `catalog_category_product` avec la commande :
+1. Activez xdebug et créez un point d’arrêt xdebug dans `\Magento\Indexer\Model\Indexer::reindexAll` et `\Magento\Indexer\Model\IndexMutex::execute`.
+1. Exécutez une **réindexation complète** sur `catalog_category_product` avec la commande :
 
    ```shell
    bin/magento indexer:reindex catalog_category_product
    ```
 
-   * Attendez que l’exécution s’arrête au point d’arrêt `\Magento\Indexer\Model\Indexer::reindexAll`.
+   * Attendez que l&#39;exécution s&#39;arrête sur le point d&#39;arrêt `\Magento\Indexer\Model\Indexer::reindexAll`.
 
 1. Dans une autre console, exécutez une **réindexation partielle** en parallèle avec la commande :
 
@@ -71,7 +70,7 @@ Le correctif MDVA-40550 résout le problème où la réindexation entraîne la p
    bin/magento cron:run --group=index --bootstrap=standaloneProcessStarted=1
    ```
 
-1. Attendez que l’exécution s’arrête au point d’arrêt `\Magento\Indexer\Model\IndexMutex::execute`. Cela verrouille l’indexeur de `catalog_category_product`.
+1. Attendez que l&#39;exécution s&#39;arrête sur le point d&#39;arrêt `\Magento\Indexer\Model\IndexMutex::execute`. Cela verrouillera l’indexeur `catalog_category_product`.
 1. Reprenez l’exécution de la réindexation complète de `catalog_category_product` et attendez la fin du délai de verrouillage (60 secondes).
 
 <u>Résultats attendus</u> :
@@ -82,20 +81,20 @@ Aucun message d’erreur dans la console.
 
 Vous obtenez l’erreur suivante :
 
-*Impossible d’acquérir le verrou de l’index : catalog_category_product.*
+*Impossible d&#39;acquérir le verrou pour l&#39;index : catalog_category_product.*
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 Pour en savoir plus sur l’outil de correctifs de la qualité, voir :
 
-* Publication de l’outil [Correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) un nouvel outil permettant d’appliquer des correctifs de qualité en libre-service dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce à l’aide de l’outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!DNL Quality Patches Tool].
+* Publication de l’outil de correctifs de qualité [Un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant l&#39;outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!DNL Quality Patches Tool].
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

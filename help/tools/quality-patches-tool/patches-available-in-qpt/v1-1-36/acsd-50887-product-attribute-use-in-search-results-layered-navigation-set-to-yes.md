@@ -28,14 +28,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # ACSD-50887 : *[!UICONTROL Use in Search Results Layered Navigation]* défini sur *Oui* sans l’option *[!UICONTROL Use in Search]*
 
-Le correctif ACSD-50887 corrige le problème en raison duquel la propriété d’attribut de produit *[!UICONTROL Use in Search Results Layered Navigation]* peut être définie sur *Oui* sans que l’option *[!UICONTROL Use in Search]* ne soit également définie sur *Oui*. Ce correctif est disponible lorsque la version 1.1.36 de [!DNL Quality Patches Tool (QPT)] est installée. L’ID du correctif est ACSD-50887. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
+Le correctif ACSD-50887 corrige le problème où la propriété d’attribut de produit *[!UICONTROL Use in Search Results Layered Navigation]* peut être définie sur *Oui* sans que l’option *[!UICONTROL Use in Search]* ne soit également définie sur *Oui*. Ce correctif est disponible lorsque la version [!DNL Quality Patches Tool (QPT)] 1.1.36 est installée. L’ID du correctif est ACSD-50887. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -47,27 +48,25 @@ Le correctif ACSD-50887 corrige le problème en raison duquel la propriété d�
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.0 - 2.4.6-p2
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-La *[!UICONTROL Use in Search Results Layered Navigation]* de propriété d’attribut de produit peut être définie sur *Oui* sans que l’option *[!UICONTROL Use in Search]* soit également définie sur *Oui*.
+La propriété d&#39;attribut de produit *[!UICONTROL Use in Search Results Layered Navigation]* peut être définie sur *Oui* sans que l&#39;option *[!UICONTROL Use in Search]* ne soit également définie sur *Oui*.
 
 Ces paramètres ont été conçus pour être utilisés conjointement. Une fois le correctif appliqué, lorsque l’option *[!UICONTROL Use in Search]* est définie sur *Non*, l’option *[!UICONTROL Use in Search Results Layered Navigation]* est masquée pour fonctionner comme si elle était également définie sur *Non*.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Dans Admin, accédez à **[!UICONTROL Stores]** > **[!UICONTROL Attribute]** > **[!UICONTROL Product]** , créez un attribut avec le type à sélection multiple et définissez les éléments suivants :
+1. Dans Admin, accédez à **[!UICONTROL Stores]** > **[!UICONTROL Attribute]** > **[!UICONTROL Product]**, créez un attribut avec le type multiselect et définissez les éléments suivants :
 
    * *[!UICONTROL Use in Search]= Non*
    * *[!UICONTROL Use in Layered Navigation]= (toute option)*
    * *[!UICONTROL Use in Search Results Layered Navigation]= Oui*
-   * *Name = Test_attribute*
+   * *Nom = Test_attribute*
    * *Options* :
-     * *Autocollant*
-     * *Sélecteur*
+     * *Vignette*
+     * Sélecteur *1*
 
 1. Ajoutez le nouvel attribut au jeu d’attributs par défaut.
 1. Créez deux produits :
@@ -75,14 +74,14 @@ Ces paramètres ont été conçus pour être utilisés conjointement. Une fois l
    1. Premier produit :
       * Nom = autocollant
       * Régler le prix, la quantité, le poids sur 1
-      * Test_attribute = select option *Sticker*
+      * Attribut_test = sélectionner l’option *Autocollant*
 
    1. Deuxième produit :
       * Nom = Sélecteur
       * Régler le prix, la quantité, le poids sur 1
       * Test_attribute = sélectionner les deux options
 
-1. Exécutez `catalogsearch_fulltext` réindexation :
+1. Exécuter la réindexation `catalogsearch_fulltext` :
 
    `bin/magento indexer:reindex catalogsearch_fulltext`
 
@@ -90,7 +89,7 @@ Ces paramètres ont été conçus pour être utilisés conjointement. Une fois l
 
 <u>Résultats attendus</u> :
 
-Seul le produit *Sticker* est renvoyé, car [!DNL Elasticsearch] n&#39;indexe pas Test_attribute lorsque *[!UICONTROL Use in Search]* a été défini sur *No*.
+Seul l’*autocollant* du produit est renvoyé, car [!DNL Elasticsearch] n’indexera pas Test_attribute lorsque *[!UICONTROL Use in Search]* a été défini sur *Non*.
 
 <u>Résultats réels</u> :
 
@@ -100,15 +99,15 @@ Les deux produits sont retournés.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

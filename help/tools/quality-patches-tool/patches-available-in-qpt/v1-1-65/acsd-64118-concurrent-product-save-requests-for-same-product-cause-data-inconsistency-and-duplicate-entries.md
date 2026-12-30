@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '419'
+source-wordcount: '360'
 ht-degree: 0%
 ---
 # ACSD-64118 : les demandes d’enregistrement de produit simultanées pour un même produit entraînent une incohérence des données et des entrées en double
 
-Le correctif ACSD-64118 corrige le problème lorsque des requêtes simultanées d’enregistrement et de mise à jour d’un même produit entraînent une incohérence des données ou des produits dupliqués. Ce correctif est disponible lorsque la version 1.1.65 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-64118. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-64118 corrige le problème lorsque des requêtes simultanées d’enregistrement et de mise à jour d’un même produit entraînent une incohérence des données ou des produits dupliqués. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.65 est installée. L’ID du correctif est ACSD-64118. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -41,17 +42,15 @@ Le correctif ACSD-64118 corrige le problème lorsque des requêtes simultanées 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.6-p10
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les requêtes simultanées d’enregistrement et de mise à jour d’un même produit entraînent une incohérence des données ou la duplication de produits.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Configurez le multiprocessus pour les consommateurs dans `env.php` :
+1. Configurer le multiprocessus pour les consommateurs dans `env.php` :
 
    ```text
    'multiple_processes' =>
@@ -61,7 +60,7 @@ Les requêtes simultanées d’enregistrement et de mise à jour d’un même pr
    ```
 
 1. Ajoutez une boutique supplémentaire et une nouvelle boutique sur le site web principal.
-1. Envoyez une requête d’API en bloc au point d’entrée storeview par défaut `/rest/default/async/bulk/V1/products` avec la payload suivante pour créer un produit :
+1. Envoyez une requête API en bloc au point d’entrée de magasin par défaut `/rest/default/async/bulk/V1/products` avec la payload suivante pour créer un produit :
 
    ```text
    [
@@ -75,10 +74,10 @@ Les requêtes simultanées d’enregistrement et de mise à jour d’un même pr
    ]
    ```
 
-1. Utilisez la même payload pour envoyer une requête d’API en bloc au nouveau point d’entrée Storereview `/rest/store/async/bulk/V1/products` de mettre à jour le produit.
+1. Utilisez la même payload pour envoyer une requête API en bloc au nouveau point d’entrée de magasin `/rest/store/async/bulk/V1/products` pour mettre à jour le produit.
 1. Videz le cache.
 1. Exécutez les traitements cron.
-1. Consultez le tableau `catalog_product_entity` pour connaître les entrées du produit des étapes précédentes.
+1. Vérifiez la table `catalog_product_entity` pour les entrées du produit des étapes précédentes.
 
 <u>Résultats attendus</u> :
 
@@ -87,17 +86,17 @@ Les requêtes simultanées d’enregistrement et de mise à jour d’un même pr
 
 <u>Résultats réels</u> :
 
-Plusieurs entrées pour le même SKU sont présentes dans le tableau `catalog_product_entity`.
+Plusieurs entrées pour le même SKU sont présentes dans la table `catalog_product_entity`.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

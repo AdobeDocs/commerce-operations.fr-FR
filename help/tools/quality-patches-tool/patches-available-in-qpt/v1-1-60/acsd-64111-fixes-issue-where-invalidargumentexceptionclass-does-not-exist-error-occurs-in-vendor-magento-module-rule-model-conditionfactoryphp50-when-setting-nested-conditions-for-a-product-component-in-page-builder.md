@@ -5,9 +5,10 @@ feature: Products, Page Builder
 role: Admin, Developer
 exl-id: dc39c65b-fb78-4105-b0e8-92a78b49adaf
 type: Troubleshooting
-source-git-commit: 4e4eca3fd920327645823f94f8ab072a7599e9ab
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '398'
+source-wordcount: '339'
 ht-degree: 0%
 ---
 # ACSD-64111 : corrige l’erreur *InvalidArgumentException: la classe n’existe pas* lors de la définition de conditions imbriquées pour un composant de produit dans [!DNL Page Builder]
@@ -23,9 +24,7 @@ Le correctif ACSD-64111 corrige le problème suivant : *InvalidArgumentException
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.7-p4
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 

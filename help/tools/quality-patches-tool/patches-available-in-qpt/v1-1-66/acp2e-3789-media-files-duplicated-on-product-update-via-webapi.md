@@ -32,14 +32,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '321'
 ht-degree: 0%
 ---
 # ACP2E-3789 : fichiers multimédias dupliqués lors de la mise à jour du produit via WebAPI
 
-Le correctif ACP2E-3789 corrige le problème de mise à jour du produit par le biais de fichiers multimédias en double WebAPI lorsqu’un ID de média est fourni. Ce correctif est disponible lorsque la version 1.1.66 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACP2E-3789. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACP2E-3789 corrige le problème de mise à jour du produit par le biais de fichiers multimédias en double WebAPI lorsqu’un ID de média est fourni. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66 est installée. L’ID du correctif est ACP2E-3789. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -51,19 +52,17 @@ Le correctif ACP2E-3789 corrige le problème de mise à jour du produit par le b
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.5 - 2.4.8
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 La mise à jour d’un produit via WebAPI avec un ID de média entraîne la duplication des fichiers médias par le système au lieu de les remplacer, la création de nouveaux fichiers avec chaque appel API et une accumulation d’images qui surcharge le répertoire `/pub/media/catalog/products/cache/`.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez un produit et ajoutez une image.
-1. Obtenez des informations détaillées sur les produits en utilisant l’API REST à l’adresse `base_url/rest/V1/products/<sku>`.
-1. Effectuez une requête PUT pour mettre à jour le produit, en conservant les `media_gallery_entrie` inchangées (même nom et même fichier d’image).
+1. Obtenez des détails sur le produit en utilisant l’API REST à l’adresse `base_url/rest/V1/products/<sku>`.
+1. Effectuez une requête PUT pour mettre à jour le produit, en conservant les `media_gallery_entrie` inchangés (même nom d’image et même fichier).
 1. Vérifiez le répertoire `pub/media/catalog/product/xx/yy` avant et après la mise à jour.
 
 <u>Résultats attendus</u> :
@@ -78,11 +77,11 @@ L’image est dupliquée avec un nouveau nom (par exemple, wb04-blue-1.jpg), ce 
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-52613 : le cache et les index sont actualisés sans mises à jour'
-description: Appliquez le correctif ACSD-52613 pour résoudre le problème d’Adobe Commerce où le cache et les index sont actualisés lorsqu’aucune mise à jour n’est apportée par [!DNL REST API] aux éléments « Inventory_source ».
+description: Appliquez le correctif ACSD-52613 pour résoudre le problème Adobe Commerce où le cache et les index sont actualisés lorsqu’aucune mise à jour n’est apportée aux éléments « Inventory_source » par [!DNL REST API].
 feature: REST
 role: Admin
 exl-id: 18878161-da4e-4d6e-9f58-706519f837f8
@@ -20,14 +20,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '461'
+source-wordcount: '402'
 ht-degree: 0%
 ---
 # ACSD-52613 : le cache et les index sont actualisés même sans mises à jour
 
-Le correctif ACSD-52613 corrige le problème d’Adobe Commerce où le cache et les index sont actualisés lorsqu’aucune mise à jour n’est apportée aux éléments `Inventory_source` par [!DNL REST API]. Ce correctif est disponible lorsque la version 1.1.37 de [!DNL Quality Patches Tool (QPT)] est installée. L’ID du correctif est ACSD-52613. Notez que le problème a été résolu dans Adobe Commerce 2.4.7.
+Le correctif ACSD-52613 corrige le problème d’Adobe Commerce où le cache et les index sont actualisés lorsqu’aucune mise à jour n’est apportée aux éléments `Inventory_source` par [!DNL REST API]. Ce correctif est disponible lorsque la version [!DNL Quality Patches Tool (QPT)] 1.1.37 est installée. L’ID du correctif est ACSD-52613. Notez que le problème a été résolu dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -39,22 +40,20 @@ Le correctif ACSD-52613 corrige le problème d’Adobe Commerce où le cache et 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6 - 2.4.7
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Le cache et les index sont actualisés lorsqu’aucune mise à jour n’est apportée aux éléments `Inventory_source` par [!DNL REST API].
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
 Modules d’inventaire installés
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Activez le mode Développeur pour obtenir des `debug.log`.
-1. Préparez le fichier d&#39;importation avec 100 produits - import.csv :
+1. Transformer le mode Développeur en `debug.log`.
+1. Préparez le fichier d’importation avec 100 produits - import.csv :
 
    ```text
    sku    name    product_type    attribute_set_code    price
@@ -65,12 +64,12 @@ Modules d’inventaire installés
    ```
 
 1. Importer des produits depuis `import.csv`
-1. Créez un stock et une source appelés **test_stock** et **test_source**.
+1. Créez un nouveau stock et une nouvelle source appelés **test_stock** et **test_source**.
 1. Attribuez un nouveau stock au site web et affectez la source au stock.
 1. Créez une nouvelle intégration avec un accès à tous, activez-la et copiez-collez le jeton d’accès.
 1. Accédez à **Magasins** > **Configuration** > **Services** > **Oauth** > **Paramètres du client** et activez **Autoriser l’utilisation de jetons d’accès OAuth en tant que jetons du porteur autonomes**.
 1. Videz le cache.
-1. Définir les indexeurs comme **mis à jour par planning**
+1. Définir les indexeurs comme **Mis à jour par planning**
 1. Exécution de la requête API
 
    `POST ../rest/V1/inventory/source-items`
@@ -686,7 +685,7 @@ Modules d’inventaire installés
 
 1. Supprimer tous les journaux de `var/log`
 1. Exécutez à nouveau la requête [!DNL REST API].
-1. Vérifiez la `var/log/debug.log`.
+1. Vérifiez le `var/log/debug.log`.
 
 <u>Résultats attendus</u> :
 
@@ -694,21 +693,21 @@ Le cache ne doit pas être nettoyé et les index ne doivent pas être exécutés
 
 <u>Résultats réels</u> :
 
-Le `var/log/debug.log` contient l’entrée liée à l’effacement du cache.
+`var/log/debug.log` contient l&#39;entrée liée à l&#39;effacement du cache.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide [!DNL Quality Patches Tool].

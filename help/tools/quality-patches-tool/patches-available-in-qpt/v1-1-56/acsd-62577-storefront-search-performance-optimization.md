@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '384'
+source-wordcount: '325'
 ht-degree: 0%
 ---
 # ACSD-62577 : optimisation des performances de recherche Storefront
 
-Le correctif ACSD-62577 corrige le problème en ralentissant les performances des requêtes de recherche storefront en optimisant les index de requête et de table. Ce correctif est disponible avec la version 1.1.56 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). L’ID du correctif est ACSD-62577. Notez que le problème devait être résolu dans Adobe Commerce 2.4.8.
+Le correctif ACSD-62577 corrige le problème en ralentissant les performances des requêtes de recherche storefront en optimisant les index de requête et de table. Ce correctif est disponible avec la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.56. L’ID du correctif est ACSD-62577. Notez que le problème devait être résolu dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -41,17 +42,15 @@ Adobe Commerce (toutes les méthodes de déploiement) 2.4.6, 2.4.7-p2
 
 Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les tables `search_query` volumineuses ralentissent considérablement les recherches de storefront, augmentant les temps de réponse front-end en raison de requêtes inefficaces et du manque d’index de table optimisés.
+Les tables `search_query` volumineuses ralentissent considérablement les recherches de storefront, ce qui augmente les temps de réponse front-end en raison de requêtes inefficaces et du manque d’index de table optimisés.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Configurez Adobe Commerce Developer à l’aide de l’`small.xml` Performance Toolkit.
+1. Configurez Adobe Commerce Development à l’aide de la boîte à outils de performances `small.xml`.
 1. Accédez à la ligne de commande SQL et supprimez la table `search_query` à l&#39;aide des commandes suivantes :
 
    ```text
@@ -60,7 +59,7 @@ Les tables `search_query` volumineuses ralentissent considérablement les recher
    SET FOREIGN_KEY_CHECKS = 1;  
    ```
 
-1. Renseignez la table `search_query` avec un grand nombre d’enregistrements, par exemple : 4 millions d’enregistrements.
+1. Renseignez la table `search_query` avec un grand nombre d&#39;enregistrements, par exemple : 4 millions d&#39;enregistrements.
 1. Déclenchez la réindexation et videz les caches.
 
    ```shell
@@ -77,7 +76,7 @@ Les tables `search_query` volumineuses ralentissent considérablement les recher
 
 1. Rechercher un terme dans la barre de recherche de storefront, par exemple,
    `http://your_magento_instance/default/catalogsearch/result/?q=test.`
-1. Vérifiez la `db.log` du temps d&#39;exécution de la requête pour le SQL suivant :
+1. Vérifiez `db.log` le temps d&#39;exécution de la requête pour le SQL suivant :
 
    ```sql
    SELECT COUNT(*) FROM (  
@@ -91,11 +90,11 @@ Les tables `search_query` volumineuses ralentissent considérablement les recher
 
 <u>Résultats attendus</u> :
 
-Le temps d’exécution de la requête est optimisé, ce qui entraîne une augmentation moins significative du temps de réponse lors du traitement de tables de `search_query` volumineuses.
+Le temps d’exécution de la requête est optimisé, ce qui entraîne une augmentation moins significative du temps de réponse lors du traitement de tables `search_query` volumineuses.
 
 <u>Résultats réels</u> :
 
-Le temps d’exécution de la requête augmente considérablement en raison d’une gestion inefficace de la grande table `search_query` :
+Le temps d&#39;exécution de la requête augmente considérablement en raison d&#39;une gestion inefficace de la grande table `search_query` :
 
 ```text
 TIME: 10.8520 seconds  
@@ -105,11 +104,11 @@ TIME: 10.8520 seconds
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

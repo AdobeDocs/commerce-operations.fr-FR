@@ -1,20 +1,19 @@
 ---
-title: 'La requête ACSD-65750: [!DNL GraphQL] « route » renvoie des produits dans le désordre dans le type  [!DNL Page Builder]  contenu Products'
-description: Appliquez le correctif ACSD-65750 pour résoudre le problème d’Adobe Commerce où la requête « itinéraire » de GraphQL renvoie des produits dans le désordre du type  [!DNL Page Builder]  contenu Products.
+title: 'ACSD-65750 : la requête « itinéraire » [!DNL GraphQL] renvoie des produits dans le désordre dans le type de contenu Produits [!DNL Page Builder]'
+description: Appliquez le correctif ACSD-65750 pour résoudre le problème d’Adobe Commerce où la requête « itinéraire » de GraphQL renvoie des produits dans le désordre dans le type de contenu Produits [!DNL Page Builder].
 feature: GraphQL, Page Builder, Products
 role: Admin, Developer
 type: Troubleshooting
 exl-id: 3aee28e1-1293-42d0-a62c-5021e8f75518
-source-git-commit: 4266dbeca837bc62e5a76b2ef22b065a3452e088
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '414'
+source-wordcount: '357'
 ht-degree: 0%
-
 ---
+# ACSD-65750 : la requête « itinéraire » [!DNL GraphQL] renvoie des produits dans le désordre dans le type de contenu Produits [!DNL Page Builder]
 
-# ACSD-65750 : [!DNL GraphQL] requête « itinéraire » renvoie des produits dans le désordre dans [!DNL Page Builder] type de contenu Produits
-
-Le correctif ACSD-65750 corrige le problème où la requête « route » [!DNL GraphQL] renvoie des produits dans le désordre dans [!DNL Page Builder] type de contenu Produits . Ce correctif est disponible lorsque la version 1.1.66 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-65750. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-65750 corrige le problème où la requête « route » [!DNL GraphQL] renvoie des produits dans le désordre dans le type de contenu Produits [!DNL Page Builder]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66 est installée. L’ID du correctif est ACSD-65750. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -26,28 +25,26 @@ Le correctif ACSD-65750 corrige le problème où la requête « route » [!DNL G
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.7-p1 - 2.4.8
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-La requête « route » [!DNL GraphQL] ne renvoie pas les produits dans l’ordre de tri correct lors de l’utilisation du type de contenu Produits [!DNL Page Builder] .
+La requête « route » [!DNL GraphQL] ne renvoie pas les produits dans l’ordre de tri correct lors de l’utilisation du type de contenu Produits [!DNL Page Builder].
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez une nouvelle catégorie et certains produits dans le catalogue, puis liez les produits à cette catégorie.
-1. Accédez à **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**, modifiez la catégorie créée, puis ouvrez l’onglet **[!UICONTROL Products in Category]** .
-1. Définissez des **[!UICONTROL Position]** personnalisées pour chaque produit de cette catégorie.
+1. Accédez à **[!UICONTROL Catalog]** > **[!UICONTROL Categories]**, modifiez la catégorie créée et ouvrez l’onglet **[!UICONTROL Products in Category]**.
+1. Définissez le **[!UICONTROL Position]** personnalisé pour chaque produit de cette catégorie.
 1. Enregistrez la catégorie et exécutez la réindexation.
 1. Accédez à **[!UICONTROL Content]** > *[!UICONTROL Elements]* > **[!UICONTROL Pages]** et cliquez sur **[!UICONTROL Add New Page]**.
-1. Développez l&#39;onglet **[!UICONTROL Content]** , puis cliquez sur **[!UICONTROL Edit with Page Builder]**.
+1. Développez l&#39;onglet **[!UICONTROL Content]**, puis cliquez sur **[!UICONTROL Edit with Page Builder]**.
 1. Faites glisser un élément **[!UICONTROL Row]** dans la zone de contenu, puis faites glisser un élément **[!UICONTROL Products]** à l’intérieur de la ligne.
 1. Configurez l&#39;élément Products comme suit :
    * **[!UICONTROL Select Products By]** : *Catégorie*
-   * **[!UICONTROL Category]** : *sélectionnez la catégorie nouvellement créée*
+   * **[!UICONTROL Category]** : *Select la nouvelle catégorie*
    * **[!UICONTROL Sort By]** : *Position*
-1. Passez à l’onglet **[!UICONTROL Search Engine Optimization]** et définissez la **[!UICONTROL URL Key]** sur *test-widget*.
+1. Basculez vers l’onglet **[!UICONTROL Search Engine Optimization]** et définissez **[!UICONTROL URL Key]** sur *test-widget*.
 1. Enregistrez la page.
 1. Effectuez la requête [!DNL GraphQL] suivante :
 
@@ -87,11 +84,11 @@ Le système renvoie des produits dans un ordre qui ne correspond pas à leur pos
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

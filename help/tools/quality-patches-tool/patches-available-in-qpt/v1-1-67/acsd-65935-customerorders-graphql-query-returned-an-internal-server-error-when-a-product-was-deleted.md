@@ -23,15 +23,16 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '348'
+source-wordcount: '289'
 ht-degree: 0%
 ---
 
-# ACSD-65935 : `customerOrders` requête GraphQL a renvoyé une erreur de serveur interne lorsqu’un produit est supprimé
+# ACSD-65935 : la requête GraphQL `customerOrders` a renvoyé une erreur de serveur interne lorsqu&#39;un produit est supprimé
 
-Le correctif ACSD-65935 corrige le problème où la requête `customerOrders` GraphQL renvoyait une erreur de serveur interne lors de la suppression d’un produit. Ce correctif est disponible lorsque la version 1.1.67 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-65935. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-65935 corrige le problème où la requête GraphQL `customerOrders` renvoyait une erreur de serveur interne lors de la suppression d’un produit. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.67 est installée. L’ID du correctif est ACSD-65935. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -43,15 +44,13 @@ Le correctif ACSD-65935 corrige le problème où la requête `customerOrders` Gr
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.7-p6
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-La requête `customerOrders` GraphQL renvoie une erreur de serveur interne lorsqu’un produit est supprimé.
+La requête GraphQL `customerOrders` renvoie une erreur de serveur interne lorsqu’un produit est supprimé.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créer deux produits simples
 1. Créez un client et passez une commande avec deux produits du serveur frontal.
@@ -108,11 +107,11 @@ Exception : *Erreur de serveur interne*
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

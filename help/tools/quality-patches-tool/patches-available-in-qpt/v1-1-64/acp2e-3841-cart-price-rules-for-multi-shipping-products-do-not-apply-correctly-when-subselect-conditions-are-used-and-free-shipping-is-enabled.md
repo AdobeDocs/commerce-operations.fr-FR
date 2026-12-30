@@ -21,14 +21,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '467'
+source-wordcount: '408'
 ht-degree: 2%
 ---
 # ACP2E-3841 : les règles de prix de panier pour les produits à expédition multiple ne s’appliquent pas correctement lorsque des conditions de sous-sélection sont utilisées et que l’expédition gratuite est activée
 
-Le correctif ACP2E-3841 corrige le problème où les règles de prix de panier pour les produits à expédition multiple ne s’appliquent pas correctement lorsque des conditions de sous-sélection sont utilisées et que l’expédition gratuite est activée. Ce correctif est disponible lorsque la version 1.1.64 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACP2E-3841. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACP2E-3841 corrige le problème où les règles de prix de panier pour les produits à expédition multiple ne s’appliquent pas correctement lorsque des conditions de sous-sélection sont utilisées et que l’expédition gratuite est activée. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.64 est installée. L’ID du correctif est ACP2E-3841. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -40,17 +41,15 @@ Le correctif ACP2E-3841 corrige le problème où les règles de prix de panier p
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.5 - 2.4.7-p5
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les règles de prix de panier pour les produits multi-expédition ne s’appliquent pas correctement lorsque des conditions de sous-sélection sont utilisées et que l’expédition gratuite est activée.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
-**Paramètres:**
+**Paramètres :**
 1. **[!UICONTROL Free Shipping]** = *Activé*
 1. **[!UICONTROL Minimum Order Amount]** = *99999999*
 
@@ -67,14 +66,14 @@ Les règles de prix de panier pour les produits multi-expédition ne s’appliqu
    1. Prix : 56,25 $ 
       **(Les prix doivent être identiques à ceux affichés ici pour garantir le bon fonctionnement du test.)**
 
-**Règle de prix du panier :**
+**Règle De Prix Du Panier :**
 
 Connectez-vous en tant qu’administrateur et accédez à **[!UICONTROL Marketing]** > **[!UICONTROL Promotions]** > **[!UICONTROL Cart Price Rules]** > **[!UICONTROL Add new rule]**. Utilisez les valeurs suivantes :
 
 **[!UICONTROL Rule Information]:**
-1. **[!UICONTROL Rule Name]** : Tester l&#39;expédition gratuite
+1. **[!UICONTROL Rule Name]** : Tester la livraison gratuite
 1. **[!UICONTROL Active]** : *Oui*
-1. **[!UICONTROL Websites]** : *Site web principal*
+1. **[!UICONTROL Websites]** : *Site Web Principal*
 1. **[!UICONTROL Customer Groups]** : *NON CONNECTÉ, Général, Vente en gros, Retailer*
 1. **[!UICONTROL Coupon]** : *Aucun Coupon*
 1. **[!UICONTROL Uses per Customer]**: *0*
@@ -94,7 +93,7 @@ Actions :
 
 **[!UICONTROL Percent of product price discount]** = *10*
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Connectez-vous à la vitrine.
 2. Ajouter un test de produit 1.
@@ -108,7 +107,7 @@ Aucune erreur.
 
 <u>Résultats réels</u> :
 
-Erreur *500*
+*Erreur 500*
 
 *Message : fonctionnalité obsolète : la conversion implicite de la virgule flottante 112.5 en int perd en précision dans /app/code/Magento/SalesRule/Model/Rule/Condition/Product/Subselect.php sur la ligne 214*
 
@@ -116,11 +115,11 @@ Erreur *500*
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

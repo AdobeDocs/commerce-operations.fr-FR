@@ -28,14 +28,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '393'
+source-wordcount: '336'
 ht-degree: 0%
 ---
 # ACSD-46869 : produits configurables qui ne sont pas mis à jour à l’aide de l’API REST lors du passage en caisse
 
-Le correctif ACSD-46869 corrige le problème en raison duquel les produits configurables ne sont pas mis à jour à l’aide de l’API REST lors du passage en caisse. Ce correctif est disponible lorsque la version 1.1.20 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-46869. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif ACSD-46869 corrige le problème en raison duquel les produits configurables ne sont pas mis à jour à l’aide de l’API REST lors du passage en caisse. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.20 est installée. L’ID du correctif est ACSD-46869. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -47,19 +48,17 @@ Le correctif ACSD-46869 corrige le problème en raison duquel les produits confi
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.5
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la [[!DNL QPT] page de destination](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les produits configurables ne sont pas mis à jour à l’aide de l’API REST lors du passage en caisse.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez un produit configurable avec des attributs de couleur et de taille.
-1. Sélectionnez **[!UICONTROL Options]** et ajoutez le produit au panier.
-1. Accédez à **[!UICONTROL Checkout]**, mettez à jour la taille plusieurs fois à l’exception de qty, puis vérifiez la requête et la réponse.
+1. Select **[!UICONTROL Options]** et ajoutez le produit au panier.
+1. Accédez à **[!UICONTROL Checkout]**, mettez à jour la taille plusieurs fois à l’exception de la quantité, puis vérifiez la requête et la réponse.
 1. La réponse suivante s’affiche lorsque vous mettez à jour la taille.
 
 ```REST API
@@ -75,7 +74,7 @@ La valeur est mise à jour en fonction des modifications.
 
 <u>Résultats réels</u> :
 
-`option_value` n’est pas mis à jour. Par conséquent, lorsque la commande est passée, elle a l’ancienne valeur de taille.
+`option_value` n&#39;est pas mis à jour. Par conséquent, lorsque la commande est passée, elle a l&#39;ancienne valeur de taille.
 
 ## Application du correctif
 
@@ -86,6 +85,6 @@ Pour appliquer des correctifs individuels, utilisez les liens suivants en foncti
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.
