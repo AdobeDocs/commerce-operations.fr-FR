@@ -48,7 +48,7 @@ La condition de règle de catalogue *[!UICONTROL SKU is]* s’applique à tous l
 1. Créez deux produits, un avec le SKU « 24 » et un autre avec le SKU « 24-MB01 ».
 1. Accédez à **[!UICONTROL Marketing]** > **[!UICONTROL Catalog Price Rule]** > **[!UICONTROL Add New Rule]**.
 1. Appliquez la condition suivante :
-   * *[!UICONTROL If ** TOUTES **ces conditions sont** VRAIES **]*: *[!UICONTROL SKU is 24]*
+   * *[!UICONTROL If **&#x200B; TOUTES &#x200B;** ces conditions sont **&#x200B; VRAIES &#x200B;**]*: *[!UICONTROL SKU is 24]*
 1. Définissez un montant de remise dans les actions.
 1. Cliquez sur **[!UICONTROL Save and Apply]**.
 1. Videz le cache.
@@ -66,7 +66,7 @@ La condition de règle de catalogue *[!UICONTROL SKU is]* s’applique à tous l
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

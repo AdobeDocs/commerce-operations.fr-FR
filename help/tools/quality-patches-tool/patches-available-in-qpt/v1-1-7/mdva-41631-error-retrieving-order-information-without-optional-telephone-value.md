@@ -52,16 +52,16 @@ Les utilisateurs obtiennent une erreur lors de la récupération des information
 
 <pre>
 <code class="language-graphql">
-{
-  customer {
+&lbrace;
+  customer &lbrace;
     firstname
     lastname
     suffix
     email
 
-    orders(filter:{number:{eq:"000000001"}}){
-        items{
-          billing_address {
+    orders(filter:{number:{eq:"000000001"}&#x200B;})&lbrace;
+        items&lbrace;
+          billing_address &lbrace;
 firstname
 lastname
 street
@@ -71,8 +71,8 @@ region_id
 postcode
 telephone
 country_code
-}
-shipping_address {
+&rbrace;
+shipping_address &lbrace;
 firstname
 lastname
 street
@@ -82,11 +82,11 @@ region_id
 postcode
 telephone
 country_code
-}
-        }
-    }
-  }
-}
+&rbrace;
+        &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;
 </code>
 </pre>
 
@@ -102,7 +102,7 @@ Les utilisateurs reçoivent l&#39;erreur suivante : *« message »: « Erreur de
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

@@ -49,12 +49,12 @@ Le nom de la table de jointure manquant dans la table de récupération d&#39;or
 
 <u>Procédure à suivre</u> :
 
-01. Installez une instance de développement 2.4.
-02. Créez une commande.
-03. Installez un module personnalisé avec une extension SQL.
-04. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
-05. Appliquez le filtre **[!UICONTROL Purchase Date]** et attendez le résultat.
-06. Appliquer le filtre **[!UICONTROL Product SKU]**.
+&#x200B;01. Installez une instance de développement 2.4.
+&#x200B;02. Créez une commande.
+&#x200B;03. Installez un module personnalisé avec une extension SQL.
+&#x200B;04. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]**.
+&#x200B;05. Appliquez le filtre **[!UICONTROL Purchase Date]** et attendez le résultat.
+&#x200B;06. Appliquer le filtre **[!UICONTROL Product SKU]**.
 
 <u>Résultats attendus</u> :
 
@@ -68,11 +68,11 @@ Une erreur se produit lors de l’application de filtres dans la grille de comma
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

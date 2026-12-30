@@ -26,9 +26,9 @@ workflow-type: tm+mt
 source-wordcount: '303'
 ht-degree: 0%
 ---
-# ACSD-47336 : erreur _[!UICONTROL Something went wrong]_lors de l’abandon de notifications dans Adobe Commerce Admin
+# ACSD-47336 : erreur _[!UICONTROL Something went wrong]_&#x200B;lors de l’abandon de notifications dans Adobe Commerce Admin
 
-Le correctif ACSD-47336 corrige le problème où l’utilisateur voit l’erreur _[!UICONTROL Something went wrong]_lors de l’ignorance des notifications dans l’administrateur [!DNL Commerce]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 est installée. L’ID du correctif est ACSD-47336. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif ACSD-47336 corrige le problème où l’utilisateur voit l’erreur _[!UICONTROL Something went wrong]_&#x200B;lors de l’ignorance des notifications dans l’administrateur [!DNL Commerce]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 est installée. L’ID du correctif est ACSD-47336. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -44,7 +44,7 @@ Le correctif ACSD-47336 corrige le problème où l’utilisateur voit l’erreur
 
 ## Problème
 
-Une erreur _[!UICONTROL Something went wrong]_s’affiche lorsque l’utilisateur ignore des notifications dans l’administrateur [!DNL Commerce].
+Une erreur _[!UICONTROL Something went wrong]_&#x200B;s’affiche lorsque l’utilisateur ignore des notifications dans l’administrateur [!DNL Commerce].
 
 <u>Procédure à suivre</u> :
 
@@ -54,17 +54,17 @@ Une erreur _[!UICONTROL Something went wrong]_s’affiche lorsque l’utilisateu
 
 <u>Résultats attendus</u> :
 
-L&#39;erreur _[!UICONTROL Something went wrong]_ne doit pas s&#39;afficher lors de l&#39;effacement des tâches terminées.
+L&#39;erreur _[!UICONTROL Something went wrong]_&#x200B;ne doit pas s&#39;afficher lors de l&#39;effacement des tâches terminées.
 
 <u>Résultats réels</u> :
 
-L&#39;erreur _[!UICONTROL Something went wrong]_s&#39;affiche.
+L&#39;erreur _[!UICONTROL Something went wrong]_&#x200B;s&#39;affiche.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

@@ -55,30 +55,30 @@ Le crédit de magasin est appliqué plusieurs fois lors du placement de la comma
 
 <pre>
 <code class="language-graphql">
-mutation {
+mutation &lbrace;
   applyStoreCreditToCart(
     input: { cart_id: "%cartId%" }
-  ) {
-    cart {
-      prices {
-        grand_total {
+  ) &lbrace;
+    cart &lbrace;
+      prices &lbrace;
+        grand_total &lbrace;
           currency
           value
-        }
-      }
-      applied_store_credit {
-        applied_balance {
+        &rbrace;
+      &rbrace;
+      applied_store_credit &lbrace;
+        applied_balance &lbrace;
           currency
           value
-        }
-        current_balance {
+        &rbrace;
+        current_balance &lbrace;
           currency
           value
-        }
-      }
-    }
-  }
-}
+        &rbrace;
+      &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;
 </code>
 </pre>
 
@@ -94,7 +94,7 @@ La valeur de applied_store_credit est appliquée deux fois, affectant à la fois
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

@@ -67,16 +67,16 @@ L’instance doit être propre avec uniquement les données d’exemple.
 1. Sous **Produits connexes**, ajoutez les deux sacs Duffle (ID 7 et 13).
 1. Envoyer une requête **Post** :
 
-<pre>{
-  products(filter : {sku : {eq : « 24-MB01 »}}, sort : {name : ASC}) {
-    items {
-      related_products {
+<pre>&lbrace;
+  products(filter : {sku : {eq : « 24-MB01 »}&#x200B;}, sort : {name : ASC}) &lbrace;
+    items &lbrace;
+      related_products &lbrace;
         uid
         name
-      }
-    }
-  }
-}</pre>
+      &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;</pre>
 
 <u>Résultats attendus</u> :
 
@@ -86,13 +86,13 @@ Les produits associés sont affichés dans la réponse de GraphQL.
 
 L’erreur suivante s’affiche pour les utilisateurs :
 
-<pre>La valeur renvoyée par Magento\CatalogPermissionsGraphQl\Model\Store\StoreProcessor::getStoreId() doit être du type int, la valeur renvoyée par null {« exception »:« [object] (GraphQL\\Error\\Error(code : 0) : la valeur renvoyée par Magento\\CatalogPermissionsGraphQl\\Model\\Store\\StoreProcessor::getStoreId() doit être du type int, la valeur renvoyée par null </pre>
+<pre>La valeur renvoyée par Magento\CatalogPermissionsGraphQl\Model\Store\StoreProcessor::getStoreId() doit être du type int, la valeur renvoyée par null &lbrace;« exception »:« [object] (GraphQL\\Error\\Error(code : 0) : la valeur renvoyée par Magento\\CatalogPermissionsGraphQl\\Model\\Store\\StoreProcessor::getStoreId() doit être du type int, la valeur renvoyée par null </pre>
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

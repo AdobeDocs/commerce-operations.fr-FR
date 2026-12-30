@@ -59,26 +59,26 @@ GraphQL renvoie des produits enfants configurables même après leur désactivat
 
 <pre>
   <code class="language-graphql">
-{
-  products(filter: { sku: { eq: "cp1" } }) {
-    items {
+&lbrace;
+  products(filter: { sku: { eq: "cp1" } }) &lbrace;
+    items &lbrace;
       __typename
       name
       sku
-      ... on ConfigurableProduct {
-        variants {
-          product {
+      ... on ConfigurableProduct &lbrace;
+        variants &lbrace;
+          product &lbrace;
             __typename
             name
             sku
             color
             stock_status
-          }
-        }
-      }
-    }
-  }
-}
+          &rbrace;
+        &rbrace;
+      &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;
 </code>
 </pre>
 
@@ -94,7 +94,7 @@ Les données des produits désactivés sont récupérées dans les résultats de
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre type de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

@@ -76,30 +76,30 @@ Les modules B2B doivent être installés.
   $search : chaîne
   $pageSize: Int!
   $currentPage : Int !
-) {
+) &lbrace;
   products(
     filter : $filter
     sort : $sort
     recherche : $search
     pageSize : $pageSize
     currentPage : $currentPage
-  ) {
+  ) &lbrace;
     total_count
-    page_info {
+    page_info &lbrace;
       total_pages
       current_page
       page_size
-    }
-    items {
+    &rbrace;
+    items &lbrace;
       name
       sku
-    }
-  }
-}</pre>
+    &rbrace;
+  &rbrace;
+&rbrace;</pre>
 
 Variables :
 
-<pre>{« filter »:{« user_group »:{« eq »:« }},« search »:« config-100 »,« sort »:{},« pageSize »:200,« currentPage »:1}
+<pre>{« filter »:{« user_group »:{« eq »:« }&#x200B;},« search »:« config-100 »,« sort »:{},« pageSize »:200,« currentPage »:1}
 </pre>
 
 <u>Résultats attendus</u> :
@@ -114,7 +114,7 @@ Les produits dont la visibilité est définie sur « Non visibles individuelleme
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre type de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

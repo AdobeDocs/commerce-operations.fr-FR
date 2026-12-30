@@ -50,7 +50,7 @@ Un utilisateur administrateur restreint ne peut pas mettre à jour en masse [!UI
 1. Créez un site web, un magasin et une vue de magasin supplémentaires.
 1. Ajoutez un produit au 2e magasin, puis ajoutez une révision.
 1. Créez un utilisateur administrateur restreint ayant accès uniquement au deuxième magasin.
-1. Connectez-vous en tant qu’utilisateur administrateur restreint, puis accédez à **[!UICONTROL  Marketings]** > **[!UICONTROL Reviews]** > **[!UICONTROL Mass Update]** et définissez le **Statut** sur *Approuvé* ou *En attente*.
+1. Connectez-vous en tant qu’utilisateur administrateur restreint, puis accédez à **[!UICONTROL &#x200B; Marketings]** > **[!UICONTROL Reviews]** > **[!UICONTROL Mass Update]** et définissez le **Statut** sur *Approuvé* ou *En attente*.
 
 <u>Résultats attendus</u> :
 
@@ -69,7 +69,7 @@ report.CRITICAL: TypeError: array_intersect(): Argument #1 ($array) must be of t
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

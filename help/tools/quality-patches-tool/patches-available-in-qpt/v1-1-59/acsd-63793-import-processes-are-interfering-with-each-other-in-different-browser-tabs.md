@@ -48,7 +48,7 @@ L’importation de données par le biais de l’interface utilisateur d’admini
 <u>Procédure à suivre</u> :
 
 1. Accédez à **[!UICONTROL System]** > **[!UICONTROL Data Transfer]** > **[!UICONTROL Import]**.
-1. Définir **[!UICONTROL Entity Type]** sur *[!UICONTROL Customers and Addresses](fichier unique)*.
+1. Définir **[!UICONTROL Entity Type]** sur *[!UICONTROL Customers and Addresses] (fichier unique)*.
 1. Définir **[!UICONTROL Import Behavior]** sur *[!UICONTROL Add/Update]*.
 1. Select un fichier valide à importer.
 1. Cliquez sur le bouton **[!UICONTROL Check Data]**.
@@ -69,11 +69,11 @@ Le processus d’importation est terminé et le fichier de rapport peut être t�
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité &#x200B;](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

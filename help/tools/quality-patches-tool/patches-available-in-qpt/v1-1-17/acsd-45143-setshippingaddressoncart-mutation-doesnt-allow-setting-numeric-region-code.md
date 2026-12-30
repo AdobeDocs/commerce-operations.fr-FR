@@ -53,9 +53,9 @@ La mutation setShippingAddressesOnCart ne permet pas de définir le code de rég
 
    <pre>
     <code class="language-graphql">
-    mutation {
+    mutation &lbrace;
       createEmptyCart
-    }
+    &rbrace;
     </code>
     </pre>
 
@@ -63,12 +63,12 @@ La mutation setShippingAddressesOnCart ne permet pas de définir le code de rég
 
    <pre>
     <code class="language-graphql">
-    mutation ($cartId: String!) {
+    mutation ($cartId: String!) &lbrace;
       setShippingAddressesOnCart(
-        input: {
+        input: &lbrace;
           cart_id: $cartId
-          shipping_addresses: {
-            address: {
+          shipping_addresses: &lbrace;
+            address: &lbrace;
               firstname: "Tomek"
               lastname: "Nowak"
               company: "Company Name"
@@ -79,31 +79,31 @@ La mutation setShippingAddressesOnCart ne permet pas de définir le code de rég
               country_code: "FR"
               telephone: "123-456-0000"
               save_in_address_book: false
-            }
-          }
-        }
-        ) {
-          cart {
-            shipping_addresses {
+            &rbrace;
+          &rbrace;
+        &rbrace;
+        ) &lbrace;
+          cart &lbrace;
+            shipping_addresses &lbrace;
               firstname
               lastname
               company
               street
               city
-              region {
+              region &lbrace;
                 code
                 label
-              }
+              &rbrace;
               postcode
               telephone
-              country {
+              country &lbrace;
                 code
                 label
-              }
-            }
-          }
-        }
-      }
+              &rbrace;
+            &rbrace;
+          &rbrace;
+        &rbrace;
+      &rbrace;
       </code>
       </pre>
 
@@ -121,35 +121,35 @@ Le code de région est remplacé par 47.
 
 <pre>
 <code class="language-graphql">
-{
-  "data": {
-    "setShippingAddressesOnCart": {
-      "cart": {
-        "shipping_addresses": [
-        {
+&lbrace;
+  "data": &lbrace;
+    "setShippingAddressesOnCart": &lbrace;
+      "cart": &lbrace;
+        "shipping_addresses": &lbrack;
+        &lbrace;
           "firstname": "Tomek",
           "lastname": "Nowak",
           "company": "Company Name",
-          "street": [
+          "street": &lbrack;
           "234 Rue de Rivoli"
-          ],
+          &rbrack;,
           "city": "Lille",
-          "region": {
+          "region": &lbrace;
             "code": "47",
             "label": "Lot-et-Garonne"
-            },
+            &rbrace;,
             "postcode": "59800",
             "telephone": "123-456-0000",
-            "country": {
+            "country": &lbrace;
               "code": "FR",
               "label": "FR"
-            }
-          }
-        ]
-      }
-    }
-  }
-}
+            &rbrace;
+          &rbrace;
+        &rbrack;
+      &rbrace;
+    &rbrace;
+  &rbrace;
+&rbrace;
 </code>
 </pre>
 
@@ -157,7 +157,7 @@ Le code de région est remplacé par 47.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

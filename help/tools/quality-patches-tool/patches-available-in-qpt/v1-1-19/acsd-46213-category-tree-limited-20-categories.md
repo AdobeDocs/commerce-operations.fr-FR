@@ -55,30 +55,30 @@ La requête d’arborescence de catégories est limitée à 20 catégories.
 
    <pre>
     <code class="language-graphql">
-    {
-      categoryList(filters: { parent_id: { in: ["3"] } }) {
+    &lbrace;
+      categoryList(filters: { parent_id: { in: ["3"] } }) &lbrace;
         name
         level
         path
         url_path
-        children {
+        children &lbrace;
           id
           level
           name
           path
           url_path
           url_key
-          children {
+          children &lbrace;
             uid
             level
             name
             path
             url_path
             url_key
-          }
-        }
-      }
-    }
+          &rbrace;
+        &rbrace;
+      &rbrace;
+    &rbrace;
     </code>
     </pre>
 
@@ -96,7 +96,7 @@ Il n&#39;affiche que 20 catégories.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe

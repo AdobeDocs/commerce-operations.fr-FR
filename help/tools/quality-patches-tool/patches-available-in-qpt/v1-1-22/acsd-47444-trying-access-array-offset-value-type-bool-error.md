@@ -28,9 +28,9 @@ workflow-type: tm+mt
 source-wordcount: '302'
 ht-degree: 0%
 ---
-# ACSD-47444 : erreur _[!UICONTROL Trying to access array offset on value of type bool]_lors de l’accès à certains chemins de catégorie non existants pour des produits connus sur PHP 7.4
+# ACSD-47444 : erreur _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;lors de l’accès à certains chemins de catégorie non existants pour des produits connus sur PHP 7.4
 
-Le correctif ACSD-47444 résout le problème où vous voyez l&#39;erreur _[!UICONTROL Trying to access array offset on value of type bool]_lors de l&#39;accès à certains chemins de catégorie non existants pour les produits connus sur PHP 7.4. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 est installée.
+Le correctif ACSD-47444 résout le problème où vous voyez l&#39;erreur _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;lors de l&#39;accès à certains chemins de catégorie non existants pour les produits connus sur PHP 7.4. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 est installée.
 
 ## Produits et versions concernés
 
@@ -44,7 +44,7 @@ Le correctif ACSD-47444 résout le problème où vous voyez l&#39;erreur _[!UICO
 
 ## Problème
 
-Vous rencontrez l&#39;erreur suivante : _[!UICONTROL Trying to access array offset on value of type bool]_lors de l&#39;accès à certains chemins de catégorie non existants pour des produits connus, sur PHP 7.4.
+Vous rencontrez l&#39;erreur suivante : _[!UICONTROL Trying to access array offset on value of type bool]_&#x200B;lors de l&#39;accès à certains chemins de catégorie non existants pour des produits connus, sur PHP 7.4.
 
 <u>Conditions Préalables</u> :
 
@@ -70,7 +70,7 @@ _[!UICONTROL Notice: Trying to access array offset on value of type bool in /app
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation &#x200B;](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
 * Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans notre documentation destinée aux développeurs.
 
 ## Lecture connexe
