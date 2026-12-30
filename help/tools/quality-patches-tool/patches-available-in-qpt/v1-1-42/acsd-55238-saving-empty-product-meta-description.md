@@ -26,14 +26,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '428'
+source-wordcount: '369'
 ht-degree: 0%
 ---
 # ACSD-55238 : enregistrement de la méta-description de produit vide
 
-Le correctif ACSD-55238 corrige le problème où une description de produit contenant du code HTML généré par un éditeur HTML est toujours affichée dans la méta-description. Ce correctif est disponible lorsque la version 1.1.42 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-55238. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
+Le correctif ACSD-55238 corrige le problème où une description de produit contenant du code HTML généré par un éditeur HTML est toujours affichée dans la méta-description. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.42 est installée. L’ID du correctif est ACSD-55238. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -45,20 +46,18 @@ Le correctif ACSD-55238 corrige le problème où une description de produit cont
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.6-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Une description de produit contenant du code HTML généré par [!DNL Page Builder] ou un autre éditeur HTML est toujours affichée dans la méta-description. Il n’est pas possible de la définir sur vide.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Content]** > **[!UICONTROL Block]** et créez un bloc avec n’importe quel contenu.
 1. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Catalog]** > **[!UICONTROL Product]** et créez un produit. Définissez la méta-description sur vide.
 1. Ajoutez le bloc créé ci-dessus à l’aide de *[!DNL Page Builder]* dans l’onglet *[!UICONTROL Content]* et enregistrez le produit.
-1. Ouvrez le produit sur le storefront et vérifiez son `meta name = "description"` d’élément de document.
+1. Ouvrez le produit sur le storefront et vérifiez son élément doc `meta name = "description"`.
 
 <u>Résultats attendus</u> :
 
@@ -72,15 +71,15 @@ Lorsqu’un produit comporte un bloc dans sa description, il est utilisé pour l
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

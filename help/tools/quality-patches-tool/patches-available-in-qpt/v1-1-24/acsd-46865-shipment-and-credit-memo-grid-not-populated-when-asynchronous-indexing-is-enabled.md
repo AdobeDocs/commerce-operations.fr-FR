@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-46865 : [!UICONTROL shipment] et [!UICONTROL credit memo] non renseignés lorsque [!UICONTROL asynchronous indexing] est activé'
-description: Appliquez le correctif ACSD-46865 pour résoudre le problème d’Adobe Commerce où les grilles [!UICONTROL shipment] et [!UICONTROL credit memo] ne sont pas renseignées lorsque [!UICONTROL asynchronous indexing] est activé.
+description: Appliquez le correctif ACSD-46865 pour résoudre le problème d’Adobe Commerce en raison duquel les grilles [!UICONTROL shipment] et [!UICONTROL credit memo] ne sont pas renseignées lorsque [!UICONTROL asynchronous indexing] est activé.
 feature: Cache, Orders, Returns, Shipping/Delivery
 role: Admin
 exl-id: 6f84f5b6-6c34-476c-aae5-9a8ba306f8e4
@@ -26,14 +26,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '392'
+source-wordcount: '333'
 ht-degree: 0%
 ---
 # ACSD-46865 : [!UICONTROL shipment] et [!UICONTROL credit memo] non renseignés lorsque [!UICONTROL asynchronous indexing] est activé
 
-Le correctif ACSD-46865 corrige le problème où les grilles [!UICONTROL shipment] et [!UICONTROL credit memo] ne sont pas renseignées lorsque [!UICONTROL asynchronous indexing] est activé. Ce correctif est disponible lorsque la version 1.1.24 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-46865. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif ACSD-46865 corrige le problème où les grilles [!UICONTROL shipment] et [!UICONTROL credit memo] ne sont pas renseignées lorsque [!UICONTROL asynchronous indexing] est activé. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 est installée. L’ID du correctif est ACSD-46865. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -45,28 +46,26 @@ Le correctif ACSD-46865 corrige le problème où les grilles [!UICONTROL shipmen
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.5-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les grilles [!UICONTROL Shipment] et [!UICONTROL credit memo] ne sont pas renseignées lorsque [!UICONTROL asynchronous indexing] est activé.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Dans [!DNL Commerce] Admin, accédez à **[!UICONTROL Set Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL Developer]** > **[!UICONTROL Grid Settings]** > **[!UICONTROL Asynchronous indexing Enable]** = *YES*.
+1. Dans l’administration [!DNL Commerce], accédez à **[!UICONTROL Set Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Advanced]** > **[!UICONTROL Developer]** > **[!UICONTROL Grid Settings]** > **[!UICONTROL Asynchronous indexing Enable]** = *OUI*.
 2. Accédez à nouveau à **[!UICONTROL Set Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Sales]** > **[!UICONTROL Sales]** > **[!UICONTROL Orders]** > **[!UICONTROL Invoices]** > **[!UICONTROL Shipments]** > **[!UICONTROL Credit Memos Archiving]** > **[!UICONTROL Enable Archiving]** = *[!UICONTROL YES]*.
 3. Nettoyez le cache de configuration.
 4. Passer une nouvelle commande d&#39;invité pour un produit simple.
 5. Exécutez cron.
-6. Ouvrez la commande dans l&#39;administrateur [!UICONTROL Commerce] en accédant à **[!UICONTROL Sales]** > **[!UICONTROL Orders]** et générez une facture et un avoir.
+6. Ouvrez la commande dans l’administrateur [!UICONTROL Commerce] en accédant à **[!UICONTROL Sales]** > **[!UICONTROL Orders]** et générez une facture et un avoir.
 7. Déplacez la commande vers [!UICONTROL Archive].
 8. Créez une autre commande pour un produit simple.
 9. Exécutez cron.
 10. Accédez à la nouvelle commande et générez une nouvelle livraison, une facture et un avoir.
 11. Exécutez cron.
-12. Vérifiez les grilles [!UICONTROL shipments], [!UICONTROL invoices] et [!UICONTROL credit memo] dans l’administration.
+12. Vérifiez les grilles [!UICONTROL shipments], [!UICONTROL invoices] et [!UICONTROL credit memo] dans l’administrateur.
 
 <u>Résultats attendus</u> :
 
@@ -80,15 +79,15 @@ Les nouveaux [!UICONTROL shipment], [!UICONTROL invoice] et [!UICONTROL credit m
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

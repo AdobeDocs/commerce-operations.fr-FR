@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-50234 : nom de client incorrect dans l’e-mail de confirmation pour les commandes passées à l’aide de [!DNL PayPal]'
-description: Appliquez le correctif ACSD-50234 pour résoudre le problème d’Adobe Commerce où le nom du client s’affiche incorrectement dans l’e-mail de confirmation pour les commandes passées à l’aide de [!DNL PayPal].
+description: Appliquez le correctif ACSD-50234 pour résoudre le problème Adobe Commerce où le nom du client s'affiche incorrectement dans l'e-mail de confirmation pour les commandes passées à l'aide de [!DNL PayPal].
 feature: Admin Workspace, Communications, Orders, Payments
 role: Admin
 exl-id: 9a8a7cef-0166-4b4b-96a0-87fd4f1a0ef3
@@ -26,14 +26,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '321'
 ht-degree: 0%
 ---
 # ACSD-50234 : nom de client incorrect dans l’e-mail de confirmation pour les commandes passées à l’aide de [!DNL PayPal]
 
-Le correctif ACSD-50234 corrige le problème d’affichage incorrect du nom du client dans l’e-mail de confirmation pour les commandes passées à l’aide de [!DNL PayPal]. Ce correctif est disponible lorsque la version 1.1.29 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-50234. Notez que le problème a été résolu dans Adobe Commerce 2.4.5.
+Le correctif ACSD-50234 corrige le problème d&#39;affichage incorrect du nom du client dans l&#39;email de confirmation des commandes passées à l&#39;aide de [!DNL PayPal]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.29 est installée. L’ID du correctif est ACSD-50234. Notez que le problème a été résolu dans Adobe Commerce 2.4.5.
 
 ## Produits et versions concernés
 
@@ -45,20 +46,18 @@ Le correctif ACSD-50234 corrige le problème d’affichage incorrect du nom du c
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.3.7 - 2.4.4-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-L’e-mail de confirmation pour les commandes passées à l’aide de [!DNL PayPal] indique un nom de client incorrect.
+L&#39;e-mail de confirmation pour les commandes passées à l&#39;aide de [!DNL PayPal] affiche un nom de client incorrect.
 
-<u>Procédure à suivre</u>
+<u>Étapes à suivre</u>
 
-1. Activez **[!UICONTROL PayPal Express Checkout]**.
+1. Activer **[!UICONTROL PayPal Express Checkout]**.
 1. Accédez au serveur frontal en tant qu’invité.
 1. Ajoutez des produits au panier.
-1. Effectuez le paiement en utilisant **[!UICONTROL PayPal Express Checkout]** comme mode de paiement.
+1. Passage en caisse avec **[!UICONTROL PayPal Express Checkout]** comme mode de paiement.
 1. Vérifiez l’e-mail de confirmation de commande.
 
 <u>Résultats attendus</u>
@@ -67,21 +66,21 @@ L&#39;e-mail de confirmation de commande, l&#39;e-mail de facturation et tous le
 
 <u>Résultats réels</u>
 
-L’e-mail de confirmation de commande, l’e-mail de facture et tous les e-mails liés à l’expédition sont adressés à *Invité*.
+L&#39;e-mail de confirmation de commande, l&#39;e-mail de facture et tous les e-mails relatifs à l&#39;expédition sont adressés à *Invité*.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

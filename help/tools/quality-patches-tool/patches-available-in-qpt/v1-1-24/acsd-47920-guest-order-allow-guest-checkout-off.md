@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-47920 : un utilisateur invité peut passer des commandes via l’API REST même lorsque l’[!UICONTROL Allow Guest Checkout] est désactivée'
-description: Appliquez le correctif ACSD-47920 pour résoudre le problème d’Adobe Commerce où les commandes peuvent être passées via l’API REST en tant qu’utilisateur invité, même lorsque l’[!UICONTROL Allow Guest Checkout] est désactivé.
+title: 'ACSD-47920 : un utilisateur invité peut passer des commandes via l’API REST même lorsque [!UICONTROL Allow Guest Checkout] est désactivé'
+description: Appliquez le correctif ACSD-47920 pour résoudre le problème d’Adobe Commerce en raison duquel les commandes peuvent être passées via l’API REST en tant qu’utilisateur invité, même si l’option [!UICONTROL Allow Guest Checkout] est désactivée.
 feature: REST, Checkout, Orders
 role: Admin
 exl-id: 27c74803-a3f3-46bc-9eb8-8e2c72c30cd9
@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '396'
+source-wordcount: '337'
 ht-degree: 0%
 ---
-# ACSD-47920 : un utilisateur invité peut passer des commandes via l’API REST même lorsque l’**[!UICONTROL Allow Guest Checkout]** est désactivée
+# ACSD-47920 : un utilisateur invité peut passer des commandes via l’API REST même lorsque **[!UICONTROL Allow Guest Checkout]** est désactivé
 
-Le correctif ACSD-47920 corrige le problème où les commandes peuvent être passées via l’API REST en tant qu’utilisateur invité, même lorsque le **[!UICONTROL Allow Guest Checkout]** est désactivé. Ce correctif est disponible lorsque la version 1.1.24 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-47920. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif ACSD-47920 corrige le problème où les commandes peuvent être passées via l’API REST en tant qu’utilisateur invité, même lorsque l’option **[!UICONTROL Allow Guest Checkout]** est désactivée. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.24 est installée. L’ID du correctif est ACSD-47920. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -43,22 +44,20 @@ Le correctif ACSD-47920 corrige le problème où les commandes peuvent être pas
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Des commandes peuvent être passées via l’API Rest en tant qu’utilisateur invité, même si l’**[!UICONTROL Allow Guest Checkout]** est désactivé.
+Des commandes peuvent être passées via l’API Rest en tant qu’utilisateur invité, même si l’option **[!UICONTROL Allow Guest Checkout]** est désactivée.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Accédez à Adobe Commerce Admin > **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Sales]** > **[!UICONTROL Sales]** > **[!UICONTROL Checkout]** > **[!UICONTROL Checkout Options]** > et définissez la **[!UICONTROL Allow Guest Checkout]** sur _Non_.
+1. Accédez à Adobe Commerce Admin > **[!UICONTROL Stores]** > **[!UICONTROL Settings]** > **[!UICONTROL Configuration]** > **[!UICONTROL Sales]** > **[!UICONTROL Sales]** > **[!UICONTROL Checkout]** > **[!UICONTROL Checkout Options]** > et définissez **[!UICONTROL Allow Guest Checkout]** sur _Non_.
 1. Utilisez l’API REST pour ajouter un produit à un panier et passer une commande.
 
 <u>Résultats attendus</u> :
 
-L’API de passage en caisse des invités renvoie un *[!UICONTROL Sorry, guest checkout is not available]* d’erreur si **[!UICONTROL Allow Guest Checkout]** est définie sur _Non_.
+L’API de passage en caisse des invités renvoie une erreur *[!UICONTROL Sorry, guest checkout is not available]* si **[!UICONTROL Allow Guest Checkout]** est défini sur _Non_.
 
 <u>Résultats réels</u> :
 
@@ -68,15 +67,15 @@ L’API de passage en caisse des invités permet de passer une commande même si
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

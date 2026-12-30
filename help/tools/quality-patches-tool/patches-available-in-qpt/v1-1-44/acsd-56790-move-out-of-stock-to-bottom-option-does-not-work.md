@@ -1,5 +1,5 @@
 ---
-title: 'ACSD-56790 : l’option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]'
+title: 'ACSD-56790 : l''option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]'
 description: Appliquez le correctif ACSD-56790 pour résoudre le problème d’Adobe Commerce en raison duquel l’option Déplacer le stock vers le bas ne fonctionne pas lors du tri des produits dans le marchandiseur visuel.
 feature: Products, Categories
 role: Admin, Developer
@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '495'
+source-wordcount: '436'
 ht-degree: 0%
 ---
-# ACSD-56790 : **[!UICONTROL move out of stock to bottom]** option ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]
+# ACSD-56790 : l’option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors du tri des produits dans [!DNL Visual Merchandiser]
 
-Le correctif ACSD-56790 corrige le problème en raison duquel l’option Déplacer le stock vers le bas ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]. Ce correctif est disponible lorsque la version 1.1.44 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-56790. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
+Le correctif ACSD-56790 corrige le problème en raison duquel l’option Déplacer les stocks vers le bas ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.44 est installée. L’ID du correctif est ACSD-56790. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -43,23 +44,21 @@ Le correctif ACSD-56790 corrige le problème en raison duquel l’option Déplac
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-L’option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]
+L&#39;option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors du tri des produits dans le [!DNL Visual Merchandiser]
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Installez Adobe Commerce.
 1. Accédez à **[!UICONTROL Admin]** > **[!UICONTROL Stores]** > **[!UICONTROL Attributes]** > **[!UICONTROL Product]** et créez les attributs suivants.
-1. Créez un nouveau site web : **non principal**.
-1. Créez un **Boutique non principale** sur ce nouveau site Web.
+1. Créez un nouveau site web : **Non principal**.
+1. Créez une **Boutique non principale** sur ce nouveau site Web.
 1. Créez deux magasins :
 
-   * Tout d’abord dans la **Boutique du site web principal**.
+   * Première dans la **Boutique du site web principal**.
    * Deuxième dans le **Magasin non principal**.
 
 1. Créez deux sources :
@@ -77,13 +76,13 @@ L’option **[!UICONTROL move out of stock to bottom]** ne fonctionne pas lors d
    * ProduitA1 - Qté *10* en lettres, Qté *10* en chiffres.
 
 1. Accédez à **[!UICONTROL Catalog]** > **[!UICONTROL Categories]** et sélectionnez **[!UICONTROL Default category]**.
-1. Remplacez la portée par **First**.
+1. Modifiez l’étendue en **First**.
 1. Développez les Produits dans la section Catégorie .
-1. Sélectionnez l’ordre de tri : **[!UICONTROL move out of stock to bottom]**
+1. Choisissez l&#39;ordre de tri comme suit : **[!UICONTROL move out of stock to bottom]**
 
 <u>Résultats attendus</u> :
 
-La liste des produits avec les produits **en rupture de stock** est déplacée vers le bas.
+La liste des produits avec les **produits en rupture de stock** est déplacée en bas.
 
 <u>Résultats réels</u> :
 
@@ -93,15 +92,15 @@ Le chargement des produits échoue. Une page redirige vers le tableau de bord d�
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

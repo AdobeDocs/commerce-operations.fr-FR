@@ -1,6 +1,6 @@
 ---
 title: 'ACSD-49973 : amélioration des performances de récupération des produits groupés via [!DNL GraphQL]'
-description: Appliquez le correctif ACSD-49973 pour résoudre le problème d’Adobe Commerce en raison duquel les performances se dégradent lors de la récupération des produits groupés via [!DNL GraphQL].
+description: Appliquez le correctif ACSD-49973 pour résoudre le problème Adobe Commerce en raison duquel les performances se dégradent lors de la récupération des produits groupés via [!DNL GraphQL].
 feature: GraphQL, Products
 role: Admin
 exl-id: d4817522-65dd-4ac8-8759-8518818684ed
@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '361'
+source-wordcount: '302'
 ht-degree: 0%
 ---
 # ACSD-49973 : amélioration des performances de récupération des produits groupés via [!DNL GraphQL]
 
-Le correctif ACSD-49973 améliore les performances de récupération des produits groupés via [!DNL GraphQL]. Ce correctif est disponible lorsque la version 1.1.30 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-49973. Notez que le problème a été résolu dans Adobe Commerce 2.4.7.
+Le correctif ACSD-49973 améliore les performances de récupération des produits groupés via [!DNL GraphQL]. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.30 est installée. L’ID du correctif est ACSD-49973. Notez que le problème a été résolu dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -41,21 +42,19 @@ Le correctif ACSD-49973 améliore les performances de récupération des produit
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.4-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les performances se dégradent lors de la récupération de produits groupés via [!DNL GraphQL].
+Une dégradation des performances se produit lors de la récupération des produits groupés via [!DNL GraphQL].
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
-Créez 2 000 produits groupés à l’aide de la boîte à outils [&#x200B; Performance](https://experienceleague.adobe.com/docs/commerce-operations/configuration-guide/cli/generate-data.html?lang=fr).
+Créez 2 000 produits groupés à l’aide de la [boîte à outils Performance](https://experienceleague.adobe.com/docs/commerce-operations/configuration-guide/cli/generate-data.html).
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Activez l’enregistreur de requêtes [!DNL DB] :
+1. Activez l&#39;enregistreur de requêtes [!DNL DB] :
 
    ```shell
    bin/magento dev:query-log:enable
@@ -79,27 +78,27 @@ Créez 2 000 produits groupés à l’aide de la boîte à outils [&#x200B; Perf
    }
    ```
 
-1. Recherchez `var/log/db.log` requêtes dans la table `catalog_product_bundle_selection`.
+1. Vérifiez `var/log/db.log` pour les requêtes à la table `catalog_product_bundle_selection`.
 
 <u>Résultats attendus</u> :
 
-Les requêtes de la table `catalog_product_bundle_selection` ne doivent pas être présentes dans le `var/log/db.log`.
+Les requêtes à la table `catalog_product_bundle_selection` ne doivent pas être présentes dans le `var/log/db.log`.
 
 <u>Résultats réels</u> :
 
-2 000 requêtes sont déclenchées en même temps pour `catalog_product_bundle_selection` table, ce qui entraîne une dégradation des performances.
+2 000 requêtes vers la table `catalog_product_bundle_selection` sont déclenchées en même temps, ce qui entraîne une dégradation des performances.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool]
-* Adobe Commerce sur les infrastructures cloud : [&#x200B; Mises à niveau et correctifs > Appliquer des correctifs &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool]
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool]
-* [Recommandations relatives à la modification des tables de base de données](/help/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.md#why-adobe-recommends-avoiding-modifications) dans le manuel Commerce Implementation Playbook
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool]
+* [Bonnes pratiques relatives à la modification des tables de base de données](/help/implementation-playbook/best-practices/development/modifying-core-and-third-party-tables.md#why-adobe-recommends-avoiding-modifications) dans le manuel Commerce Implementation Playbook
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

@@ -12,14 +12,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '362'
+source-wordcount: '305'
 ht-degree: 0%
 ---
 # [!DNL ACSD-47280] : la désactivation du catalogue partagé donne des résultats de recherche de produit incorrects
 
-Le correctif [!DNL ACSD-47280] corrige l’affichage des résultats de recherche corrects lorsque la fonction [!DNL shared catalog] est désactivée. Ce correctif est disponible lorsque la version 1.1.22 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. La [!DNL patch ID] est [!DNL ACSD-47280]. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif [!DNL ACSD-47280] corrige l’affichage des résultats de recherche corrects lorsque la fonctionnalité [!DNL shared catalog] est désactivée. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.22 est installée. Le [!DNL patch ID] est [!DNL ACSD-47280]. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -29,19 +30,17 @@ Le correctif [!DNL ACSD-47280] corrige l’affichage des résultats de recherche
 **Compatible avec les versions d’Adobe Commerce :**
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez le [!DNL patch ID] comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 La désactivation de [!DNL shared catalog] donne des résultats de recherche de produit incorrects.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
-* Modules [!DNL B2B] installés
+* [!DNL B2B] modules installés
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez un second site web.
 1. Attribuez un produit au deuxième site web.
@@ -63,9 +62,9 @@ La désactivation de [!DNL shared catalog] donne des résultats de recherche de 
    }
    ```
 
-1. Activez **[!UICONTROL Shared Catalog]** sur les [!DNL scope] par défaut.
-1. La demande de [!DNL GraphQL] n’affiche plus aucun produit pour le deuxième site web, ce qui est le résultat correct.
-1. Accédez à la [!DNL scope] du deuxième site web et désactivez-**[!UICONTROL Company]**.
+1. Activer **[!UICONTROL Shared Catalog]** sur la valeur [!DNL scope] par défaut.
+1. La requête [!DNL GraphQL] n’affiche plus aucun produit pour le deuxième site web, ce qui est le résultat correct.
+1. Accédez au [!DNL scope] du deuxième site web et désactivez **[!UICONTROL Company]**.
 
 <u>Résultats attendus</u> :
 
@@ -79,15 +78,15 @@ La requête [!DNL GraphQL] n’affiche aucun produit pour le deuxième site web.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

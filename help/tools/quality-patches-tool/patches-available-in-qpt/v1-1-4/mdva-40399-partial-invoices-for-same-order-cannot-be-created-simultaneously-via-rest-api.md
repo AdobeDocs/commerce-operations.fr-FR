@@ -1,6 +1,6 @@
 ---
 title: 'MDVA-40399 : impossible de créer simultanément des factures partielles pour une même commande via l''API'
-description: Le correctif MDVA-40399 corrige le problème en raison duquel les factures partielles d’une même commande ne peuvent pas être créées simultanément via l’API REST. Ce correctif est disponible lorsque l’outil [Outil de correctifs de la qualité (QPT)](https://experienceleague.adobe.com/fr/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4 est installé. L’ID du correctif est MDVA-40399. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
+description: Le correctif MDVA-40399 corrige le problème en raison duquel les factures partielles d’une même commande ne peuvent pas être créées simultanément via l’API REST. Ce correctif est disponible lorsque l’outil [Outil de correctifs de la qualité (QPT)](https://experienceleague.adobe.com/en/docs/commerce-operations/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches) 1.1.4 est installé. L’ID du correctif est MDVA-40399. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
 feature: REST, Invoices, Orders
 role: Admin
 exl-id: aa400a15-57b9-4f80-a49f-f4680b7e4705
@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '471'
+source-wordcount: '416'
 ht-degree: 0%
 ---
 # MDVA-40399 : impossible de créer simultanément des factures partielles pour une même commande via l&#39;API
 
-Le correctif MDVA-40399 corrige le problème en raison duquel les factures partielles d’une même commande ne peuvent pas être créées simultanément via l’API REST. Ce correctif est disponible lorsque l’[outil de correctifs de qualité (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.4 est installé. L’ID du correctif est MDVA-40399. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
+Le correctif MDVA-40399 corrige le problème en raison duquel les factures partielles d’une même commande ne peuvent pas être créées simultanément via l’API REST. Ce correctif est disponible lorsque l&#39;outil [Quality Patches Tool (QPT)](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.4 est installé. L’ID du correctif est MDVA-40399. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.4.
 
 ## Produits et versions concernés
 
@@ -43,19 +44,17 @@ Adobe Commerce (toutes les méthodes de déploiement) 2.4.2-p1
 
 Adobe Commerce (toutes les méthodes de déploiement) 2.4.2 - 2.4.3-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de l’outil de correctifs de qualité. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les factures partielles pour les mêmes commandes ne peuvent pas être créées simultanément à l&#39;aide de l&#39;API REST.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
 Produit configurable avec au moins deux variations.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Ajoutez les deux variantes du produit configurable au panier.
 1. Passez la commande.
@@ -64,27 +63,27 @@ Produit configurable avec au moins deux variations.
 <u>Résultats attendus</u> :
 
 * Les deux factures doivent être créées.
-* `qty_invoiced` doit être mis à jour pour les deux factures du tableau `sales_order_item`.
+* `qty_invoiced` doit être mis à jour pour les deux factures dans la table `sales_order_item`.
 * Les deux produits doivent avoir une quantité facturée.
 
 <u>Résultats réels</u> :
 
 * Les deux factures ont été créées.
-* `qty_invoiced` n&#39;est pas mis à jour par rapport à l&#39;une des factures de la table `sales_order_item`.
+* `qty_invoiced` n&#39;est pas mis à jour sur l&#39;une des factures de la table `sales_order_item`.
 * Dans la page **Vue des commandes** de l&#39;administrateur, la quantité des factures n&#39;est affichée que pour un seul produit.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
 Pour en savoir plus sur l’outil de correctifs de la qualité, voir :
 
-* Publication de l’outil [Correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) un nouvel outil permettant d’appliquer des correctifs de qualité en libre-service dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce à l’aide de l’outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!DNL Quality Patches Tool].
+* Publication de l’outil de correctifs de qualité [Un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant l&#39;outil de correctifs de qualité](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!DNL Quality Patches Tool].
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à la section [Correctifs disponibles dans QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr).
+Pour plus d&#39;informations sur les autres correctifs disponibles dans QPT, reportez-vous à la section [Correctifs disponibles dans QPT](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html).

@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '380'
+source-wordcount: '321'
 ht-degree: 0%
 ---
-# ACSD-54026 : message d’erreur incorrect pour `updateCompanyRole` requête GraphQL
+# ACSD-54026 : message d’erreur incorrect pour la requête GraphQL `updateCompanyRole`
 
-Le correctif ACSD-54026 corrige le problème en raison duquel un message d’erreur incorrect apparaît pour une requête `updateCompanyRole` GraphQL destinée à un utilisateur non autorisé. Ce correctif est disponible lorsque la version 1.1.39 de [!DNL Quality Patches Tool (QPT)] est installée. L’ID du correctif est ACSD-54026. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
+Le correctif ACSD-54026 corrige le problème en raison duquel un message d’erreur incorrect apparaît pour une requête GraphQL `updateCompanyRole` pour un utilisateur non autorisé. Ce correctif est disponible lorsque la version [!DNL Quality Patches Tool (QPT)] 1.1.39 est installée. L’ID du correctif est ACSD-54026. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -38,42 +39,40 @@ Le correctif ACSD-54026 corrige le problème en raison duquel un message d’err
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6 - 2.4.6-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Obtention d’un message d’erreur incorrect pour une requête `updateCompanyRole` GraphQL pour un utilisateur non autorisé.
+Obtention d&#39;un message d&#39;erreur incorrect pour une requête GraphQL `updateCompanyRole` pour un utilisateur non autorisé.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Activez la société B2B dans la configuration.
 1. Créez une entreprise.
-1. Envoyez une requête `updateCompanyRole` GraphQL sans transmettre de jeton porteur ou avec un jeton porteur non valide.
+1. Envoyez une requête GraphQL `updateCompanyRole` sans transmettre de jeton porteur ou avec un jeton porteur non valide.
 1. Observez le message d’erreur dans la réponse de GraphQL.
 
 <u>Résultats attendus</u> :
 
-Le message d’erreur suivant s’affiche : *Le client actuel n’est pas autorisé.*
+Le message d&#39;erreur suivant s&#39;affiche : *Le client actuel n&#39;est pas autorisé.*
 
 <u>Résultats réels</u> :
 
-Le message d’erreur suivant s’affiche : *Le client n’est pas un utilisateur de la société.*
+Le message d&#39;erreur suivant s&#39;affiche : *Le client n&#39;est pas un utilisateur de la société.*
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

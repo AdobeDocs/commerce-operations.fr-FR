@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '410'
+source-wordcount: '351'
 ht-degree: 0%
 ---
 # ACSD-65775 : valeurs `base_row_total` et `row_total` incorrectes dans les détails de commande de l’API REST pour plusieurs quantités
 
-Le correctif ACSD-65775 corrige le problème où les détails de commande de l’API REST renvoient des valeurs de `base_row_total` et de `row_total` incorrectes lorsque plusieurs quantités du même élément sont commandées. Ce correctif est disponible lorsque la version 1.1.66 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-65775. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-65775 corrige le problème où les détails de commande de l’API REST renvoient des valeurs `base_row_total` et `row_total` incorrectes lorsque plusieurs quantités du même élément sont commandées. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.66 est installée. L’ID du correctif est ACSD-65775. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -41,15 +42,13 @@ Le correctif ACSD-65775 corrige le problème où les détails de commande de l�
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.8
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les `base_row_total` et `row_total` de la réponse de l’API REST des détails de la commande affichent le prix unitaire au lieu du prix total lorsque plusieurs quantités du même article sont commandées.
+Les `base_row_total` et `row_total` dans la réponse de l’API REST des détails de la commande affichent le prix unitaire au lieu du prix total lorsque plusieurs quantités du même article sont commandées.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez deux produits simples : simple1 à 10 $ et simple2 à 15 $.
 1. Créez un compte client.
@@ -64,11 +63,11 @@ Les `base_row_total` et `row_total` de la réponse de l’API REST des détails 
    }
    ```
 
-1. Récupérez les détails de la commande à l’aide d’une requête GET à `/rest/default/V1/orders/1`.
+1. Récupérez les détails de la commande à l’aide d’une requête GET sur `/rest/default/V1/orders/1`.
 
 <u>Résultats attendus</u> :
 
-`base_row_total` et `row_total` doivent refléter le prix total calculé en multipliant la quantité par le prix de l&#39;article (par exemple, 2 × 10 EUR = 20 EUR pour simple1).
+`base_row_total` et `row_total` doivent refléter le prix total calculé en multipliant la quantité par le prix de l’article (par exemple, 2 × 10 $ = 20 $ pour simple1).
 
 <u>Résultats réels</u> :
 
@@ -78,11 +77,11 @@ Les `base_row_total` et `row_total` de la réponse de l’API REST des détails 
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

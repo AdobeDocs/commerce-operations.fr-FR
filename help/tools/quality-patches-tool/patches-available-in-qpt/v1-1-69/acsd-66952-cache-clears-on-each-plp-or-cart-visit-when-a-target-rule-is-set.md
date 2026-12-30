@@ -26,14 +26,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '387'
+source-wordcount: '328'
 ht-degree: 0%
 ---
 # ACSD-66952 : le cache s’efface à chaque visite de PLP ou de panier lorsqu’une règle cible est définie
 
-Le correctif ACSD-66952 corrige le problème où le cache est effacé à chaque visite du PLP ou du panier, ce qui entraîne une surcharge de performances lorsqu’une règle cible est définie. Ce correctif est disponible lorsque la version 1.1.69 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-66952. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACSD-66952 corrige le problème où le cache est effacé à chaque visite du PLP ou du panier, ce qui entraîne une surcharge de performances lorsqu’une règle cible est définie. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.69 est installée. L’ID du correctif est ACSD-66952. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -45,26 +46,24 @@ Le correctif ACSD-66952 corrige le problème où le cache est effacé à chaque 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.8-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Problème en raison duquel le cache est effacé à chaque visite d’un PLP ou d’un panier, ce qui entraîne une surcharge des performances lorsqu’une règle cible est définie.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Générez un petit échantillon de jeu de données.
 1. Créez des valeurs de règle cible comme ci-dessous :
    1. **[!UICONTROL Rule information]**
-      * **[!UICONTROL Rule Name]** = *Produits connexes*
+      * **[!UICONTROL Rule Name]** = *Produits Associés*
       * **[!UICONTROL Status]** = *Actif*
-      * **[!UICONTROL Apply to]** = *Produits connexes*
+      * **[!UICONTROL Apply to]** = *Produits Associés*
    1. **[!UICONTROL Products to Match]**
       * Conservez sa valeur par défaut.
    1. **[!UICONTROL Products to Display]**
-      * Si **ALL** de ces conditions est *true*, définissez **[!UICONTROL Product Category]** = *Constant Value 111111*
+      * Si **ALL** de ces conditions est *true*, définissez **[!UICONTROL Product Category]** = *Valeur constante 111111*
 1. Commencez à surveiller les journaux pour les demandes d’invalidation du cache.
 1. Rendez-vous sur la page produit.
 1. Ajoutez un produit au panier et accédez à la page du panier.
@@ -81,11 +80,11 @@ Les balises de cache sont invalidées.
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool]
-* Adobe Commerce sur les infrastructures cloud : [&#x200B; Mises à niveau et correctifs > Appliquer des correctifs &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool]
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils

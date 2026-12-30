@@ -22,14 +22,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '297'
 ht-degree: 0%
 ---
-# ACSD-61845 : une erreur se produit pour les requêtes avec en-tête *text/html* accept
+# ACSD-61845 : une erreur se produit pour les requêtes avec l’en-tête *text/html* accept
 
-Le correctif ACSD-61845 corrige le problème où une requête HTTP avec uniquement un en-tête *text/html* accept provoque une erreur 500 en raison de discordances de type de média dans la gestion des réponses. Ce correctif est disponible lorsque la version 1.1.54 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-61845. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-61845 corrige le problème où une requête HTTP avec uniquement un en-tête *text/html* accept provoque une erreur 500 en raison d’incohérences de type de média dans la gestion des réponses. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.54 est installée. L’ID du correctif est ACSD-61845. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -41,19 +42,17 @@ Le correctif ACSD-61845 corrige le problème où une requête HTTP avec uniqueme
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.7-p1 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Lors de l’envoi d’une requête HTTP avec uniquement *text/html* dans l’en-tête Accept , une erreur 500 se produit en raison d’une incohérence dans la configuration du type de média.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
 Les modules B2B sont installés et activés.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Envoyez une requête avec uniquement *text/html* dans l’en-tête accept, comme suit :
 
@@ -63,7 +62,7 @@ Les modules B2B sont installés et activés.
 
 <u>Résultats attendus</u> :
 
-La page est renvoyée avec un code d’état *200*.
+La page est renvoyée avec un code d&#39;état *200*.
 
 <u>Résultats réels</u> :
 
@@ -77,11 +76,11 @@ Magento\Framework\Webapi\Exception: Server cannot match any of the given Accept 
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-[[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+[[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

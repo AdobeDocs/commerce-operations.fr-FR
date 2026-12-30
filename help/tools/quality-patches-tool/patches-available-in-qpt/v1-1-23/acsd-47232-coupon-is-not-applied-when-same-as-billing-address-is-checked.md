@@ -1,6 +1,6 @@
 ---
-title: 'ACSD-47232 : le coupon n’est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché'
-description: Appliquez le correctif ACSD-47232 pour résoudre le problème d’Adobe Commerce en raison duquel le coupon n’est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché.
+title: 'ACSD-47232 : le coupon n''est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché'
+description: Appliquez le correctif ACSD-47232 pour résoudre le problème Adobe Commerce en raison duquel le coupon n’est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché.
 feature: Orders, Shipping/Delivery
 role: Admin
 exl-id: d8050f6e-00a9-4aa3-bb8b-1631e0e7a714
@@ -19,14 +19,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '329'
 ht-degree: 0%
 ---
-# ACSD-47232 : le coupon n’est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché
+# ACSD-47232 : le coupon n&#39;est pas appliqué lorsque [!UICONTROL Same as Billing Address] est coché
 
-Le correctif ACSD-47232 corrige le problème où le coupon n’est pas appliqué lorsque **[!UICONTROL Same as Billing Address]** est coché. Ce correctif est disponible lorsque la version 1.1.23 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-47232. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
+Le correctif ACSD-47232 corrige le problème où le coupon n’est pas appliqué lorsque **[!UICONTROL Same as Billing Address]** est coché. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.23 est installée. L’ID du correctif est ACSD-47232. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.6.
 
 ## Produits et versions concernés
 
@@ -38,22 +39,20 @@ Le correctif ACSD-47232 corrige le problème où le coupon n’est pas appliqué
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.0 - 2.4.5-p1
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Le coupon n’est pas appliqué lorsque **[!UICONTROL Same as Billing Address]** est coché.
+Le coupon n&#39;est pas appliqué lorsque **[!UICONTROL Same as Billing Address]** est coché.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Installez Adobe Commerce.
 1. Créez un produit simple avec un poids = *8*.
 1. Créez un nouveau client avec l’adresse de facturation et d’expédition par défaut.
 1. Créez une règle de prix de panier avec un coupon.
    * Dans **[!UICONTROL Conditions]** sections, ajoutez *Poids total égal ou supérieur à 5*
-1. Essayez de créer une nouvelle commande dans l’administrateur [!UICONTROL Commerce].
+1. Essayez de créer une nouvelle commande dans l&#39;administrateur [!UICONTROL Commerce].
    * Utiliser le client créé à l’instant
    * Ajouter un produit
    * Essayez d’appliquer le coupon
@@ -64,21 +63,21 @@ Le coupon est appliqué.
 
 <u>Résultats réels</u> :
 
-Vous obtenez une erreur similaire à celle-ci : *Le code du coupon de 123 n’est pas valide. Vérifiez le code et réessayez.*
+Vous obtenez une erreur similaire à celle-ci : *Le code de coupon 123 n&#39;est pas valide. Vérifiez le code et réessayez.*
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

@@ -1,6 +1,6 @@
 ---
-title: 'ACP2E-4050 : [!UICONTROL Free Shipping] non appliqué avec la commande avec expédition multiple'
-description: Appliquez le correctif ACP2E-4050 pour résoudre le problème d’Adobe Commerce où [!UICONTROL Free Shipping] n’est pas appliqué lors de la passage en caisse multi-adresses lorsque [!UICONTROL Cart Price Rules] incluez des conditions et des produits sous-sélectionnés à des prix spécifiques.
+title: 'ACP2E-4050 : [!UICONTROL Free Shipping] non appliqué avec le passage en caisse multi-expédition'
+description: Appliquez le correctif ACP2E-4050 pour résoudre le problème d’Adobe Commerce en raison duquel [!UICONTROL Free Shipping] n’est pas appliqué lors de la passage en caisse multi-adresses lorsque [!UICONTROL Cart Price Rules] inclut des conditions de sous-sélection et des produits à des prix spécifiques.
 feature: Shopping Cart, Shipping/Delivery
 role: Admin, Developer
 type: Troubleshooting
@@ -21,14 +21,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '371'
+source-wordcount: '312'
 ht-degree: 0%
 ---
-# ACP2E-4050 : **[!UICONTROL Free Shipping]** non appliqué avec la commande avec expédition multiple
+# ACP2E-4050 : **[!UICONTROL Free Shipping]** non appliqué avec le passage en caisse multi-expédition
 
-Le correctif ACP2E-4050 corrige le problème où **[!UICONTROL Free Shipping]** n’est pas appliqué lors d’une commande avec expédition multiple lorsque **[!UICONTROL Cart Price Rules]** incluez des conditions de sous-sélection et des produits à des prix spécifiques. Ce correctif est disponible lorsque la version 1.1.69 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACP2E-4050. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
+Le correctif ACP2E-4050 corrige le problème où **[!UICONTROL Free Shipping]** n’est pas appliqué lors d’une commande avec expédition multiple lorsque **[!UICONTROL Cart Price Rules]** inclut des conditions de sous-sélection et des produits à des prix spécifiques. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.69 est installée. L’ID du correctif est ACP2E-4050. Notez que ce problème doit être résolu dans Adobe Commerce 2.4.9.
 
 ## Produits et versions concernés
 
@@ -40,19 +41,17 @@ Le correctif ACP2E-4050 corrige le problème où **[!UICONTROL Free Shipping]** 
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.5 - 2.4.7-p6
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-**[!UICONTROL Free Shipping]** n’est pas appliqué lors d’un passage en caisse avec expédition multiple lorsque **[!UICONTROL Cart Price Rules]** incluez des conditions de sous-sélection et des produits à des prix spécifiques.
+**[!UICONTROL Free Shipping]** n’est pas appliqué lors d’une commande avec expédition multiple lorsque **[!UICONTROL Cart Price Rules]** incluent des conditions de sous-sélection et des produits à des prix spécifiques.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Créez un compte client avec deux adresses.
 1. Activez **[!UICONTROL Free Shipping]** et définissez **[!UICONTROL Minimum Order Amount]** sur *999999*.
-1. Accédez à [!UICONTROL Admin] > [!UICONTROL Marketing] > [!UICONTROL Cart Price Rules], puis créez une règle de prix de panier avec les conditions suivantes :
+1. Accédez à [!UICONTROL Admin] > [!UICONTROL Marketing] > [!UICONTROL Cart Price Rules] et créez une règle de prix de panier avec les conditions suivantes :
 
 ```text
 If ALL of these conditions are TRUE:
@@ -69,26 +68,26 @@ If ALL of these conditions are TRUE:
    * Sprite Yoga Companion Kit.
 1. Ouvrez le panier et vérifiez que l’option **[!UICONTROL Free Shipping]** est disponible.
 1. Cliquez sur **[!UICONTROL Check Out with Multiple Addresses]**.
-1. Sélectionnez une autre adresse de livraison pour le produit simple.
+1. Select : adresse de livraison différente pour le produit simple.
 1. Cliquez sur **[!UICONTROL Go to Shipping Information]**.
 
 <u>Résultats attendus</u> :
 
-**[!UICONTROL Free Shipping]** s’applique aux expéditions de produits configurables et groupées.
+**[!UICONTROL Free Shipping]** s&#39;applique aux expéditions de produits configurables et groupées.
 
 <u>Résultats réels</u> :
 
-**[!UICONTROL Free Shipping]** n’est pas disponible.
+**[!UICONTROL Free Shipping]** n&#39;est pas disponible.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.

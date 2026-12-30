@@ -1,5 +1,5 @@
 ---
-title: 'ACSD-54989 : l’administrateur de la société ne peut pas commander lorsque [!UICONTROL Enable Purchase Orders] avez la valeur Oui et [!UICONTROL Purchase Order] la valeur Non'
+title: 'ACSD-54989 : l’administrateur de l’entreprise ne peut pas commander lorsque [!UICONTROL Enable Purchase Orders] est défini sur Oui et [!UICONTROL Purchase Order] sur Non'
 description: Appliquez le correctif ACSD-54989 pour résoudre le problème d’Adobe Commerce en raison duquel l’administrateur de la société ne peut pas passer de commandes si [!UICONTROL Enable Purchase Orders] est défini sur Oui et [!UICONTROL Purchase Order] sur Non.
 feature: Orders, Companies, Purchase Orders
 role: Admin, Developer
@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '413'
+source-wordcount: '354'
 ht-degree: 0%
 ---
-# ACSD-54989 : l’administrateur de la société ne peut pas commander lorsque *[!UICONTROL Enable Purchase Orders]* avez la valeur *Oui* et *[!UICONTROL Purchase Order]* la valeur *Non*
+# ACSD-54989 : l’administrateur de la société ne peut pas commander lorsque *[!UICONTROL Enable Purchase Orders]* est défini sur *Oui* et *[!UICONTROL Purchase Order]* sur *Non*
 
-Le correctif ACSD-54989 corrige le problème où les commandes ne peuvent pas être passées si **[!UICONTROL Enable Purchase Orders]** avez la valeur *Oui* et **[!UICONTROL Purchase Order]** la valeur *Non*. Ce correctif est disponible lorsque la version 1.1.40 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-54989. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
+Le correctif ACSD-54989 corrige le problème où les commandes ne peuvent pas être passées si **[!UICONTROL Enable Purchase Orders]** est défini sur *Oui* et **[!UICONTROL Purchase Order]** sur *Non*. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.40 est installée. L’ID du correctif est ACSD-54989. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -43,21 +44,19 @@ Le correctif ACSD-54989 corrige le problème où les commandes ne peuvent pas ê
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4-p5 - 2.4.6-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Les administrateurs de la société ne peuvent pas passer de commandes lorsque **[!UICONTROL Enable Purchase Orders]** est défini sur *Oui* et **Bon de commande** sur *Non*.
+Les administrateurs de la société ne peuvent pas passer de commandes lorsque **[!UICONTROL Enable Purchase Orders]** est défini sur *Oui* et **Bon de commande** défini sur *Non*.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
-Installez les modules [!DNL B2B].
+Installez [!DNL B2B] modules.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Activez la société et laissez ** > **[!UICONTROL Purchase Order**] = *Non*.[!UICONTROL **Order Approval Configuration]
+1. Activez l’entreprise et quittez [!UICONTROL **Order Approval Configuration]** > **[!UICONTROL Purchase Order**] = *Non*.
 1. Créez un produit simple au prix de 100.
 1. Créez une nouvelle entreprise via l’Administration.
 1. Définissez [!UICONTROL **Activer les commandes fournisseur**] sur *Oui*.
@@ -71,21 +70,21 @@ Vous pouvez passer une commande avec succès.
 
 <u>Résultats réels</u> :
 
-La page **[!UICONTROL My Account]** s’ouvre et la commande n’est pas passée.
+La page **[!UICONTROL My Account]** s&#39;ouvre et la commande n&#39;est pas passée.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

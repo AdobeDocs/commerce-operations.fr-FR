@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '396'
+source-wordcount: '337'
 ht-degree: 1%
 ---
-# ACSD-67039 : les enregistrements client n&#39;ont pas été enregistrés en raison de `rp_token` validation des attributs système
+# ACSD-67039 : les enregistrements du client n&#39;ont pas été enregistrés en raison de la validation des attributs du système `rp_token`
 
-Le correctif ACSD-67039 corrige le problème où les enregistrements des clients n’étaient pas enregistrés en raison de la validation de l’attribut système `rp_token` et la validation des diacritiques n’était appliquée qu’à l’e-mail du client résultant. Ce correctif est disponible lorsque la version 1.1.68 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-67039. Ce problème a été résolu dans Adobe Commerce 2.4.7.
+Le correctif ACSD-67039 corrige le problème où les enregistrements des clients n’étaient pas enregistrés en raison de la validation de l’attribut système `rp_token` et la validation des diacritiques n’était appliquée qu’à l’e-mail du client résultant. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.68 est installée. L’ID du correctif est ACSD-67039. Ce problème a été résolu dans Adobe Commerce 2.4.7.
 
 ## Produits et versions concernés
 
@@ -43,22 +44,20 @@ Le correctif ACSD-67039 corrige le problème où les enregistrements des clients
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.6-p9 - 2.4.6-p11
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
 Les diacritiques de codage entraînent des échecs de validation sur `rp_token`, qui est exclu de la validation. Les signes diacritiques ne sont autorisés que pour les adresses e-mail, comme prévu.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
 1. Installez la version 2.4.4 d’Adobe Commerce.
 1. Créez un client.
 1. Mettez à niveau Adobe Commerce vers la version 2.4.6 à partir de la version 2.4.4 antérieure où le client était déjà créé.
-1. Définissez la clé de chiffrement sur `env.php` =
+1. Définir la clé de chiffrement sur `env.php` =
    *d337b914e91ff703b1e94ba4156aadf0*
-1. Définissez les valeurs ci-dessous dans la base de données pour tout client figurant dans le tableau `customer_entity` :
+1. Définissez les valeurs ci-dessous dans la base de données pour tout client sous la table `customer_entity` :
 *`rp_token` = *incr4869*
 *`rp_token_created_at` =* 2021-04-29 20:06:14*
 1. Dans le panneau d’administration, accédez à **[!UICONTROL Customers]** > **[!UICONTROL All Customers]**.
@@ -71,8 +70,8 @@ Les valeurs client ont été enregistrées.
 
 <u>Résultats réels</u> :
 
-L’enregistrement du client n’est pas enregistré et l’utilisateur administrateur voit le message d’erreur *Un problème est survenu lors de l’enregistrement du client.*
-Le `system.log` contient l’erreur suivante :
+L&#39;enregistrement du client n&#39;est pas enregistré et l&#39;utilisateur administrateur voit le message d&#39;erreur *Un problème est survenu lors de l&#39;enregistrement du client.*
+Le `system.log` contient l&#39;erreur suivante :
 
 ```text
 report.CRITICAL: Exception message: Notice: iconv(): Detected an incomplete multibyte character in input string in /vendor/magento/module-eav/Model/Attribute/Data/Text.php on line 190
@@ -82,11 +81,11 @@ report.CRITICAL: Exception message: Notice: iconv(): Detected an incomplete mult
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool]
-* Adobe Commerce sur les infrastructures cloud : [&#x200B; Mises à niveau et correctifs > Appliquer des correctifs &#x200B;](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool]
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils

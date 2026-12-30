@@ -1,20 +1,19 @@
 ---
-title: 'ACSD-59514 : Forms dans l’administration avec une erreur de  [!DNL Page Builder]  dans la console du navigateur'
-description: Appliquez le correctif ACSD-59514 pour résoudre le problème d’Adobe Commerce en raison duquel les formulaires dans l’administration avec l’erreur « [!DNL Page Builder] générait le rendu pendant 5 secondes sans libérer les verrous »  [!DNL Page Builder] ’affichaient pas. dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées.
+title: 'ACSD-59514 : Forms dans l’administration avec une erreur de renvoi [!DNL Page Builder] dans la console du navigateur'
+description: Appliquez le correctif ACSD-59514 pour résoudre le problème d’Adobe Commerce en raison duquel les formulaires dans l’administration avec [!DNL Page Builder] renvoient l’erreur « [!DNL Page Builder] a été générée pendant 5 secondes sans libérer les verrous ». dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées.
 feature: Page Builder
 role: Admin, Developer
 exl-id: 3d1167d2-0a75-48ac-bc31-5bbd3c4a409e
 type: Troubleshooting
-source-git-commit: 14c28ca8eec3348b2289b0fce2f30b563c7debe0
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '440'
+source-wordcount: '383'
 ht-degree: 0%
-
 ---
+# ACSD-59514 : Forms dans l’administration avec une erreur de renvoi [!DNL Page Builder] dans la console du navigateur
 
-# ACSD-59514 : Forms dans Admin avec [!DNL Page Builder] erreur de renvoi dans la console du navigateur
-
-Le correctif ACSD-59514 corrige le problème où les formulaires dans Admin avec [!DNL Page Builder] renvoie l’erreur *[!DNL Page Builder]était rendu pendant 5 secondes sans libérer les verrous.* dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées. Ce correctif est disponible lorsque la version 1.1.50 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) est installée. L’ID du correctif est ACSD-59514. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-59514 corrige le problème où les formulaires dans Admin avec [!DNL Page Builder] renvoient l’erreur *[!DNL Page Builder]pendant 5 secondes sans libérer les verrous.* dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées. Ce correctif est disponible lorsque la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.50 est installée. L’ID du correctif est ACSD-59514. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -26,22 +25,20 @@ Le correctif ACSD-59514 corrige le problème où les formulaires dans Admin avec
 
 * Adobe Commerce (toutes les méthodes de déploiement) 2.4.4 - 2.4.6-p7
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-Forms dans Admin avec [!DNL Page Builder] renvoi de l’erreur *[!DNL Page Builder]a effectué le rendu pendant 5 secondes sans libérer les verrous.* dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées.
+Forms dans Admin avec [!DNL Page Builder] renvoie l’erreur *[!DNL Page Builder]pendant 5 secondes sans libérer les verrous.* dans la console du navigateur après l’envoi du formulaire, les modifications ne peuvent pas être enregistrées.
 
-<u>Conditions préalables</u> :
+<u>Conditions Préalables</u> :
 
 Les modules Adobe Commerce [!DNL Page Builder] sont installés et activés.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Ouvrez le panneau d’administration et cliquez sur le bouton [!UICONTROL Content] .
-1. Sélectionnez le bloc et modifiez-le.
+1. Ouvrez le panneau d’administration et cliquez sur le bouton [!UICONTROL Content].
+1. Select du bloc et modification du bloc.
 1. Modifiez le contenu et cliquez sur [!UICONTROL Save].
 1. Ouvrez la console et affichez le message d’erreur.
 
@@ -52,21 +49,21 @@ Le bloc est enregistré avec succès.
 <u>Résultats réels</u> :
 
 Le chargeur ne cesse de tourner et le bloc n’est pas enregistré. L’erreur suivante s’affiche dans la console du navigateur :
-*[!DNL Page Builder]a effectué un rendu pendant 5 secondes sans libérer les verrous.*
+*[!DNL Page Builder]a effectué le rendu pendant 5 secondes sans libérer les verrous.*
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
 * [[!DNL Quality Patches Tool] sortie : un nouvel outil permettant de mettre en libre-service des correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans la base de connaissances du support.
-* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide de [!UICONTROL Quality Patches Tool].
+* [Vérifiez si un correctif est disponible pour votre problème Adobe Commerce en utilisant [!DNL Quality Patches Tool]](/help/tools/quality-patches-tool/patches-available-in-qpt/check-patch-for-magento-issue-with-magento-quality-patches.md) dans le guide [!UICONTROL Quality Patches Tool].
 
 
-Pour plus d’informations sur les autres correctifs disponibles dans QPT, reportez-vous à [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr) dans le guide de [!DNL Quality Patches Tool].
+Pour plus d’informations sur les autres correctifs disponibles dans QPT, consultez la section [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) dans le guide [!DNL Quality Patches Tool].

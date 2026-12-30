@@ -24,14 +24,15 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+last-update: 2026-12-21
+source-git-commit: f1c5eb01c4df7a2071437d4418c14404955de53f
 workflow-type: tm+mt
-source-wordcount: '372'
+source-wordcount: '313'
 ht-degree: 0%
 ---
 # ACSD-62965 : corrige le message `LocalizedException` manquant dans la réponse d’emplacement de commande GraphQL
 
-Le correctif ACSD-62965 corrige le problème où le message `LocalizedException` n’était pas inclus dans la réponse GraphQL lors du placement de la commande. Ce correctif est disponible avec la version 1.1.57 de [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md). L’ID du correctif est ACSD-62965. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
+Le correctif ACSD-62965 corrige le problème en raison duquel le message `LocalizedException` n’était pas inclus dans la réponse GraphQL lors du placement de la commande. Ce correctif est disponible avec la version [[!DNL Quality Patches Tool (QPT)]](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) 1.1.57. L’ID du correctif est ACSD-62965. Notez que le problème est planifié pour être corrigé dans Adobe Commerce 2.4.8.
 
 ## Produits et versions concernés
 
@@ -43,17 +44,15 @@ Adobe Commerce (toutes les méthodes de déploiement) 2.4.7
 
 Adobe Commerce (toutes les méthodes de déploiement) 2.4.7 - 2.4.7-p3
 
->[!NOTE]
->
->Le correctif peut s’appliquer à d’autres versions avec de nouvelles versions de [!DNL Quality Patches Tool]. Pour vérifier si le correctif est compatible avec votre version d’Adobe Commerce, mettez à jour le package `magento/quality-patches` vers la dernière version et vérifiez la compatibilité sur la page [[!DNL Quality Patches Tool] : Rechercher des correctifs](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=fr). Utilisez l’ID du correctif comme mot-clé de recherche pour localiser le correctif.
+{{$include /help/_includes/quality-patches-tool/applicability-note.md}}
 
 ## Problème
 
-La réponse GraphQL pour l’emplacement de commande n’inclut pas de message `LocalizedException`, ce qui entraîne l’insuffisance des détails d’erreur pour le débogage.
+La réponse GraphQL pour l&#39;emplacement des commandes n&#39;inclut pas de message `LocalizedException`, ce qui entraîne des détails d&#39;erreur insuffisants pour le débogage.
 
-<u>Procédure à suivre </u> :
+<u>Procédure à suivre</u> :
 
-1. Installez une instance de **[!DNL Adobe Commerce]** propre.
+1. Installez une instance **[!DNL Adobe Commerce]** propre.
 1. Ajoutez un produit au panier et passez à l’étape de placement de la commande.
 1. Ajoutez un `LocalizedException` à `Magento\Framework\Exception\LocalizedException` dans `app/code/Magento/QuoteGraphQl/Model/Resolver/PlaceOrder.php`.
 1. Insérez l&#39;exception après la ligne suivante :
@@ -96,21 +95,21 @@ La réponse GraphQL pour l’emplacement de commande n’inclut pas de message `
 
 <u>Résultats attendus</u> :
 
-Si une `LocalizedException` se produit, le message d’exception doit être inclus dans la réponse GraphQL d’emplacement de commande pour une meilleure gestion des erreurs.
+Si un `LocalizedException` se produit, le message d&#39;exception doit être inclus dans la réponse GraphQL d&#39;emplacement de commande pour une meilleure gestion des erreurs.
 
 <u>Résultats réels</u> :
 
-Si une `LocalizedException` se produit, le message d&#39;exception n&#39;est pas inclus dans la réponse GraphQL de placement de commande.
+Si un `LocalizedException` se produit, le message d&#39;exception n&#39;est pas inclus dans la réponse GraphQL de placement de commande.
 
 ## Application du correctif
 
 Pour appliquer des correctifs individuels, utilisez les liens suivants en fonction de votre méthode de déploiement :
 
-* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation](/help/tools/quality-patches-tool/usage.md) dans le guide de [!DNL Quality Patches Tool].
-* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/fr/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
+* Adobe Commerce ou Magento Open Source On-premise : [[!DNL Quality Patches Tool] > Utilisation ](/help/tools/quality-patches-tool/usage.md) dans le guide [!DNL Quality Patches Tool].
+* Adobe Commerce sur les infrastructures cloud : [Mises à niveau et correctifs > Appliquer des correctifs](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) dans le guide Commerce sur les infrastructures cloud .
 
 ## Lecture connexe
 
-Pour en savoir plus sur [!DNL Quality Patches Tool], consultez :
+Pour en savoir plus sur [!DNL Quality Patches Tool], reportez-vous à :
 
-* [[!DNL Quality Patches Tool] : un outil en libre-service pour les correctifs de qualité](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide Outils .
+* [[!DNL Quality Patches Tool] : outil en libre-service pour les correctifs de qualité ](/help/tools/quality-patches-tool/quality-patches-tool-to-self-serve-quality-patches.md) dans le guide des outils.
